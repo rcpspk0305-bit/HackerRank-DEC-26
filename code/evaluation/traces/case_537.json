@@ -1,0 +1,340 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "retrieved_source_ids": [
+    "ad-limit_414",
+    "ad-limit_415",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_537",
+    "delivery_1829",
+    "delivery_1830",
+    "delivery_1831",
+    "outcome-report_3843",
+    "outcome-report_3844",
+    "outcome-report_3845",
+    "outcome-report_3846",
+    "outcome-report_3847",
+    "outcome-report_3848",
+    "outcome-report_3849",
+    "scope_996",
+    "scope_997",
+    "secondary-report_1898",
+    "secondary-report_1899",
+    "secondary-report_1900"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.14864769577980042,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.30754536390304565,
+      "fund_and_test": 0.1918734610080719,
+      "test_only": 0.21998906135559082,
+      "hold_unallocated": 0.2805921137332916
+    },
+    "action_confidence": 0.30754536390304565,
+    "experiment_relevant_p": 0.20725859701633453,
+    "holdback_p": 0.761811375617981,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.14864769577980042
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.20725859701633453
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.761811375617981
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.07672715187072754,
+        "probabilities": {
+          "fund": 0.30754536390304565,
+          "fund_and_test": 0.1918734610080719,
+          "test_only": 0.21998906135559082,
+          "hold_unallocated": 0.2805921137332916
+        }
+      }
+    },
+    "input_tokens": 1175
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=732 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3525 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.6
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.79172432s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_537",
+      "input_tokens": 1175,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 106.43,
+      "cost_usd": 5.5294117647058825e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_537:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_537:or_med:t0",
+      "input_tokens": 2418,
+      "cached_input_tokens": 244,
+      "output_tokens": 102,
+      "thinking_tokens": 4,
+      "thinking_level": "medium",
+      "latency_ms": 1281.88,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_537:or_med:t1",
+      "input_tokens": 5675,
+      "cached_input_tokens": 2292,
+      "output_tokens": 1250,
+      "thinking_tokens": 471,
+      "thinking_level": "medium",
+      "latency_ms": 4397.54,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9268,
+  "total_output_tokens": 1827,
+  "total_latency_ms": 5926.39,
+  "total_cost_usd": 5.5294117647058825e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_537",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 256
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 135
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "spend_usd": 510.15,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_537",
+        "detail": "Case case_537 cutoff 2026-01-14 budget 130 objective cost_per_outcome"
+      },
+      {
+        "source_id": "scope_996",
+        "detail": "Eligible Northeast scope cap 65"
+      },
+      {
+        "source_id": "scope_997",
+        "detail": "Eligible West Coast scope cap 35"
+      },
+      {
+        "source_id": "ad-limit_415",
+        "detail": "Binding active ad limit 65 for ad_55 in scope_996 effective 2026-01-13"
+      },
+      {
+        "source_id": "ad-limit_414",
+        "detail": "Active ad limit 65 for ad_54 in scope_996"
+      },
+      {
+        "source_id": "delivery_1830",
+        "detail": "ad_55 scope_996 spend 480.15"
+      },
+      {
+        "source_id": "delivery_1831",
+        "detail": "ad_55 scope_997 spend 510.15"
+      },
+      {
+        "source_id": "delivery_1829",
+        "detail": "ad_54 scope_996 spend 480.15"
+      },
+      {
+        "source_id": "outcome-report_3846",
+        "detail": "ad_55 scope_996 65 attended qualified demos"
+      },
+      {
+        "source_id": "outcome-report_3848",
+        "detail": "ad_55 scope_997 20 attended qualified demos"
+      },
+      {
+        "source_id": "outcome-report_3844",
+        "detail": "ad_54 scope_996 35 attended qualified demos"
+      },
+      {
+        "source_id": "secondary-report_1899",
+        "detail": "ad_55 scope_996 no-show 21/135=15.56% meets <=20%"
+      },
+      {
+        "source_id": "secondary-report_1900",
+        "detail": "ad_55 scope_997 no-show 51/288=17.71% meets <=20%"
+      },
+      {
+        "source_id": "secondary-report_1898",
+        "detail": "ad_54 scope_996 no-show 46/256=17.97% meets <=20%"
+      }
+    ],
+    "rationale": "The planning deck misattributes the 65 attended qualified demos to ad_54, but delivery-level outcome-report_3846 shows those 65 came from ad_55 in scope_996 (delivery_1830) at $7.39 per outcome, versus ad_54 at $13.72 in the same scope. All three eligible pairs meet the <=20% no-show limit with confirmed primary and secondary, so ranking by lowest cost per outcome funds ad_55 in Northeast up to its $65 scope/ad cap first, then ad_55 on the West Coast up to its $35 scope cap. This allocates $100 of $130, leaves $30 unallocated because scope caps are exhausted in both approved markets, and gives ad_54 no allocation as its scope is filled by the cheaper ad_55."
+  }
+}

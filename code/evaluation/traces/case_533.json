@@ -1,0 +1,687 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "retrieved_source_ids": [
+    "ad-limit_605",
+    "ad-limit_606",
+    "ad-limit_607",
+    "ad-limit_608",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_533",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_2451",
+    "delivery_2452",
+    "delivery_2453",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "outcome-report_5137",
+    "outcome-report_5138",
+    "outcome-report_5139",
+    "outcome-report_5140",
+    "outcome-report_5141",
+    "outcome-report_5142",
+    "scope_1153",
+    "scope_1209",
+    "scope_1442",
+    "scope_1443",
+    "scope_265",
+    "scope_266",
+    "secondary-report_2462",
+    "secondary-report_2463",
+    "secondary-report_2464",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6051794290542603,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.5481746792793274,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.24578098952770233,
+      "fund_and_test": 0.5845924615859985,
+      "test_only": 0.12131494283676147,
+      "hold_unallocated": 0.04831155762076378
+    },
+    "action_confidence": 0.5845924615859985,
+    "experiment_relevant_p": 0.8849465847015381,
+    "holdback_p": 0.3790532946586609,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6051794290542603
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8849465847015381
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.3790532946586609
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.44612328211466473,
+        "probabilities": {
+          "fund": 0.24578098952770233,
+          "fund_and_test": 0.5845924615859985,
+          "test_only": 0.12131494283676147,
+          "hold_unallocated": 0.04831155762076378
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.5481746792793274
+      }
+    },
+    "input_tokens": 1731
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.67
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5600 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.68
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_156",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "media_type": "video",
+      "visual_summary": "A therapist listens to two men sitting on a blue couch talking about green bubble anxiety in group chats. The scene cuts to a product shot of the all-new Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones in black and white.",
+      "audio_transcript": "What's holding you back? He's worried about being the green bubble guy. No need to shame the green bubbles anymore. Photos and videos, they're clear. Emoji reactions? The three little dots at the bottom of my text. Dot dot dot. Welcome to the team, buddy. Upgrade to a better phone, keep the group chats.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "Switch",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "Upgrade to a better phone, keep the group chats"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.5",
+          "description": "Therapist and two men discussing green bubble anxiety in a therapy room setting."
+        },
+        {
+          "range": "00:03.5–00:05.0",
+          "description": "Product showcase of the Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_194",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "media_type": "video",
+      "visual_summary": "A Samsung commercial featuring people on a couch discussing switching phones. A woman holds a Samsung Galaxy Z Fold8 device demonstrating Quick Share functionality. A man takes off his shirt in a comedic reaction. The ad ends by showcasing the Galaxy Z Fold8 and Fold8 Ultra devices.",
+      "audio_transcript": "You're afraid of switching your phone? What's the deal? I just want to be free to airdrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with airdrop. Okay, I'm ready. Quick share with anyone. I just needed my shirt off.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "switchers",
+        "Quick Share",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "Quick Share is now compatible with airdrop"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "SAMSUNG presents intro title card with people sitting on a blue sofa."
+        },
+        {
+          "range": "00:01.7–00:03.7",
+          "description": "A man speaks about his hesitation regarding switching phones."
+        },
+        {
+          "range": "00:03.7–00:05.2",
+          "description": "A woman looks intently while listening to the conversation."
+        },
+        {
+          "range": "00:07.8–00:09.1",
+          "description": "Demonstration of Quick Share on the Galaxy Z Fold8."
+        },
+        {
+          "range": "00:09.1–00:10.8",
+          "description": "Close-up of the Quick Share menu interface on the foldable screen."
+        },
+        {
+          "range": "00:10.8–00:12",
+          "description": "Comedic scene where the man takes off his shirt."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_195",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "media_type": "video",
+      "visual_summary": "A Samsung commercial featuring people on a couch discussing switching phones. A woman holds a Samsung Galaxy Z Fold8 device demonstrating Quick Share functionality. A man takes off his shirt in a comedic reaction. The ad ends by showcasing the Galaxy Z Fold8 and Fold8 Ultra devices.",
+      "audio_transcript": "You're afraid of switching your phone? What's the deal? I just want to be free to airdrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with airdrop. Okay, I'm ready. Quick share with anyone. I just needed my shirt off.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "switchers",
+        "Quick Share",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "Quick Share is now compatible with airdrop"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "SAMSUNG presents intro title card with people sitting on a blue sofa."
+        },
+        {
+          "range": "00:01.7–00:03.7",
+          "description": "A man speaks about his hesitation regarding switching phones."
+        },
+        {
+          "range": "00:03.7–00:05.2",
+          "description": "A woman looks intently while listening to the conversation."
+        },
+        {
+          "range": "00:07.8–00:09.1",
+          "description": "Demonstration of Quick Share on the Galaxy Z Fold8."
+        },
+        {
+          "range": "00:09.1–00:10.8",
+          "description": "Close-up of the Quick Share menu interface on the foldable screen."
+        },
+        {
+          "range": "00:10.8–00:12",
+          "description": "Comedic scene where the man takes off his shirt."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_41",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "media_type": "video",
+      "visual_summary": "A therapist listens to two men sitting on a blue couch talking about green bubble anxiety in group chats. The scene cuts to a product shot of the all-new Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones in black and white.",
+      "audio_transcript": "What's holding you back? He's worried about being the green bubble guy. No need to shame the green bubbles anymore. Photos and videos, they're clear. Emoji reactions? The three little dots at the bottom of my text. Dot dot dot. Welcome to the team, buddy. Upgrade to a better phone, keep the group chats.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "Switch",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "Upgrade to a better phone, keep the group chats"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.5",
+          "description": "Therapist and two men discussing green bubble anxiety in a therapy room setting."
+        },
+        {
+          "range": "00:03.5–00:05.0",
+          "description": "Product showcase of the Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_42",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "media_type": "video",
+      "visual_summary": "A Samsung commercial featuring people on a couch discussing switching phones. A woman holds a Samsung Galaxy Z Fold8 device demonstrating Quick Share functionality. A man takes off his shirt in a comedic reaction. The ad ends by showcasing the Galaxy Z Fold8 and Fold8 Ultra devices.",
+      "audio_transcript": "You're afraid of switching your phone? What's the deal? I just want to be free to airdrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with airdrop. Okay, I'm ready. Quick share with anyone. I just needed my shirt off.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "switchers",
+        "Quick Share",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "Quick Share is now compatible with airdrop"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "SAMSUNG presents intro title card with people sitting on a blue sofa."
+        },
+        {
+          "range": "00:01.7–00:03.7",
+          "description": "A man speaks about his hesitation regarding switching phones."
+        },
+        {
+          "range": "00:03.7–00:05.2",
+          "description": "A woman looks intently while listening to the conversation."
+        },
+        {
+          "range": "00:07.8–00:09.1",
+          "description": "Demonstration of Quick Share on the Galaxy Z Fold8."
+        },
+        {
+          "range": "00:09.1–00:10.8",
+          "description": "Close-up of the Quick Share menu interface on the foldable screen."
+        },
+        {
+          "range": "00:10.8–00:12",
+          "description": "Comedic scene where the man takes off his shirt."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_43",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "media_type": "video",
+      "visual_summary": "A therapist listens to two men sitting on a blue couch talking about green bubble anxiety in group chats. The scene cuts to a product shot of the all-new Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones in black and white.",
+      "audio_transcript": "What's holding you back? He's worried about being the green bubble guy. No need to shame the green bubbles anymore. Photos and videos, they're clear. Emoji reactions? The three little dots at the bottom of my text. Dot dot dot. Welcome to the team, buddy. Upgrade to a better phone, keep the group chats.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "Switch",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "Upgrade to a better phone, keep the group chats"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.5",
+          "description": "Therapist and two men discussing green bubble anxiety in a therapy room setting."
+        },
+        {
+          "range": "00:03.5–00:05.0",
+          "description": "Product showcase of the Samsung Galaxy Z Fold8 Ultra and Fold8 smartphones."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_44",
+      "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up image of a smartwatch-like device with a dark screen featuring four glowing indicators, the rightmost one brightly glowing in cyan. Overlaid at the bottom is a chat bubble in dark green saying 'You're glowing' with a timestamp of '10:01 AM' and double checkmarks. The background is a solid muted pink/peach color.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "You're glowing",
+        "10:01 AM"
+      ],
+      "offers_and_claims": [
+        "Your inner circle just got brighter",
+        "HiLight now glows with Google Messages and @WhatsApp"
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_45",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "media_type": "video",
+      "visual_summary": "A Samsung commercial featuring people on a couch discussing switching phones. A woman holds a Samsung Galaxy Z Fold8 device demonstrating Quick Share functionality. A man takes off his shirt in a comedic reaction. The ad ends by showcasing the Galaxy Z Fold8 and Fold8 Ultra devices.",
+      "audio_transcript": "You're afraid of switching your phone? What's the deal? I just want to be free to airdrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with airdrop. Okay, I'm ready. Quick share with anyone. I just needed my shirt off.",
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "switchers",
+        "Quick Share",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "SAMSUNG"
+      ],
+      "offers_and_claims": [
+        "Quick Share is now compatible with airdrop"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "SAMSUNG presents intro title card with people sitting on a blue sofa."
+        },
+        {
+          "range": "00:01.7–00:03.7",
+          "description": "A man speaks about his hesitation regarding switching phones."
+        },
+        {
+          "range": "00:03.7–00:05.2",
+          "description": "A woman looks intently while listening to the conversation."
+        },
+        {
+          "range": "00:07.8–00:09.1",
+          "description": "Demonstration of Quick Share on the Galaxy Z Fold8."
+        },
+        {
+          "range": "00:09.1–00:10.8",
+          "description": "Close-up of the Quick Share menu interface on the foldable screen."
+        },
+        {
+          "range": "00:10.8–00:12",
+          "description": "Comedic scene where the man takes off his shirt."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.58"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_533",
+      "input_tokens": 1731,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 176.07,
+      "cost_usd": 8.145882352941176e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_533:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3041,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 237,
+      "thinking_level": "high",
+      "latency_ms": 1662.67,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_533:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 13417,
+      "cached_input_tokens": 0,
+      "output_tokens": 1902,
+      "thinking_tokens": 6595,
+      "thinking_level": "high",
+      "latency_ms": 17580.43,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 18189,
+  "total_output_tokens": 8784,
+  "total_latency_ms": 22227.38,
+  "total_cost_usd": 8.145882352941176e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_533",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 585
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 105,
+          "denominator": 700
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "video narrative structure",
+        "proposed_change": "Demonstrate the exact messaging/migration workflow earlier in the video sequence to address switcher hesitation.",
+        "reference": "ad_41 video asset exploring group chat retention and messaging workflow.",
+        "reason": "Tests whether earlier clarity on workflow changes qualified conversion rates.",
+        "source_id": "ad_41"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current Ad ad_41)",
+          "Test (Early Workflow Ad Variant)"
+        ],
+        "varied": [
+          "timing of workflow demonstration"
+        ],
+        "held_fixed": [
+          "budget",
+          "audience",
+          "channel",
+          "geographic scope",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt early-workflow variant if cost per retained Fold8 switcher order improves while eligible Fold8 return rate remains <= 10%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 10.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_533",
+        "detail": "Case parameters and budget constraint of $160."
+      },
+      {
+        "source_id": "scope_1442",
+        "detail": "Approved market scope in California for ad_41."
+      },
+      {
+        "source_id": "scope_1443",
+        "detail": "Approved market scope in Texas for ad_42."
+      },
+      {
+        "source_id": "ad-limit_606",
+        "detail": "Active spend cap of $60 for ad_41 on scope_1442."
+      },
+      {
+        "source_id": "ad-limit_607",
+        "detail": "Active spend cap of $90 for ad_42 on scope_1443."
+      },
+      {
+        "source_id": "delivery_2451",
+        "detail": "Historical delivery and spend for ad_41 on scope_1442."
+      },
+      {
+        "source_id": "delivery_2452",
+        "detail": "Historical delivery and spend for ad_42 on scope_1443."
+      },
+      {
+        "source_id": "delivery_2453",
+        "detail": "Historical delivery and spend for ad_45 on scope_1442."
+      },
+      {
+        "source_id": "outcome-report_5138",
+        "detail": "Confirmed qualifying outcomes for ad_41."
+      },
+      {
+        "source_id": "outcome-report_5140",
+        "detail": "Confirmed qualifying outcomes for ad_42."
+      },
+      {
+        "source_id": "outcome-report_5142",
+        "detail": "Confirmed qualifying outcomes for ad_45."
+      },
+      {
+        "source_id": "secondary-report_2462",
+        "detail": "Confirmed return rate for ad_41 meeting secondary limit."
+      },
+      {
+        "source_id": "secondary-report_2463",
+        "detail": "Confirmed return rate for ad_42 meeting secondary limit."
+      },
+      {
+        "source_id": "secondary-report_2464",
+        "detail": "Confirmed return rate for ad_45 failing secondary limit."
+      }
+    ],
+    "rationale": "We allocate the $160 budget across the two approved markets respecting active ad spend caps: $60 to ad_41 in California (scope_1442) and $90 to ad_42 in Texas (scope_1443), leaving $10 unallocated due to binding placement caps. Ad_45 is excluded from allocation because its return rate of 15.0% exceeds the 10.0% secondary limit. The proposed creative comparison testing earlier workflow demonstration is awaiting approval and does not affect today's rollout spend; furthermore, its estimated test cost of $50 exceeds the $10 available unallocated budget."
+  }
+}
