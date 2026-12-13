@@ -1,0 +1,277 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "retrieved_source_ids": [
+    "ad-limit_446",
+    "ad-limit_447",
+    "ad-limit_448",
+    "ad-limit_449",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_574",
+    "delivery_1875",
+    "delivery_1876",
+    "outcome-report_3941",
+    "outcome-report_3942",
+    "outcome-report_3943",
+    "outcome-report_3944",
+    "scope_1027",
+    "scope_1028",
+    "secondary-report_1944",
+    "secondary-report_1945"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.042885683476924896,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.0989331305027008,
+      "fund_and_test": 0.1377979964017868,
+      "test_only": 0.21477165818214417,
+      "hold_unallocated": 0.548497200012207
+    },
+    "action_confidence": 0.548497200012207,
+    "experiment_relevant_p": 0.04801038280129433,
+    "holdback_p": 0.8293105959892273,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.042885683476924896
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04801038280129433
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8293105959892273
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.3979962666829427,
+        "probabilities": {
+          "fund": 0.0989331305027008,
+          "fund_and_test": 0.1377979964017868,
+          "test_only": 0.21477165818214417,
+          "hold_unallocated": 0.548497200012207
+        }
+      }
+    },
+    "input_tokens": 1445
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2311 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.81
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.55"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_574",
+      "input_tokens": 1445,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 171.35,
+      "cost_usd": 6.8e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_574:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2239,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 549,
+      "thinking_level": "high",
+      "latency_ms": 3153.97,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_574:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6438,
+      "cached_input_tokens": 0,
+      "output_tokens": 901,
+      "thinking_tokens": 3187,
+      "thinking_level": "high",
+      "latency_ms": 9925.72,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10122,
+  "total_output_tokens": 4659,
+  "total_latency_ms": 30082.15,
+  "total_cost_usd": 6.8e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_574",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 280
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1028"
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 560
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_574",
+        "detail": "Case ID"
+      },
+      {
+        "source_id": "scope_1027",
+        "detail": "Scope ID"
+      },
+      {
+        "source_id": "scope_1028",
+        "detail": "Scope ID"
+      },
+      {
+        "source_id": "ad-limit_447",
+        "detail": "Ad limit for ad_33"
+      },
+      {
+        "source_id": "ad-limit_449",
+        "detail": "Ad limit for ad_34"
+      },
+      {
+        "source_id": "outcome-report_3942",
+        "detail": "Outcome report for ad_33"
+      },
+      {
+        "source_id": "outcome-report_3944",
+        "detail": "Outcome report for ad_34"
+      },
+      {
+        "source_id": "secondary-report_1944",
+        "detail": "Secondary report for ad_33"
+      },
+      {
+        "source_id": "secondary-report_1945",
+        "detail": "Secondary report for ad_34"
+      },
+      {
+        "source_id": "delivery_1875",
+        "detail": "Delivery report for ad_33"
+      },
+      {
+        "source_id": "delivery_1876",
+        "detail": "Delivery report for ad_34"
+      }
+    ],
+    "rationale": "Ad 33 in scope 1027 is the most efficient performer with a confirmed cost per outcome of 4.55 USD and a return rate of 5.71% (within the 10% limit). Given the active cap of 150 USD on ad 33 in scope 1027 and the total budget of 150 USD, we allocate the full budget to ad 33 to maximize retained orders."
+  }
+}
