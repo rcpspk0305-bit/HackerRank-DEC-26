@@ -1,0 +1,705 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "retrieved_source_ids": [
+    "ad-limit_493",
+    "ad-limit_494",
+    "ad-limit_495",
+    "ad-limit_496",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_100",
+    "delivery_2378",
+    "delivery_2379",
+    "delivery_2380",
+    "outcome-report_4991",
+    "outcome-report_4992",
+    "outcome-report_4993",
+    "outcome-report_4994",
+    "outcome-report_4995",
+    "outcome-report_4996",
+    "scope_1383",
+    "scope_1384",
+    "secondary-report_2389",
+    "secondary-report_2390",
+    "secondary-report_2391"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6039592027664185,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.1431581825017929,
+      "fund_and_test": 0.3489677309989929,
+      "test_only": 0.25865110754966736,
+      "hold_unallocated": 0.24922293424606323
+    },
+    "action_confidence": 0.3489677309989929,
+    "experiment_relevant_p": 0.8421980738639832,
+    "holdback_p": 0.5366467833518982,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6039592027664185
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8421980738639832
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5366467833518982
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.13195697466532388,
+        "probabilities": {
+          "fund": 0.1431581825017929,
+          "fund_and_test": 0.3489677309989929,
+          "test_only": 0.25865110754966736,
+          "hold_unallocated": 0.24922293424606323
+        }
+      }
+    },
+    "input_tokens": 1329
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 0.34
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<6195 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 18.31
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<6195 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.84
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_127",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media_type": "video",
+      "visual_summary": "A fast-paced video advertisement set in a subway car and station featuring various trendy people enjoying Hershey's Creme bars, concluding with a shot of two new Hershey's Creme Bar products held up against a subway background.",
+      "audio_transcript": "Upbeat background music with lyrics about something going like that.",
+      "on_screen_text": [
+        "NEW",
+        "HERSHEY'S",
+        "Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Creme Bars",
+        "New Hershey's Salted Caramel and Affogato Creme Bars"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman holding and showing a Hershey's bar in a subway car."
+        },
+        {
+          "range": "00:00–00:02.5",
+          "description": "Close-up of the woman taking a bite of the chocolate."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Close-up of the woman eating the chocolate bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "The woman turning and dancing happily inside the subway train."
+        },
+        {
+          "range": "00:02.5–00:06.0",
+          "description": "Quick cuts of different passengers dancing and enjoying themselves in the subway."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_128",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring a woman holding Hershey's Salted Caramel and Affogato Creme Bars on a subway, followed by a group of women dancing and celebrating inside the subway car with the text 'NEW HERSHEY'S Creme Bars'.",
+      "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars.",
+      "on_screen_text": [
+        "NEW HERSHEY'S Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Salted Caramel Creme Bar",
+        "New Hershey's Affogato Creme Bar"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Woman's hand holding Hershey's Salted Caramel Creme bar."
+        },
+        {
+          "range": "00:00–00:02.8",
+          "description": "Hand displaying Hershey's Salted Caramel and Affogato Creme bars."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Hand holding Hershey's Affogato Creme bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "Group of women dancing in a subway train."
+        },
+        {
+          "range": "00:02.8–00:04.2",
+          "description": "Women dancing with the text 'NEW HERSHEY'S Creme Bars' displayed on screen."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_129",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring a woman holding Hershey's Salted Caramel and Affogato Creme Bars on a subway, followed by a group of women dancing and celebrating inside the subway car with the text 'NEW HERSHEY'S Creme Bars'.",
+      "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars.",
+      "on_screen_text": [
+        "NEW HERSHEY'S Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Salted Caramel Creme Bar",
+        "New Hershey's Affogato Creme Bar"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Woman's hand holding Hershey's Salted Caramel Creme bar."
+        },
+        {
+          "range": "00:00–00:02.8",
+          "description": "Hand displaying Hershey's Salted Caramel and Affogato Creme bars."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Hand holding Hershey's Affogato Creme bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "Group of women dancing in a subway train."
+        },
+        {
+          "range": "00:02.8–00:04.2",
+          "description": "Women dancing with the text 'NEW HERSHEY'S Creme Bars' displayed on screen."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_130",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media_type": "video",
+      "visual_summary": "A fast-paced video advertisement set in a subway car and station featuring various trendy people enjoying Hershey's Creme bars, concluding with a shot of two new Hershey's Creme Bar products held up against a subway background.",
+      "audio_transcript": "Upbeat background music with lyrics about something going like that.",
+      "on_screen_text": [
+        "NEW",
+        "HERSHEY'S",
+        "Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Creme Bars",
+        "New Hershey's Salted Caramel and Affogato Creme Bars"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman holding and showing a Hershey's bar in a subway car."
+        },
+        {
+          "range": "00:00–00:02.5",
+          "description": "Close-up of the woman taking a bite of the chocolate."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Close-up of the woman eating the chocolate bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "The woman turning and dancing happily inside the subway train."
+        },
+        {
+          "range": "00:02.5–00:06.0",
+          "description": "Quick cuts of different passengers dancing and enjoying themselves in the subway."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_183",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media_type": "video",
+      "visual_summary": "A fast-paced video advertisement set in a subway car and station featuring various trendy people enjoying Hershey's Creme bars, concluding with a shot of two new Hershey's Creme Bar products held up against a subway background.",
+      "audio_transcript": "Upbeat background music with lyrics about something going like that.",
+      "on_screen_text": [
+        "NEW",
+        "HERSHEY'S",
+        "Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Creme Bars",
+        "New Hershey's Salted Caramel and Affogato Creme Bars"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman holding and showing a Hershey's bar in a subway car."
+        },
+        {
+          "range": "00:00–00:02.5",
+          "description": "Close-up of the woman taking a bite of the chocolate."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Close-up of the woman eating the chocolate bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "The woman turning and dancing happily inside the subway train."
+        },
+        {
+          "range": "00:02.5–00:06.0",
+          "description": "Quick cuts of different passengers dancing and enjoying themselves in the subway."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_208",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media_type": "video",
+      "visual_summary": "A fast-paced video advertisement set in a subway car and station featuring various trendy people enjoying Hershey's Creme bars, concluding with a shot of two new Hershey's Creme Bar products held up against a subway background.",
+      "audio_transcript": "Upbeat background music with lyrics about something going like that.",
+      "on_screen_text": [
+        "NEW",
+        "HERSHEY'S",
+        "Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Creme Bars",
+        "New Hershey's Salted Caramel and Affogato Creme Bars"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman holding and showing a Hershey's bar in a subway car."
+        },
+        {
+          "range": "00:00–00:02.5",
+          "description": "Close-up of the woman taking a bite of the chocolate."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Close-up of the woman eating the chocolate bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "The woman turning and dancing happily inside the subway train."
+        },
+        {
+          "range": "00:02.5–00:06.0",
+          "description": "Quick cuts of different passengers dancing and enjoying themselves in the subway."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_209",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring a woman holding Hershey's Salted Caramel and Affogato Creme Bars on a subway, followed by a group of women dancing and celebrating inside the subway car with the text 'NEW HERSHEY'S Creme Bars'.",
+      "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars.",
+      "on_screen_text": [
+        "NEW HERSHEY'S Creme Bars"
+      ],
+      "offers_and_claims": [
+        "New Hershey's Salted Caramel Creme Bar",
+        "New Hershey's Affogato Creme Bar"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Woman's hand holding Hershey's Salted Caramel Creme bar."
+        },
+        {
+          "range": "00:00–00:02.8",
+          "description": "Hand displaying Hershey's Salted Caramel and Affogato Creme bars."
+        },
+        {
+          "range": "00:01–00:02.2",
+          "description": "Hand holding Hershey's Affogato Creme bar."
+        },
+        {
+          "range": "00:02.2–00:03.1",
+          "description": "Group of women dancing in a subway train."
+        },
+        {
+          "range": "00:02.8–00:04.2",
+          "description": "Women dancing with the text 'NEW HERSHEY'S Creme Bars' displayed on screen."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "3 validation errors for CampaignPlanOutput\nevidence_refs.17.source_id\n  Field required [type=missing, input_value={'source_Id': 'secondary-...ate report for ad_127.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nevidence_refs.18.source_id\n  Field required [type=missing, input_value={'source_Id': 'secondary-...ate report for ad_128.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nevidence_refs.19.source_id\n  Field required [type=missing, input_value={'source_Id': 'secondary-...ate report for ad_129.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_100",
+      "input_tokens": 1329,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 402.9,
+      "cost_usd": 6.254117647058823e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_100:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3024,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 70,
+      "thinking_level": "high",
+      "latency_ms": 819.62,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_100:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10403,
+      "cached_input_tokens": 0,
+      "output_tokens": 2167,
+      "thinking_tokens": 4206,
+      "thinking_level": "high",
+      "latency_ms": 14487.65,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_100:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 17033,
+      "cached_input_tokens": 10180,
+      "output_tokens": 2167,
+      "thinking_tokens": 66,
+      "thinking_level": "high",
+      "latency_ms": 4879.19,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 31789,
+  "total_output_tokens": 8726,
+  "total_latency_ms": 33115.87,
+  "total_cost_usd": 6.254117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_100",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 815
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 840
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 78,
+          "denominator": 507
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "First-flavor visual hook",
+        "proposed_change": "Open the 15s video creative with an isolated 1-second close-up shot of a single featured Creme Bar flavor before transitioning to lifestyle footage.",
+        "reference": "ad_127 timestamp 00:00–00:01",
+        "reason": "Tests whether an isolated first-flavor shot reduces substitution rates and improves qualified orders compared to mixed or unanchored openings.",
+        "source_id": "ad_127"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Isolated First-Flavor Shot Creative",
+          "Standard Mixed-Flavor Creative"
+        ],
+        "varied": [
+          "opening visual shot (isolated flavor vs mixed)"
+        ],
+        "held_fixed": [
+          "audience",
+          "channel",
+          "CTA",
+          "budget"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the isolated first-flavor shot creative if cost per retained order is lower and substitution rate remains <= 10.0%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_100",
+        "detail": "Campaign request parameters and decision constraints."
+      },
+      {
+        "source_id": "scope_1383",
+        "detail": "Eligible scope in US Northeast mobile Facebook Feed."
+      },
+      {
+        "source_id": "scope_1384",
+        "detail": "Eligible scope in US Midwest tablet Facebook Feed."
+      },
+      {
+        "source_id": "ad-limit_494",
+        "detail": "Active ad spend clearance of $95 for ad_127 in scope_1383."
+      },
+      {
+        "source_id": "ad-limit_495",
+        "detail": "Active ad spend clearance of $90 for ad_128 in scope_1384."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Campaign ad variant meeting secondary substitution limit (7.98% <= 10%)."
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Campaign ad variant meeting secondary substitution limit (7.62% <= 10%)."
+      },
+      {
+        "source_id": "ad_129",
+        "detail": "Campaign ad variant failing secondary substitution limit (15.38% > 10%)."
+      },
+      {
+        "source_id": "delivery_2378",
+        "detail": "Delivery report for ad_127 in scope_1383."
+      },
+      {
+        "source_id": "delivery_2379",
+        "detail": "Delivery report for ad_128 in scope_1384."
+      },
+      {
+        "source_id": "delivery_2380",
+        "detail": "Delivery report for ad_129 in scope_1383."
+      },
+      {
+        "source_id": "outcome-report_4991",
+        "detail": "Funnel outcome report for ad_127."
+      },
+      {
+        "source_id": "outcome-report_4992",
+        "detail": "Retained order outcome report for ad_127."
+      },
+      {
+        "source_id": "outcome-report_4993",
+        "detail": "Funnel outcome report for ad_128."
+      },
+      {
+        "source_id": "outcome-report_4994",
+        "detail": "Retained order outcome report for ad_128."
+      },
+      {
+        "source_id": "outcome-report_4995",
+        "detail": "Funnel outcome report for ad_129."
+      },
+      {
+        "source_id": "outcome-report_4996",
+        "detail": "Retained order outcome report for ad_129."
+      },
+      {
+        "source_id": "secondary-report_2389",
+        "detail": "Substitution rate report for ad_127."
+      },
+      {
+        "source_id": "secondary-report_2390",
+        "detail": "Substitution rate report for ad_128."
+      },
+      {
+        "source_id": "secondary-report_2391",
+        "detail": "Substitution rate report for ad_129."
+      }
+    ],
+    "rationale": "We allocate the $160 budget by funding passing ad variants up to their active spend caps: $95 to ad_127 in scope_1383 (Northeast mobile) and $65 to ad_128 in scope_1384 (Midwest tablet). Ad_129 in scope_1383 is excluded because its 15.38% substitution rate exceeds the 10% secondary limit. The proposed creative comparison testing an isolated first-flavor shot is awaiting approval and should not affect today's rollout spend."
+  }
+}
