@@ -1,0 +1,288 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_67",
+    "delivery_843",
+    "delivery_844",
+    "delivery_845",
+    "outcome-report_1692",
+    "outcome-report_1694",
+    "outcome-report_1695",
+    "outcome-report_1696",
+    "outcome-report_1697",
+    "outcome-report_1698",
+    "scope_349",
+    "scope_350",
+    "secondary-report_912",
+    "secondary-report_913",
+    "secondary-report_914"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.2461692988872528,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.060263603925704956,
+      "fund_and_test": 0.0888795480132103,
+      "test_only": 0.5013251304626465,
+      "hold_unallocated": 0.34953171014785767
+    },
+    "action_confidence": 0.5013251304626465,
+    "experiment_relevant_p": 0.1145823746919632,
+    "holdback_p": 0.8286410570144653,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.2461692988872528
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.1145823746919632
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8286410570144653
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.3351001739501953,
+        "probabilities": {
+          "fund": 0.060263603925704956,
+          "fund_and_test": 0.0888795480132103,
+          "test_only": 0.5013251304626465,
+          "hold_unallocated": 0.34953171014785767
+        }
+      }
+    },
+    "input_tokens": 940
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2788 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.42
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.50"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_67",
+      "input_tokens": 940,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 171.46,
+      "cost_usd": 4.423529411764706e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_67:or_high:t0",
+      "input_tokens": 1967,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 4962.16,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_67:or_high:t1",
+      "input_tokens": 2391,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 16,
+      "thinking_level": "high",
+      "latency_ms": 1305.05,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_67:or_high:t2",
+      "input_tokens": 5110,
+      "cached_input_tokens": 0,
+      "output_tokens": 1081,
+      "thinking_tokens": 2045,
+      "thinking_level": "high",
+      "latency_ms": 63193.2,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10408,
+  "total_output_tokens": 3195,
+  "total_latency_ms": 69635.5,
+  "total_cost_usd": 4.423529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_67",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "net_value",
+          "value": 2401.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 488
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 3745.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 190
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_67",
+        "detail": "Campaign brief and parameters"
+      },
+      {
+        "source_id": "scope_349",
+        "detail": "Eligible scope: US, New York, Instagram feed, iOS, 55+, Audio shoppers comparing Coastal Collection colors"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Campaign ad: Sport Open Earbuds Coastal Collection"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Campaign ad: QuietComfort Headphones Coastal Collection"
+      },
+      {
+        "source_id": "delivery_843",
+        "detail": "Delivery for ad_123@scope_349, spend $958.08"
+      },
+      {
+        "source_id": "delivery_844",
+        "detail": "Delivery for ad_124@scope_349, spend $958.08"
+      },
+      {
+        "source_id": "outcome-report_1696",
+        "detail": "Retained eligible orders for ad_123@scope_349: 80"
+      },
+      {
+        "source_id": "outcome-report_1695",
+        "detail": "Retained eligible orders for ad_124@scope_349: 112"
+      },
+      {
+        "source_id": "secondary-report_912",
+        "detail": "Return rate for ad_123@scope_349: 28/488 = 5.74% (meets <=8% limit)"
+      },
+      {
+        "source_id": "secondary-report_913",
+        "detail": "Return rate for ad_124@scope_349: 12/190 = 6.32% (meets <=8% limit)"
+      },
+      {
+        "source_id": "outcome-report_1692",
+        "detail": "Orders placed for ad_123@scope_349: 488"
+      },
+      {
+        "source_id": "outcome-report_1694",
+        "detail": "Orders placed for ad_124@scope_349: 190"
+      }
+    ],
+    "rationale": "Orders placed (488 for ad_123, 190 for ad_124) exceed retained eligible orders (80 and 112) because retained_eligible_coastal_collection_order excludes returns, unfulfilled orders, and orders tied to different SKUs per its measurement definition. Both ads meet the <=8% return rate limit (ad_123: 5.74%, ad_124: 6.32%). For net_value objective, ad_124@scope_349 ranks higher with $3.91 net value per ad dollar vs ad_123's $2.51. The $155 budget fully allocates to ad_124@scope_349 within its $155 cap."
+  }
+}

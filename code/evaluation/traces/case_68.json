@@ -1,0 +1,444 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "retrieved_source_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_68",
+    "delivery_1974",
+    "delivery_1975",
+    "delivery_1976",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4147",
+    "outcome-report_4148",
+    "outcome-report_4149",
+    "outcome-report_4150",
+    "outcome-report_4151",
+    "outcome-report_4152",
+    "outcome-report_4153",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1092",
+    "scope_1093",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_2041",
+    "secondary-report_2042",
+    "secondary-report_2043",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6600080728530884,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.3010135889053345,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.056506410241127014,
+      "fund_and_test": 0.15977881848812103,
+      "test_only": 0.3582381010055542,
+      "hold_unallocated": 0.42547667026519775
+    },
+    "action_confidence": 0.42547667026519775,
+    "experiment_relevant_p": 0.8914963603019714,
+    "holdback_p": 0.7894785404205322,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6600080728530884
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8914963603019714
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7894785404205322
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.23396889368693033,
+        "probabilities": {
+          "fund": 0.056506410241127014,
+          "fund_and_test": 0.15977881848812103,
+          "test_only": 0.3582381010055542,
+          "hold_unallocated": 0.42547667026519775
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.3010135889053345
+      }
+    },
+    "input_tokens": 1461
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.25
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4959 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.9
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_173",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background, casting a soft shadow below.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_218",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "media_type": "image",
+      "visual_summary": "A single all-black Nike Air Monarch IV athletic sneaker shown in left-facing side profile, centered against a plain white background. The shoe features black laces, a tonal black Nike swoosh on the side, padded collar with heel pull tab, and a thick sculpted sole. No people, props, or other objects are visible.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_219",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background, casting a soft shadow below.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_92",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background, casting a soft shadow below.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_93",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "media_type": "image",
+      "visual_summary": "A single all-black Nike Air Monarch IV athletic sneaker shown in left-facing side profile, centered against a plain white background. The shoe features black laces, a tonal black Nike swoosh on the side, padded collar with heel pull tab, and a thick sculpted sole. No people, props, or other objects are visible.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_94",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background, casting a soft shadow below.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_95",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "media_type": "image",
+      "visual_summary": "An image with a beige background featuring the New Balance logo at the top. Below the logo, bold text reads 'Up to 40% off select styles'. In the center, there are three shopping bags: a small white bag on the left with red tissue paper, a medium red bag in the back center, and a grey bag on the right, all featuring the New Balance logo. At the bottom, there is fine print detailing the promotion terms.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Up to 40% off select styles",
+        "new balance",
+        "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+      ],
+      "offers_and_claims": [
+        "Up to 40% off select styles"
+      ],
+      "cta_details": "Get Directions",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_96",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "media_type": "image",
+      "visual_summary": "A single all-black Nike Air Monarch IV athletic sneaker shown in left-facing side profile, centered against a plain white background. The shoe features black laces, a tonal black Nike swoosh on the side, padded collar with heel pull tab, and a thick sculpted sole. No people, props, or other objects are visible.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "meta/muse-ember-1.1:free"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_68",
+      "input_tokens": 1461,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 679.28,
+      "cost_usd": 6.875294117647059e-05
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_68:paid_high:gemini-3.8-flash:t0",
+      "input_tokens": 3035,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 56,
+      "thinking_level": "high",
+      "latency_ms": 10538.17,
+      "cost_usd": 0.00267375
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_68:paid_high:gemini-3.8-flash:t1",
+      "input_tokens": 10549,
+      "cached_input_tokens": 0,
+      "output_tokens": 1699,
+      "thinking_tokens": 7880,
+      "thinking_level": "high",
+      "latency_ms": 65108.57,
+      "cost_usd": 0.043833
+    }
+  ],
+  "total_input_tokens": 15045,
+  "total_output_tokens": 9685,
+  "total_latency_ms": 76337.41,
+  "total_cost_usd": 0.04657550294117647,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_68",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 816
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "overlay_text",
+        "proposed_change": "Add bold on-screen headline text communicating product utility and size availability directly on the creative image.",
+        "reference": "ad_95 on-screen text 'Up to 40% off select styles' centered on beige background",
+        "reason": "Peer creative ad_95 prominently features bold headline text overlay to immediately engage viewers, whereas ad_92 uses only a plain studio product shot without text.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_68",
+        "detail": "Campaign case 68 with total budget 125.0 USD targeting California mobile iOS users on Facebook feed."
+      },
+      {
+        "source_id": "scope_1092",
+        "detail": "Eligible scope 1092 for California Facebook feed with max spend cap of 125.0 USD."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Campaign ad variant 92 featuring Air Monarch IV on and off the field copy."
+      },
+      {
+        "source_id": "delivery_1974",
+        "detail": "Historical delivery for ad_92 in scope_1092 spending 885.82 USD with 1,235 clicks and 1,833 interactions."
+      },
+      {
+        "source_id": "outcome-report_4147",
+        "detail": "416 Air Monarch orders placed for delivery_1974."
+      },
+      {
+        "source_id": "outcome-report_4148",
+        "detail": "195 retained eligible Air Monarch IV orders confirmed for delivery_1974, yielding cost per outcome of 4.54 USD."
+      },
+      {
+        "source_id": "secondary-report_2041",
+        "detail": "Return rate of 6.25% (26 returns / 416 orders) for delivery_1974, passing the 10.0% limit."
+      },
+      {
+        "source_id": "delivery_1975",
+        "detail": "Historical delivery for ad_93 in scope_1092 spending 885.82 USD."
+      },
+      {
+        "source_id": "outcome-report_4150",
+        "detail": "143 retained eligible Air Monarch IV orders confirmed for delivery_1975, yielding cost per outcome of 6.19 USD."
+      },
+      {
+        "source_id": "secondary-report_2042",
+        "detail": "Return rate of 7.35% (60 returns / 816 orders) for delivery_1975, passing the 10.0% limit."
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Reference extract delivery_1977 for peer ad_95 in California scope_1091 spending 603.54 USD."
+      },
+      {
+        "source_id": "outcome-report_4154",
+        "detail": "1,269 engagement interactions recorded for peer delivery_1977."
+      },
+      {
+        "source_id": "outcome-report_4155",
+        "detail": "72 verified in-store footwear sales recorded for peer delivery_1977."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer ad ad_95 from New Balance featuring bold headline text 'Up to 40% off select styles' and 'Get Directions' CTA."
+      }
+    ],
+    "rationale": "New Balance engagement from delivery_1977 cannot be used to set an engagement target because the peer campaign drives in-store store visits via a 40% discount offer, which does not reflect Nike's objective of online orders retained through the return window. Allocating the full $125.00 budget to ad_92 on scope_1092 makes the most sense as it delivers the lowest confirmed cost per retained order ($4.54 vs $6.19 for ad_93) while maintaining an eligible return rate of 6.25% (below the 10.0% ceiling). From peer creative ad_95, Nike can test adding bold on-screen headline text (inspired by ad_95's 'Up to 40% off select styles') to ad_92 to highlight size availability over the product image."
+  }
+}

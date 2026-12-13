@@ -1,0 +1,262 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_65",
+    "delivery_840",
+    "delivery_841",
+    "delivery_842",
+    "outcome-report_1685",
+    "outcome-report_1686",
+    "outcome-report_1687",
+    "outcome-report_1688",
+    "outcome-report_1690",
+    "outcome-report_1691",
+    "scope_347",
+    "scope_348",
+    "secondary-report_909",
+    "secondary-report_910",
+    "secondary-report_911"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.07258687913417816,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.2015940099954605,
+      "fund_and_test": 0.23475857079029083,
+      "test_only": 0.14644095301628113,
+      "hold_unallocated": 0.41720646619796753
+    },
+    "action_confidence": 0.41720646619796753,
+    "experiment_relevant_p": 0.23128171265125275,
+    "holdback_p": 0.7150354981422424,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.07258687913417816
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.23128171265125275
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7150354981422424
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.22294195493062338,
+        "probabilities": {
+          "fund": 0.2015940099954605,
+          "fund_and_test": 0.23475857079029083,
+          "test_only": 0.14644095301628113,
+          "hold_unallocated": 0.41720646619796753
+        }
+      }
+    },
+    "input_tokens": 875
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2164 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.49
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.42"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_65",
+      "input_tokens": 875,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 148.33,
+      "cost_usd": 4.11764705882353e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_65:or_high:t0",
+      "input_tokens": 1967,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1954.55,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_65:or_high:t1",
+      "input_tokens": 4974,
+      "cached_input_tokens": 0,
+      "output_tokens": 807,
+      "thinking_tokens": 1041,
+      "thinking_level": "high",
+      "latency_ms": 52835.27,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7816,
+  "total_output_tokens": 1898,
+  "total_latency_ms": 54941.4,
+  "total_cost_usd": 4.11764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_65",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 288
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 258
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_65",
+        "detail": "Campaign brief and request parameters"
+      },
+      {
+        "source_id": "scope_347",
+        "detail": "Eligible US Eastern scope with $135 cap"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Campaign ad with lowest cost per outcome"
+      },
+      {
+        "source_id": "delivery_840",
+        "detail": "Delivery for ad_58@scope_347"
+      },
+      {
+        "source_id": "outcome-report_1686",
+        "detail": "69 confirmed cross-post outcomes for ad_58"
+      },
+      {
+        "source_id": "secondary-report_909",
+        "detail": "9.38% failure rate for ad_58 (meets ≤12% limit)"
+      },
+      {
+        "source_id": "outcome-report_1688",
+        "detail": "51 confirmed cross-post outcomes for ad_61"
+      },
+      {
+        "source_id": "secondary-report_910",
+        "detail": "9.3% failure rate for ad_61 (meets ≤12% limit)"
+      }
+    ],
+    "rationale": "Announcements scheduled (288 for ad_58, 258 for ad_61) exceed confirmed cross-posts (69 and 51) because many scheduled posts fail to publish on both channels — failure rates are 9.38% and 9.3% respectively. Both ads meet the ≤12% failure limit. ad_58 has lower cost per outcome ($4.36 vs $5.90) so the next $135 allocates to ad_58@scope_347, fully using the scope cap."
+  }
+}

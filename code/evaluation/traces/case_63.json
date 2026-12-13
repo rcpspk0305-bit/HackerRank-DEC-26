@@ -1,0 +1,278 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "retrieved_source_ids": [
+    "ad-limit_707",
+    "ad-limit_708",
+    "ad-limit_709",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_63",
+    "delivery_837",
+    "delivery_838",
+    "delivery_839",
+    "outcome-report_1678",
+    "outcome-report_1680",
+    "outcome-report_1681",
+    "outcome-report_1682",
+    "outcome-report_1683",
+    "outcome-report_1684",
+    "scope_345",
+    "scope_346",
+    "secondary-report_906",
+    "secondary-report_907",
+    "secondary-report_908"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.028865132480859756,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2696663439273834,
+      "fund_and_test": 0.619920015335083,
+      "test_only": 0.019912175834178925,
+      "hold_unallocated": 0.09050143510103226
+    },
+    "action_confidence": 0.619920015335083,
+    "experiment_relevant_p": 0.056664660573005676,
+    "holdback_p": 0.6420503258705139,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.028865132480859756
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.056664660573005676
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6420503258705139
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.49322668711344403,
+        "probabilities": {
+          "fund": 0.2696663439273834,
+          "fund_and_test": 0.619920015335083,
+          "test_only": 0.019912175834178925,
+          "hold_unallocated": 0.09050143510103226
+        }
+      }
+    },
+    "input_tokens": 1315
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1080 chars",
+      "latency_ms": 16.85
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3362 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.69
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.62"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_63",
+      "input_tokens": 1315,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 292.11,
+      "cost_usd": 6.188235294117648e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_63:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2333,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 41,
+      "thinking_level": "high",
+      "latency_ms": 1084.77,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_63:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6017,
+      "cached_input_tokens": 0,
+      "output_tokens": 1201,
+      "thinking_tokens": 2859,
+      "thinking_level": "high",
+      "latency_ms": 8986.14,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9665,
+  "total_output_tokens": 4123,
+  "total_latency_ms": 18272.21,
+  "total_cost_usd": 6.188235294117648e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_63",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 131.0
+      }
+    ],
+    "unallocated_budget_usd": 14.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 48,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_63",
+        "detail": "Case ID for Dallas-Fort Worth mobile iOS campaign evaluation."
+      },
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible scope in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "ad-limit_707",
+        "detail": "Signed indivisible booking quote of $131 for ad_28 on scope_345."
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "Signed indivisible booking quote of $62 for ad_29 on scope_345."
+      },
+      {
+        "source_id": "delivery_837",
+        "detail": "Historical delivery for ad_28 with spend $414.16 and 48 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_838",
+        "detail": "Historical delivery for ad_29 with spend $414.16 and 64 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_1682",
+        "detail": "Confirmed outcome report for ad_28 four-line households."
+      },
+      {
+        "source_id": "outcome-report_1681",
+        "detail": "Confirmed outcome report for ad_29 four-line households."
+      },
+      {
+        "source_id": "secondary-report_906",
+        "detail": "Confirmed secondary report number transfer failure rate (7.69%) for ad_28."
+      },
+      {
+        "source_id": "secondary-report_907",
+        "detail": "Confirmed secondary report number transfer failure rate (7.46%) for ad_29."
+      }
+    ],
+    "rationale": "AT&T can book the activation block for ad_28 in Dallas–Fort Worth (scope_345) for $131, which projects 15 completed four-line households ($131 / $414.16 × 48 qualifying outcomes, rounded down). In contrast, ad_29 projects 9 completed households for $62 ($62 / $414.16 × 64, rounded down). Because ad_28 produces more completed households within the $145 budget and meets the 10% number transfer failure rate ceiling (7.69%), we allocate the $131 block to ad_28 and leave $14 unallocated."
+  }
+}
