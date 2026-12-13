@@ -1,0 +1,295 @@
+{
+  "case_id": "case_142",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "retrieved_source_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_142",
+    "delivery_2036",
+    "delivery_2037",
+    "delivery_2038",
+    "delivery_2039",
+    "outcome-report_4278",
+    "outcome-report_4279",
+    "outcome-report_4280",
+    "outcome-report_4281",
+    "outcome-report_4282",
+    "outcome-report_4283",
+    "outcome-report_4284",
+    "outcome-report_4285",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137",
+    "secondary-report_2095",
+    "secondary-report_2096",
+    "secondary-report_2097"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04672122001647949,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.2821297347545624,
+      "fund_and_test": 0.23248915374279022,
+      "test_only": 0.16634529829025269,
+      "hold_unallocated": 0.31903576850891113
+    },
+    "action_confidence": 0.31903576850891113,
+    "experiment_relevant_p": 0.33661720156669617,
+    "holdback_p": 0.11819014698266983,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04672122001647949
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.33661720156669617
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.11819014698266983
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.09204769134521484,
+        "probabilities": {
+          "fund": 0.2821297347545624,
+          "fund_and_test": 0.23248915374279022,
+          "test_only": 0.16634529829025269,
+          "hold_unallocated": 0.31903576850891113
+        }
+      }
+    },
+    "input_tokens": 1006
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3275 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 19.71
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2909 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.34
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\nallocations.1.allocation_usd\n  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.13/v/greater_than"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_142",
+      "input_tokens": 1006,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 108.47,
+      "cost_usd": 4.734117647058824e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_142:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1869,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 97,
+      "thinking_level": "medium",
+      "latency_ms": 840.1,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_142:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5588,
+      "cached_input_tokens": 0,
+      "output_tokens": 1165,
+      "thinking_tokens": 822,
+      "thinking_level": "medium",
+      "latency_ms": 4749.93,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_142:gem_med:gemini-3.5-flash-lite:t2",
+      "input_tokens": 7684,
+      "cached_input_tokens": 5598,
+      "output_tokens": 1024,
+      "thinking_tokens": 109,
+      "thinking_level": "medium",
+      "latency_ms": 2627.33,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 16147,
+  "total_output_tokens": 3239,
+  "total_latency_ms": 8350.86,
+  "total_cost_usd": 4.734117647058824e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_142",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 555
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 960
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_142",
+        "detail": "Client case and budget parameters for campaign_27."
+      },
+      {
+        "source_id": "scope_1136",
+        "detail": "Eligible scope in Northeast for US mobile iOS users."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Top-ranking ad variant with confirmed cost per outcome of $4.74."
+      },
+      {
+        "source_id": "delivery_2036",
+        "detail": "Delivery extract for ad_127 on scope_1136."
+      },
+      {
+        "source_id": "outcome-report_4278",
+        "detail": "Featured bar order placed funnel report for delivery_2036."
+      },
+      {
+        "source_id": "outcome-report_4279",
+        "detail": "Retained order outcome report for delivery_2036."
+      },
+      {
+        "source_id": "secondary-report_2095",
+        "detail": "Featured bar substitution rate secondary report for delivery_2036."
+      },
+      {
+        "source_id": "delivery_2039",
+        "detail": "Past campaign reference delivery extract for scope_1135 (ineligible scope)."
+      }
+    ],
+    "rationale": "The past campaign delivery (delivery_2039) belongs to scope_1135, which is ineligible for the current campaign and does not provide a valid benchmark. Spending should be allocated entirely to ad_127 within the eligible scope scope_1136, as it delivers the lowest confirmed cost per outcome ($4.74) while maintaining a substitution rate of 8.11%, well within the 10% limit."
+  }
+}

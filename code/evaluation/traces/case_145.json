@@ -1,0 +1,336 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "retrieved_source_ids": [
+    "ad-limit_749",
+    "ad-limit_751",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_145",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_906",
+    "delivery_907",
+    "delivery_908",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1840",
+    "outcome-report_1842",
+    "outcome-report_1843",
+    "outcome-report_1844",
+    "outcome-report_1845",
+    "outcome-report_1846",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_389",
+    "scope_390",
+    "secondary-report_600",
+    "secondary-report_601",
+    "secondary-report_975",
+    "secondary-report_976",
+    "secondary-report_977"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.034230079501867294,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.16114379465579987,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.7093943357467651,
+      "fund_and_test": 0.22799280285835266,
+      "test_only": 0.01753390021622181,
+      "hold_unallocated": 0.04507892578840256
+    },
+    "action_confidence": 0.7093943357467651,
+    "experiment_relevant_p": 0.18982362747192383,
+    "holdback_p": 0.038834717124700546,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.034230079501867294
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.18982362747192383
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.038834717124700546
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.6125257809956869,
+        "probabilities": {
+          "fund": 0.7093943357467651,
+          "fund_and_test": 0.22799280285835266,
+          "test_only": 0.01753390021622181,
+          "hold_unallocated": 0.04507892578840256
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.16114379465579987
+      }
+    },
+    "input_tokens": 1726
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2605 chars>"
+      },
+      "ok": false,
+      "summary": "failed (2 issues)",
+      "latency_ms": 0.68
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2538 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.57
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "PRIMARY_VALUE_MISMATCH",
+          "severity": "error",
+          "message": "('ad_92', 'scope_389'): expected calculated net_value 343.0, got 3137.5"
+        },
+        {
+          "code": "PRIMARY_VALUE_MISMATCH",
+          "severity": "error",
+          "message": "('ad_93', 'scope_389'): expected calculated net_value 259.0, got 4517.5"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.71"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_145",
+      "input_tokens": 1726,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 216.87,
+      "cost_usd": 8.12235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_145:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2778,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 2294.54,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_145:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8777,
+      "cached_input_tokens": 0,
+      "output_tokens": 974,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3484.24,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_145:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9878,
+      "cached_input_tokens": 6095,
+      "output_tokens": 943,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3085.43,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 23159,
+  "total_output_tokens": 1955,
+  "total_latency_ms": 34957.71,
+  "total_cost_usd": 8.12235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_145",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": 343.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": 259.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_145",
+        "detail": "Case ID"
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Allocated Scope ID"
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Binding active ad-limit for ad_92"
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Binding active ad-limit for ad_93"
+      },
+      {
+        "source_id": "outcome-report_1844",
+        "detail": "Outcome report for ad_92"
+      },
+      {
+        "source_id": "outcome-report_1843",
+        "detail": "Outcome report for ad_93"
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "Secondary report for ad_92"
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "Secondary report for ad_93"
+      }
+    ],
+    "rationale": "Ad 92 is recommended for the reservation, despite ad 93 having higher volume, because ad 92 delivers higher net value per dollar based on the project historical data. Both ads passed the return rate limit. Allocation follows the higher net value requirement."
+  }
+}

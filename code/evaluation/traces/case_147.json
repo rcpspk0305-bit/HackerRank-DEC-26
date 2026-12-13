@@ -1,0 +1,341 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "retrieved_source_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_147",
+    "delivery_909",
+    "delivery_910",
+    "delivery_911",
+    "outcome-report_1847",
+    "outcome-report_1848",
+    "outcome-report_1849",
+    "outcome-report_1850",
+    "outcome-report_1851",
+    "outcome-report_1852",
+    "scope_391",
+    "scope_392",
+    "secondary-report_978",
+    "secondary-report_979",
+    "secondary-report_980"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.07985934615135193,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.37258845567703247,
+      "fund_and_test": 0.5266941785812378,
+      "test_only": 0.031239526346325874,
+      "hold_unallocated": 0.0694778710603714
+    },
+    "action_confidence": 0.5266941785812378,
+    "experiment_relevant_p": 0.09686052799224854,
+    "holdback_p": 0.4880441427230835,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.07985934615135193
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.09686052799224854
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4880441427230835
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3689255714416504,
+        "probabilities": {
+          "fund": 0.37258845567703247,
+          "fund_and_test": 0.5266941785812378,
+          "test_only": 0.031239526346325874,
+          "hold_unallocated": 0.0694778710603714
+        }
+      }
+    },
+    "input_tokens": 977
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=732 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3076 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.42
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3142 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.72
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3136 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.6
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_001 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.53"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_147",
+      "input_tokens": 977,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 85.33,
+      "cost_usd": 4.597647058823529e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_147:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2247,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 415,
+      "thinking_level": "high",
+      "latency_ms": 2801.64,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_147:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5551,
+      "cached_input_tokens": 0,
+      "output_tokens": 1091,
+      "thinking_tokens": 608,
+      "thinking_level": "high",
+      "latency_ms": 6536.68,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_147:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 7372,
+      "cached_input_tokens": 0,
+      "output_tokens": 1109,
+      "thinking_tokens": 81,
+      "thinking_level": "high",
+      "latency_ms": 3769.76,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_147:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 8611,
+      "cached_input_tokens": 6090,
+      "output_tokens": 1103,
+      "thinking_tokens": 544,
+      "thinking_level": "high",
+      "latency_ms": 5406.22,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 24758,
+  "total_output_tokens": 4973,
+  "total_latency_ms": 54199.58,
+  "total_cost_usd": 4.597647058823529e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_147",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 21.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 42,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "copy",
+        "proposed_change": "Maintain focus on Token Spend Management visibility as it currently satisfies the no-show rate criteria.",
+        "reference": null,
+        "reason": "ad_55 is the only creative that currently meets the <= 20% no-show rate constraint.",
+        "source_id": "secondary-report_979"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54",
+          "ad_55"
+        ],
+        "varied": [
+          "ad_id"
+        ],
+        "held_fixed": [
+          "scope_391"
+        ],
+        "finding": "ad_55 meets the no-show rate limit, while ad_54 does not.",
+        "decision_rule": "Select only ad_55 due to adherence to secondary metric limits.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_147",
+        "detail": "Campaign objective and constraints."
+      },
+      {
+        "source_id": "scope_391",
+        "detail": "Eligible target scope for US Northeast."
+      },
+      {
+        "source_id": "secondary-report_979",
+        "detail": "Confirms ad_55 no-show rate meets limit."
+      },
+      {
+        "source_id": "secondary-report_978",
+        "detail": "Confirms ad_54 no-show rate exceeds limit."
+      }
+    ],
+    "rationale": "Ad_55 is the only eligible creative that satisfies the required qualified demo no-show rate of 20% or less, with a confirmed rate of 18%. Ad_54, while having a lower cost per outcome, failed the no-show rate constraint at 21%. Therefore, the full $130 budget is allocated to ad_55 within scope_391."
+  }
+}

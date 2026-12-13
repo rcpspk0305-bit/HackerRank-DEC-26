@@ -1,0 +1,321 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "retrieved_source_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_141",
+    "delivery_740",
+    "delivery_741",
+    "delivery_903",
+    "delivery_904",
+    "delivery_905",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1834",
+    "outcome-report_1835",
+    "outcome-report_1836",
+    "outcome-report_1837",
+    "outcome-report_1838",
+    "outcome-report_1839",
+    "scope_277",
+    "scope_278",
+    "scope_387",
+    "scope_388",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_972",
+    "secondary-report_973",
+    "secondary-report_974"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.11300629377365112,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.0669308677315712,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2937590777873993,
+      "fund_and_test": 0.6461532115936279,
+      "test_only": 0.016686050221323967,
+      "hold_unallocated": 0.043401673436164856
+    },
+    "action_confidence": 0.6461532115936279,
+    "experiment_relevant_p": 0.21636834740638733,
+    "holdback_p": 0.14509357511997223,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.11300629377365112
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.21636834740638733
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.14509357511997223
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.5282042821248373,
+        "probabilities": {
+          "fund": 0.2937590777873993,
+          "fund_and_test": 0.6461532115936279,
+          "test_only": 0.016686050221323967,
+          "hold_unallocated": 0.043401673436164856
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.0669308677315712
+      }
+    },
+    "input_tokens": 1338
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2563 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.54
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.65"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_141",
+      "input_tokens": 1338,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 151.55,
+      "cost_usd": 6.296470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_141:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2686,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 178,
+      "thinking_level": "high",
+      "latency_ms": 3394.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_141:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 7448,
+      "cached_input_tokens": 0,
+      "output_tokens": 893,
+      "thinking_tokens": 2630,
+      "thinking_level": "high",
+      "latency_ms": 10113.32,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 11472,
+  "total_output_tokens": 3739,
+  "total_latency_ms": 23465.91,
+  "total_cost_usd": 6.296470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_141",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 750
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "offer",
+        "proposed_change": "Refine messaging to improve pickup consistency and reduce cancellation rate below 8%.",
+        "reference": "secondary-report_972",
+        "reason": "Ad 102 currently has a 9% cancellation rate, which fails the 8% target.",
+        "source_id": null
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_101",
+          "ad_102"
+        ],
+        "varied": [
+          "creative_copy"
+        ],
+        "held_fixed": [
+          "scope",
+          "platform"
+        ],
+        "finding": "Ad 101 is eligible; Ad 102 fails the secondary limit.",
+        "decision_rule": "Only fund ads with paid_pickup_cancellation_rate <= 8%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_141",
+        "detail": "Campaign case ID"
+      },
+      {
+        "source_id": "scope_387",
+        "detail": "Eligible scope"
+      },
+      {
+        "source_id": "delivery_903",
+        "detail": "Ad 102 delivery"
+      },
+      {
+        "source_id": "delivery_904",
+        "detail": "Ad 101 delivery"
+      },
+      {
+        "source_id": "outcome-report_1835",
+        "detail": "Ad 102 outcome"
+      },
+      {
+        "source_id": "outcome-report_1837",
+        "detail": "Ad 101 outcome"
+      },
+      {
+        "source_id": "secondary-report_972",
+        "detail": "Ad 102 secondary report"
+      },
+      {
+        "source_id": "secondary-report_973",
+        "detail": "Ad 101 secondary report"
+      }
+    ],
+    "rationale": "Ad 101 is the only eligible creative that satisfies the <= 8% paid pickup cancellation rate requirement, with a confirmed cancellation rate of 6% and a cost per outcome of $5.62. Ad 102 currently exceeds the cancellation limit (9%), so it is excluded from this allocation to maintain campaign compliance."
+  }
+}
