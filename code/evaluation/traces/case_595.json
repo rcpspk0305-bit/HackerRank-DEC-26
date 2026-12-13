@@ -1,0 +1,416 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_595",
+    "delivery_2339",
+    "delivery_2340",
+    "delivery_2341",
+    "outcome-report_4911",
+    "outcome-report_4912",
+    "outcome-report_4913",
+    "outcome-report_4914",
+    "outcome-report_4915",
+    "outcome-report_4916",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357",
+    "secondary-report_2353",
+    "secondary-report_2354",
+    "secondary-report_2355"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8198786377906799,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.03416072577238083,
+      "fund_and_test": 0.05066300183534622,
+      "test_only": 0.504241406917572,
+      "hold_unallocated": 0.4109348654747009
+    },
+    "action_confidence": 0.504241406917572,
+    "experiment_relevant_p": 0.1885865032672882,
+    "holdback_p": 0.9630563259124756,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8198786377906799
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.1885865032672882
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9630563259124756
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.3389885425567627,
+        "probabilities": {
+          "fund": 0.03416072577238083,
+          "fund_and_test": 0.05066300183534622,
+          "test_only": 0.504241406917572,
+          "hold_unallocated": 0.4109348654747009
+        }
+      }
+    },
+    "input_tokens": 1039
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/1, metrics=2, limits=0",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.71
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2953 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.76
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_167",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_188",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_72",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "media_type": "image",
+      "visual_summary": "An advertisement for an Amul Parlour featuring a red storefront kiosk with the Amul logo at the top and the Amul girl mascot standing on the roof. Two staff members in red shirts are visible inside the store behind a counter. Shelves stocked with Amul products are visible in the background. Above the kiosk, the text 'ALL OF AMUL. ALL IN ONE PLACE.' is displayed against a light blue background with clouds. Below the kiosk, a location pin icon sits above text announcing the new parlour opening location, followed by a red-dotted pattern at the bottom.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ALL OF AMUL.",
+        "ALL IN ONE PLACE.",
+        "Amul",
+        "Amul Milk",
+        "Amul Milk",
+        "AMUL PARLOUR NOW OPEN AT",
+        "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+      ],
+      "offers_and_claims": [
+        "ALL OF AMUL. ALL IN ONE PLACE."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_73",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "media_type": "image",
+      "visual_summary": "An advertisement for an Amul Parlour featuring a red storefront kiosk with the Amul logo at the top and the Amul girl mascot standing on the roof. Two staff members in red shirts are visible inside the store behind a counter. Shelves stocked with Amul products are visible in the background. Above the kiosk, the text 'ALL OF AMUL. ALL IN ONE PLACE.' is displayed against a light blue background with clouds. Below the kiosk, a location pin icon sits above text announcing the new parlour opening location, followed by a red-dotted pattern at the bottom.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ALL OF AMUL.",
+        "ALL IN ONE PLACE.",
+        "Amul",
+        "Amul Milk",
+        "Amul Milk",
+        "AMUL PARLOUR NOW OPEN AT",
+        "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+      ],
+      "offers_and_claims": [
+        "ALL OF AMUL. ALL IN ONE PLACE."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_74",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.50"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_595",
+      "input_tokens": 1039,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 106.77,
+      "cost_usd": 4.889411764705882e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_595:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2583,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 113,
+      "thinking_level": "high",
+      "latency_ms": 917.1,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_595:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8010,
+      "cached_input_tokens": 0,
+      "output_tokens": 1045,
+      "thinking_tokens": 3416,
+      "thinking_level": "high",
+      "latency_ms": 10056.81,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 11632,
+  "total_output_tokens": 4608,
+  "total_latency_ms": 34005.16,
+  "total_cost_usd": 4.889411764705882e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_595",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_595",
+        "detail": "Case budget and parameters for campaign_16"
+      },
+      {
+        "source_id": "scope_1355",
+        "detail": "Nashik eligible scope for ad_71"
+      },
+      {
+        "source_id": "scope_1356",
+        "detail": "Parbhani eligible scope for ad_72"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Nashik scooping parlour ad matching placement requirements"
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Parbhani parlour ad"
+      },
+      {
+        "source_id": "delivery_2339",
+        "detail": "Historical delivery and spend for ad_71 in scope_1355"
+      },
+      {
+        "source_id": "delivery_2340",
+        "detail": "Historical delivery and spend for ad_72 in scope_1356"
+      },
+      {
+        "source_id": "outcome-report_4912",
+        "detail": "Verified eligible in-store purchases for ad_71"
+      },
+      {
+        "source_id": "secondary-report_2353",
+        "detail": "Invalid campaign code rate report for ad_71"
+      }
+    ],
+    "rationale": "We fund existing ad ad_71 in scope scope_1355 (Nashik) with USD 150.0, as it meets the placement approval requirement for Panchvati, Nashik parlour wording and storefront creative while maintaining an invalid campaign code rate of 7.69% (below the 10% limit). Ad_72 targets Parbhani and does not meet the Nashik placement requirement. Showing the correct parlour name first successfully anchors shopper location and keeps invalid code rates within limits."
+  }
+}
