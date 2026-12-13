@@ -1,0 +1,571 @@
+{
+  "case_id": "case_193",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "retrieved_source_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_193",
+    "delivery_2075",
+    "delivery_2076",
+    "delivery_2077",
+    "delivery_2078",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_4359",
+    "outcome-report_4360",
+    "outcome-report_4361",
+    "outcome-report_4362",
+    "outcome-report_4363",
+    "outcome-report_4364",
+    "outcome-report_4365",
+    "outcome-report_4366",
+    "scope_1163",
+    "scope_1164",
+    "scope_1165",
+    "scope_277",
+    "scope_278",
+    "secondary-report_2128",
+    "secondary-report_2129",
+    "secondary-report_2130",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6377537846565247,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.05731329321861267,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.05087890103459358,
+      "fund_and_test": 0.1094314455986023,
+      "test_only": 0.20999369025230408,
+      "hold_unallocated": 0.6296960711479187
+    },
+    "action_confidence": 0.6296960711479187,
+    "experiment_relevant_p": 0.8418328166007996,
+    "holdback_p": 0.6955690979957581,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6377537846565247
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8418328166007996
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6955690979957581
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.506261428197225,
+        "probabilities": {
+          "fund": 0.05087890103459358,
+          "fund_and_test": 0.1094314455986023,
+          "test_only": 0.20999369025230408,
+          "hold_unallocated": 0.6296960711479187
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.05731329321861267
+      }
+    },
+    "input_tokens": 1410
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.93
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4479 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.86
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_101",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "media_type": "image",
+      "visual_summary": "The image is a promotional graphic for CHAGEE featuring two cup variations of a 'tearamisu' drink presented in a polaroid-style frame. On the left (labeled 1) is a layered drink with a milk base and matcha tea on top. On the right (labeled 2) is a drink with a matcha tea base, a tiramisu cream layer, and a 'silky cap' top dusted with powder. The background is a textured, off-white paper. The CHAGEE logo is centered at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "1 tearamisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "2",
+        "silky cap",
+        "2 tearamisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)"
+      ],
+      "offers_and_claims": [
+        "earthy, creamy, smooth",
+        "layered, creamy, indulgent"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_102",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media_type": "image",
+      "visual_summary": "A marketing image with a white textured background featuring two overlapping polaroid-style photos. The left photo displays a CHAGEE branded cup filled with a light brown beverage topped with a dark cocoa dusting. The right photo shows a close-up of a swirling, marbled orange-brown liquid. Handwritten-style annotations point to specific elements of the drink.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "silky cap",
+        "cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_103",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (tiramisu-teas-1-1714832280077078-01.jpg): A marketing image with a white textured background featuring two overlapping polaroid-style photos. The left photo displays a CHAGEE branded cup filled with a light brown beverage topped with a dark cocoa dusting. The right photo shows a close-up of a swirling, marbled orange-brown liquid. Handwritten-style annotations point to specific elements of the drink. | Slide 2 (tiramisu-teas-1-1714832280077078-02.jpg): The image is a promotional graphic for CHAGEE featuring two cup variations of a 'tearamisu' drink presented in a polaroid-style frame. On the left (labeled 1) is a layered drink with a milk base and matcha tea on top. On the right (labeled 2) is a drink with a matcha tea base, a tiramisu cream layer, and a 'silky cap' top dusted with powder. The background is a textured, off-white paper. The CHAGEE logo is centered at the top. | Slide 3 (tiramisu-teas-1-1714832280077078-03.jpg): A close-up shot of a CHAGEE branded paper cup on a dark brown surface, presented in a Polaroid-style frame. The cup has a yellow and brown hexagonal pattern and the CHAGEE logo. Handwritten-style notes point to components of the drink.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap",
+        "1 tearamisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "2",
+        "silky cap",
+        "2 tearamisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)",
+        "velvety, full-bodied, smooth",
+        "tearamisu Da Hong Pao Milk tea"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "silky cap",
+        "cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "earthy, creamy, smooth",
+        "velvety, full-bodied, smooth"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_104",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (tiramisu-teas-1-1714832280077078-01.jpg): A marketing image with a white textured background featuring two overlapping polaroid-style photos. The left photo displays a CHAGEE branded cup filled with a light brown beverage topped with a dark cocoa dusting. The right photo shows a close-up of a swirling, marbled orange-brown liquid. Handwritten-style annotations point to specific elements of the drink. | Slide 2 (tiramisu-teas-1-1714832280077078-02.jpg): The image is a promotional graphic for CHAGEE featuring two cup variations of a 'tearamisu' drink presented in a polaroid-style frame. On the left (labeled 1) is a layered drink with a milk base and matcha tea on top. On the right (labeled 2) is a drink with a matcha tea base, a tiramisu cream layer, and a 'silky cap' top dusted with powder. The background is a textured, off-white paper. The CHAGEE logo is centered at the top. | Slide 3 (tiramisu-teas-1-1714832280077078-03.jpg): A close-up shot of a CHAGEE branded paper cup on a dark brown surface, presented in a Polaroid-style frame. The cup has a yellow and brown hexagonal pattern and the CHAGEE logo. Handwritten-style notes point to components of the drink.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap",
+        "1 tearamisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "2",
+        "silky cap",
+        "2 tearamisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)",
+        "velvety, full-bodied, smooth",
+        "tearamisu Da Hong Pao Milk tea"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "silky cap",
+        "cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "earthy, creamy, smooth",
+        "velvety, full-bodied, smooth"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_105",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "media_type": "image",
+      "visual_summary": "Static product photo on a solid light turquoise background with no people. Three mint drinks are arranged diagonally: a tall glass of pale mint drink with white foam and crushed chocolate cookie crumbs at top-center, a frosted tall glass of white/mint drink with whipped topping and cookie crumbs at middle-right, and a short glass of iced pale mint milk with boba pearls at the base at bottom-left. Around them are holiday props: chocolate sandwich cookies with one split open showing cream on the left, a teal glitter bauble at top-left, a red ribbon at mid-left, a sprig of fresh mint leaves at bottom-left, a small blue star ornament and a red ribbed bauble at bottom-right, and a partial red layered paper decoration at top-right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Mint"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "No CTA visible in the image",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image with no motion or audio; shows three mint drinks with holiday decorations and the handwritten word 'Mint'."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_106",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (tiramisu-teas-2-1891550318706123-01.jpg): A marketing image for CHAGEE featuring a central polaroid-style frame showing a cup of milk tea with a dark cap and another smaller polaroid showing the texture of the tea. The product, 'Tearamisu Da Hong Pao Milk Tea with Cap', is displayed against a light, textured background. Annotations point to the cup's features, including its layered/creamy nature, the silky cap with cocoa dusting, the Da Hong Pao tea base, and the tiramisu base. | Slide 2 (tiramisu-teas-2-1891550318706123-02.jpg): A marketing image with a polaroid-style center showing two plastic cups of CHAGEE drinks against a dark brown background. The left cup (labeled '1') features a layered Matcha tea base and a tiramisu base. The right cup (labeled '2') shows a similar layered drink with a 'silky cap' on top. The overall composition is set on a light, textured background with branding logos and explanatory text for each drink version. | Slide 3 (tiramisu-teas-2-1891550318706123-03.jpg): A close-up advertisement featuring a single Chagee branded paper cup with a black lid, centered against a dark brown fabric background. The product is framed within a white polaroid-style border. The background is a textured light grey paper. The layout includes handwritten-style annotations pointing to the cup.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "Silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap",
+        "1 tea'ramisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "silky cap",
+        "2 tea'ramisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)",
+        "velvety, full-bodied, smooth",
+        "tearamisu Da Hong Pao Milk tea"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "Silky cap & cocoa dusting",
+        "Da Hong Pao tea",
+        "tiramisu Base",
+        "tearamisu Da Hong Pao Milk tea with Cap",
+        "earthy, creamy, smooth",
+        "velvety, full-bodied, smooth"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displaying product information and brand identity."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_175",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media_type": "image",
+      "visual_summary": "A marketing image with a white textured background featuring two overlapping polaroid-style photos. The left photo displays a CHAGEE branded cup filled with a light brown beverage topped with a dark cocoa dusting. The right photo shows a close-up of a swirling, marbled orange-brown liquid. Handwritten-style annotations point to specific elements of the drink.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "silky cap",
+        "cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_176",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media_type": "image",
+      "visual_summary": "A marketing image with a white textured background featuring two overlapping polaroid-style photos. The left photo displays a CHAGEE branded cup filled with a light brown beverage topped with a dark cocoa dusting. The right photo shows a close-up of a swirling, marbled orange-brown liquid. Handwritten-style annotations point to specific elements of the drink.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao Milk tea with Cap"
+      ],
+      "offers_and_claims": [
+        "layered, creamy, indulgent",
+        "silky cap",
+        "cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea"
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.63"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_193",
+      "input_tokens": 1410,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 163.94,
+      "cost_usd": 6.63529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_193:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3033,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 200,
+      "thinking_level": "high",
+      "latency_ms": 1151.11,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_193:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 12656,
+      "cached_input_tokens": 0,
+      "output_tokens": 1480,
+      "thinking_tokens": 4497,
+      "thinking_level": "high",
+      "latency_ms": 14359.45,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 17099,
+  "total_output_tokens": 6227,
+  "total_latency_ms": 23126.73,
+  "total_cost_usd": 6.63529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_193",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 299
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual staging and props",
+        "proposed_change": "Incorporate tangible flavor cue props such as split chocolate sandwich cookies showing cream and crumb dusting around the product staging.",
+        "reference": "Gong cha Vietnam mint series ad (ad_105) featuring side props like split chocolate sandwich cookies and fresh mint leaves on a solid background.",
+        "reason": "Mirrors successful peer visual styling to enhance product indulgence appeal and tactile engagement.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_193",
+        "detail": "Case parameters, budget USD 135.0, objective cost_per_outcome."
+      },
+      {
+        "source_id": "scope_1164",
+        "detail": "Eligible scope in Los Angeles iOS mobile Facebook feed."
+      },
+      {
+        "source_id": "scope_1163",
+        "detail": "Reference scope for delivery_2078."
+      },
+      {
+        "source_id": "delivery_2078",
+        "detail": "Reference delivery extract for ad_102."
+      },
+      {
+        "source_id": "delivery_2075",
+        "detail": "Delivery report for ad_102 resulting in 152 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_2076",
+        "detail": "Delivery report for ad_101 resulting in 120 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_4366",
+        "detail": "Outbound clicks outcome report for delivery_2078."
+      },
+      {
+        "source_id": "outcome-report_4360",
+        "detail": "Fulfilled paid featured tiramisu drink order report for delivery_2075."
+      },
+      {
+        "source_id": "outcome-report_4362",
+        "detail": "Fulfilled paid featured tiramisu drink order report for delivery_2076."
+      },
+      {
+        "source_id": "secondary-report_2128",
+        "detail": "Cancellation rate report for delivery_2075 (4.35%)."
+      },
+      {
+        "source_id": "secondary-report_2129",
+        "detail": "Cancellation rate report for delivery_2076 (5.56%)."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Campaign ad variant 101."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Campaign ad variant 102."
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Gong cha Vietnam peer ad showcasing mint series staging."
+      }
+    ],
+    "rationale": "Gong cha Vietnam cannot be used to set a direct quantitative engagement target because its audience, channel (Instagram Reels in Vietnam vs Facebook feed in Los Angeles), and market differ significantly. For fulfilled paid featured-drink orders, client spend makes sense on ad_102 in scope_1164 (Los Angeles iOS), which delivered a superior cost per outcome ($3.92 vs $4.97 for ad_101) and a 4.35% cancellation rate within the 8% limit based on delivery_2078 and subsequent deliveries. Inspired by Gong cha Vietnam's ad_105 featuring split chocolate sandwich cookies on a solid background, we recommend adding tactile cookie-crumb and cream props to the tiramisu drink staging to enhance visual indulgence."
+  }
+}
