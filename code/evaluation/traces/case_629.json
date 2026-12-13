@@ -1,0 +1,318 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "retrieved_source_ids": [
+    "ad-limit_483",
+    "ad-limit_484",
+    "ad-limit_485",
+    "ad-limit_486",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_629",
+    "delivery_1955",
+    "delivery_1956",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4108",
+    "outcome-report_4109",
+    "outcome-report_4110",
+    "outcome-report_4111",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1077",
+    "scope_1078",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_2024",
+    "secondary-report_2025",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04278995841741562,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.1764054149389267,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.15987606346607208,
+      "fund_and_test": 0.2863437831401825,
+      "test_only": 0.27606093883514404,
+      "hold_unallocated": 0.2777192294597626
+    },
+    "action_confidence": 0.2863437831401825,
+    "experiment_relevant_p": 0.0437341146171093,
+    "holdback_p": 0.911649763584137,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04278995841741562
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.0437341146171093
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.911649763584137
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.048458377520243325,
+        "probabilities": {
+          "fund": 0.15987606346607208,
+          "fund_and_test": 0.2863437831401825,
+          "test_only": 0.27606093883514404,
+          "hold_unallocated": 0.2777192294597626
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.1764054149389267
+      }
+    },
+    "input_tokens": 1707
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=660 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=5, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3428 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.42
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_629",
+      "input_tokens": 1707,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 122.57,
+      "cost_usd": 8.032941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_629:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2267,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 653.58,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_629:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8415,
+      "cached_input_tokens": 0,
+      "output_tokens": 1269,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 2807.1,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12389,
+  "total_output_tokens": 1307,
+  "total_latency_ms": 3588.55,
+  "total_cost_usd": 8.032941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_629",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 384
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_629",
+        "detail": "Campaign case and brief parameters for campaign_17."
+      },
+      {
+        "source_id": "scope_1077",
+        "detail": "Eligible scope for Greater London."
+      },
+      {
+        "source_id": "scope_1078",
+        "detail": "Eligible scope for West Midlands."
+      },
+      {
+        "source_id": "ad-limit_484",
+        "detail": "Active limit on ad_75 at scope_1077 with max spend 0 USD."
+      },
+      {
+        "source_id": "ad-limit_486",
+        "detail": "Active limit on ad_76 at scope_1078 with max spend 77 USD."
+      },
+      {
+        "source_id": "delivery_1955",
+        "detail": "Delivery metrics for ad_75 at scope_1077."
+      },
+      {
+        "source_id": "delivery_1956",
+        "detail": "Delivery metrics for ad_76 at scope_1078."
+      },
+      {
+        "source_id": "outcome-report_4108",
+        "detail": "Funnel test drive bookings for ad_75."
+      },
+      {
+        "source_id": "outcome-report_4109",
+        "detail": "Attended eligible Kangoo E-Tech test drives for ad_75."
+      },
+      {
+        "source_id": "outcome-report_4110",
+        "detail": "Funnel test drive bookings for ad_76."
+      },
+      {
+        "source_id": "outcome-report_4111",
+        "detail": "Attended eligible Kangoo E-Tech test drives for ad_76."
+      },
+      {
+        "source_id": "secondary-report_2024",
+        "detail": "Dealer no-show rate for delivery_1955."
+      },
+      {
+        "source_id": "secondary-report_2025",
+        "detail": "Dealer no-show rate for delivery_1956."
+      }
+    ],
+    "rationale": "We can use USD 77.00 in additional spend for attended eligible Kangoo E-Tech test drives in the West Midlands (scope_1078, ad_76), constrained by the active local backup capacity limit (ad-limit_486). Greater London (scope_1077, ad_75) has an active spend limit of USD 0.00 due to local appointment availability (ad-limit_484). The remaining USD 78.00 of the USD 155.00 budget is left unallocated due to these binding capacity caps."
+  }
+}
