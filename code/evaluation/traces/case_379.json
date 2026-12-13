@@ -1,0 +1,670 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "retrieved_source_ids": [
+    "ab-test_379",
+    "ad-limit_857",
+    "ad-limit_859",
+    "ad-limit_861",
+    "ad-limit_862",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_379",
+    "delivery_2219",
+    "delivery_2220",
+    "delivery_2221",
+    "outcome-report_4663",
+    "outcome-report_4665",
+    "outcome-report_4667",
+    "outcome-report_4668",
+    "outcome-report_5248",
+    "outcome-report_5249",
+    "scope_1268",
+    "scope_1269",
+    "secondary-report_2248",
+    "secondary-report_2249",
+    "secondary-report_2250",
+    "video-segment_597",
+    "video-segment_598",
+    "video-segment_599",
+    "video-segment_600",
+    "video-segment_601",
+    "video-segment_602"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.9005503058433533,
+    "ab_isolated_p": 0.05041603744029999,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.06722264736890793,
+      "fund_and_test": 0.15107423067092896,
+      "test_only": 0.6852316856384277,
+      "hold_unallocated": 0.09647141396999359
+    },
+    "action_confidence": 0.6852316856384277,
+    "experiment_relevant_p": 0.9677486419677734,
+    "holdback_p": 0.4353256821632385,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.9005503058433533
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9677486419677734
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4353256821632385
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.5803089141845703,
+        "probabilities": {
+          "fund": 0.06722264736890793,
+          "fund_and_test": 0.15107423067092896,
+          "test_only": 0.6852316856384277,
+          "hold_unallocated": 0.09647141396999359
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.05041603744029999
+      }
+    },
+    "input_tokens": 2019
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=698 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 1.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=6",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5540 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.8
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_135",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_136",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media_type": "video",
+      "visual_summary": "A man is sitting at a desk with a laptop, speaking to the camera. Behind him is a wall with framed pictures and a dark chalkboard with drawings. The final frames feature a black and white company logo followed by the company name 'CURSOR'.",
+      "audio_transcript": "One of the really cool things that we've found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code and it was not that helpful or not that enjoyable. Now they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+      "on_screen_text": [
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Having multiple agents run on a single prompt allows you to get working prototypes and demos of their work.",
+        "Quickly move through and see which result is the best."
+      ],
+      "cta_details": "Sign Up",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.0",
+          "description": "The man sitting at the laptop starts talking about the new features."
+        },
+        {
+          "range": "00:00–00:03.7",
+          "description": "Close-up of the man as he explains the benefit of using multiple agents on a single prompt."
+        },
+        {
+          "range": "00:01.0–00:02.1",
+          "description": "Wide angle view showing the desk environment."
+        },
+        {
+          "range": "00:02.1–00:03",
+          "description": "The man gestures with his hands while explaining the previous issues."
+        },
+        {
+          "range": "00:03.7–00:10.3",
+          "description": "The man concludes his explanation on how the agents provide working prototypes and demonstrates the efficiency of the new system."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_137",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media_type": "video",
+      "visual_summary": "A man is sitting at a desk with a laptop, speaking to the camera. Behind him is a wall with framed pictures and a dark chalkboard with drawings. The final frames feature a black and white company logo followed by the company name 'CURSOR'.",
+      "audio_transcript": "One of the really cool things that we've found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code and it was not that helpful or not that enjoyable. Now they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+      "on_screen_text": [
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Having multiple agents run on a single prompt allows you to get working prototypes and demos of their work.",
+        "Quickly move through and see which result is the best."
+      ],
+      "cta_details": "Sign Up",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.0",
+          "description": "The man sitting at the laptop starts talking about the new features."
+        },
+        {
+          "range": "00:00–00:03.7",
+          "description": "Close-up of the man as he explains the benefit of using multiple agents on a single prompt."
+        },
+        {
+          "range": "00:01.0–00:02.1",
+          "description": "Wide angle view showing the desk environment."
+        },
+        {
+          "range": "00:02.1–00:03",
+          "description": "The man gestures with his hands while explaining the previous issues."
+        },
+        {
+          "range": "00:03.7–00:10.3",
+          "description": "The man concludes his explanation on how the agents provide working prototypes and demonstrates the efficiency of the new system."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_138",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_185",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_186",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_206",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_207",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media_type": "video",
+      "visual_summary": "A man is sitting at a desk with a laptop, speaking to the camera. Behind him is a wall with framed pictures and a dark chalkboard with drawings. The final frames feature a black and white company logo followed by the company name 'CURSOR'.",
+      "audio_transcript": "One of the really cool things that we've found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code and it was not that helpful or not that enjoyable. Now they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+      "on_screen_text": [
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Having multiple agents run on a single prompt allows you to get working prototypes and demos of their work.",
+        "Quickly move through and see which result is the best."
+      ],
+      "cta_details": "Sign Up",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.0",
+          "description": "The man sitting at the laptop starts talking about the new features."
+        },
+        {
+          "range": "00:00–00:03.7",
+          "description": "Close-up of the man as he explains the benefit of using multiple agents on a single prompt."
+        },
+        {
+          "range": "00:01.0–00:02.1",
+          "description": "Wide angle view showing the desk environment."
+        },
+        {
+          "range": "00:02.1–00:03",
+          "description": "The man gestures with his hands while explaining the previous issues."
+        },
+        {
+          "range": "00:03.7–00:10.3",
+          "description": "The man concludes his explanation on how the agents provide working prototypes and demonstrates the efficiency of the new system."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.69"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_379",
+      "input_tokens": 2019,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 188.42,
+      "cost_usd": 9.501176470588236e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_379:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3079,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 267,
+      "thinking_level": "high",
+      "latency_ms": 1232.86,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_379:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 14952,
+      "cached_input_tokens": 0,
+      "output_tokens": 1860,
+      "thinking_tokens": 6973,
+      "thinking_level": "high",
+      "latency_ms": 19220.87,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 20050,
+  "total_output_tokens": 9150,
+  "total_latency_ms": 23873.91,
+  "total_cost_usd": 9.501176470588236e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_379",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "ad copy",
+        "proposed_change": "Test an alternative benefit-focused caption while keeping the winning open-laptop video asset, CTA ('Sign Up'), audience, placement, and destination fixed.",
+        "reference": "ad_207 ad copy: 'Open the assigned starter repository, run the tests, then submit your first review.'",
+        "reason": "To evaluate if highlighting speed and review efficiency improves conversion while preserving production clearance.",
+        "source_id": "ad_207"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "ad_206",
+          "ad_207"
+        ],
+        "varied": [
+          "video creative asset and CTA"
+        ],
+        "held_fixed": [
+          "same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination"
+        ],
+        "finding": "Arm 2 (ad_207) achieved a lower cost per outcome ($11.27 vs $15.26) and a lower secondary failure rate (8.7% vs 8.96%), meeting the 12% limit in both arms.",
+        "decision_rule": "Choose the arm with the lower cost per outcome provided the secondary failure rate is <= 12.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_207",
+          "ad_207_variant"
+        ],
+        "varied": [
+          "ad copy / caption text"
+        ],
+        "held_fixed": [
+          "winning video asset (ad_207), audience (scope_1268), placement, offer, destination, and CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the alternative caption if it achieves a lower cost per outcome than control while maintaining a first exercise test failure rate <= 12.0%.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_379",
+        "detail": "Case ID and campaign constraints"
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Northeast desktop macOS LinkedIn eligible scope"
+      },
+      {
+        "source_id": "ad_206",
+        "detail": "Arm 1 ad variant (discussion framing with closed laptop)"
+      },
+      {
+        "source_id": "ad_207",
+        "detail": "Arm 2 winning ad variant (solo presenter at open laptop meeting clearance)"
+      },
+      {
+        "source_id": "delivery_2219",
+        "detail": "Arm 1 delivery report"
+      },
+      {
+        "source_id": "delivery_2220",
+        "detail": "Arm 2 delivery report"
+      },
+      {
+        "source_id": "outcome-report_5248",
+        "detail": "Arm 1 qualifying outcomes report (31 outcomes)"
+      },
+      {
+        "source_id": "outcome-report_5249",
+        "detail": "Arm 2 qualifying outcomes report (42 outcomes)"
+      },
+      {
+        "source_id": "secondary-report_2248",
+        "detail": "Arm 1 secondary failure rate report (8.96%)"
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "Arm 2 secondary failure rate report (8.70%)"
+      },
+      {
+        "source_id": "ad-limit_861",
+        "detail": "Ad limit and clearance note for ad_206"
+      },
+      {
+        "source_id": "ad-limit_862",
+        "detail": "Ad limit and clearance note for ad_207"
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed A/B test comparison report"
+      }
+    ],
+    "rationale": "Arm 2 (ad_207) outperformed Arm 1 (ad_206), achieving a lower cost per outcome ($11.27 vs $15.26) and a lower first exercise test failure rate (8.7% vs 8.96%), both well within the 12% secondary limit. Production clearance requires the opening shot with the presenter visibly at an open laptop (present in ad_207), whereas discussion-only framing (ad_206) is outside clearance. Therefore, allocate the full $125 budget to ad_207 in the Northeast desktop scope (scope_1268), and propose a follow-up A/B test varying the caption text while keeping the winning open-laptop video asset and CTA fixed."
+  }
+}
