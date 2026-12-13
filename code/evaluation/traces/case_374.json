@@ -1,0 +1,344 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "retrieved_source_ids": [
+    "ad-limit_36",
+    "ad-limit_37",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_374",
+    "delivery_777",
+    "delivery_778",
+    "delivery_779",
+    "outcome-report_1553",
+    "outcome-report_1554",
+    "outcome-report_1555",
+    "outcome-report_1556",
+    "outcome-report_1557",
+    "outcome-report_1558",
+    "scope_305",
+    "scope_306",
+    "secondary-report_846",
+    "secondary-report_847",
+    "secondary-report_848"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.24376477301120758,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.04634742811322212,
+      "fund_and_test": 0.8212081789970398,
+      "test_only": 0.07313201576471329,
+      "hold_unallocated": 0.059312283992767334
+    },
+    "action_confidence": 0.8212081789970398,
+    "experiment_relevant_p": 0.9763595461845398,
+    "holdback_p": 0.6993972063064575,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.24376477301120758
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9763595461845398
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6993972063064575
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.7616109053293864,
+        "probabilities": {
+          "fund": 0.04634742811322212,
+          "fund_and_test": 0.8212081789970398,
+          "test_only": 0.07313201576471329,
+          "hold_unallocated": 0.059312283992767334
+        }
+      }
+    },
+    "input_tokens": 1483
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.19
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3858 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.74
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.82"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_374",
+      "input_tokens": 1483,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 185.26,
+      "cost_usd": 6.978823529411763e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_374:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2736,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 471,
+      "thinking_level": "high",
+      "latency_ms": 1931.31,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_374:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 7242,
+      "cached_input_tokens": 0,
+      "output_tokens": 1346,
+      "thinking_tokens": 4124,
+      "thinking_level": "high",
+      "latency_ms": 12672.56,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 11461,
+  "total_output_tokens": 5979,
+  "total_latency_ms": 23554.86,
+  "total_cost_usd": 6.978823529411763e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_374",
+    "allocations": [],
+    "unallocated_budget_usd": 207,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate a clear phone model compatibility check at the beginning of the ad copy, similar to the approach used in ad_32.",
+        "reference": "ad_33",
+        "reason": "Align ad_33 with the compatibility-led strategy to potentially improve conversion relevance and reduce returns.",
+        "source_id": "ad_33"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_33",
+          "ad_32"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_305",
+          "campaign_07"
+        ],
+        "finding": null,
+        "decision_rule": "Test arm with better cost_per_outcome (primary) while maintaining eligible_case_return_rate <= 10%.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 207.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_374",
+        "detail": "Targeting and budget constraints."
+      },
+      {
+        "source_id": "scope_305",
+        "detail": "Mumbai rollout scope."
+      },
+      {
+        "source_id": "scope_306",
+        "detail": "Delhi NCR rollout scope."
+      },
+      {
+        "source_id": "ad-limit_37",
+        "detail": "Binding spend cap on Mumbai rollout."
+      },
+      {
+        "source_id": "delivery_777",
+        "detail": "Historical delivery for ad_33 on scope_305."
+      },
+      {
+        "source_id": "delivery_778",
+        "detail": "Historical delivery for ad_34 on scope_306."
+      },
+      {
+        "source_id": "delivery_779",
+        "detail": "Historical delivery for ad_34 on scope_305."
+      },
+      {
+        "source_id": "outcome-report_1553",
+        "detail": "Outcome report for ad_33."
+      },
+      {
+        "source_id": "outcome-report_1555",
+        "detail": "Outcome report for ad_34 on scope_306."
+      },
+      {
+        "source_id": "outcome-report_1557",
+        "detail": "Outcome report for ad_34 on scope_305."
+      },
+      {
+        "source_id": "secondary-report_846",
+        "detail": "Return rate for ad_33."
+      },
+      {
+        "source_id": "secondary-report_847",
+        "detail": "Return rate for ad_34 on scope_306."
+      },
+      {
+        "source_id": "secondary-report_848",
+        "detail": "Return rate for ad_34 on scope_305."
+      }
+    ],
+    "rationale": "All eligible rollout placements have reached their effective spend caps (ad-limit_37 and historical delivery), leaving no capacity for additional rollout funding. A proposed A/B test comparing the current control (ad_33) against a compatibility-focused ad (ad_32) in Mumbai is feasible, with estimated costs well within the testing budget."
+  }
+}
