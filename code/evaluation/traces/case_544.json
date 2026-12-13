@@ -1,0 +1,368 @@
+{
+  "case_id": "case_544",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "retrieved_source_ids": [
+    "ad-limit_418",
+    "ad-limit_419",
+    "ad-limit_420",
+    "ad-limit_421",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_544",
+    "delivery_1847",
+    "delivery_1848",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_3881",
+    "outcome-report_3882",
+    "outcome-report_3883",
+    "outcome-report_3884",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1006",
+    "scope_1007",
+    "scope_1117",
+    "scope_1254",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "secondary-report_1916",
+    "secondary-report_1917",
+    "secondary-report_608",
+    "secondary-report_610"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04969412088394165,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.3443073630332947,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.13725875318050385,
+      "fund_and_test": 0.2043129950761795,
+      "test_only": 0.33386799693107605,
+      "hold_unallocated": 0.3245602548122406
+    },
+    "action_confidence": 0.33386799693107605,
+    "experiment_relevant_p": 0.05120695382356644,
+    "holdback_p": 0.46453720331192017,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04969412088394165
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.05120695382356644
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.46453720331192017
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.1118239959081014,
+        "probabilities": {
+          "fund": 0.13725875318050385,
+          "fund_and_test": 0.2043129950761795,
+          "test_only": 0.33386799693107605,
+          "hold_unallocated": 0.3245602548122406
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.3443073630332947
+      }
+    },
+    "input_tokens": 1865
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=621 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=6, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=621 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.32
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3037 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.43
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13.073394656s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_544",
+      "input_tokens": 1865,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 132.18,
+      "cost_usd": 8.776470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_544:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2263,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 132,
+      "thinking_level": "medium",
+      "latency_ms": 953.34,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_544:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_544:or_med:t0",
+      "input_tokens": 2797,
+      "cached_input_tokens": 2036,
+      "output_tokens": 142,
+      "thinking_tokens": 3,
+      "thinking_level": "medium",
+      "latency_ms": 8860.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_544:or_med:t1",
+      "input_tokens": 9097,
+      "cached_input_tokens": 2676,
+      "output_tokens": 1069,
+      "thinking_tokens": 440,
+      "thinking_level": "medium",
+      "latency_ms": 14635.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 16022,
+  "total_output_tokens": 1824,
+  "total_latency_ms": 24734.18,
+  "total_cost_usd": 8.776470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_544",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "spend_usd": 689.5,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 486
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1007"
+        },
+        "spend_usd": 689.5,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_544",
+        "detail": "Case and budget USD 150, cutoff 2026-07-15, objective cost_per_outcome for retained eligible Soundgear Clips orders."
+      },
+      {
+        "source_id": "scope_1006",
+        "detail": "Allocated eligible California Instagram Reels scope for ad_117."
+      },
+      {
+        "source_id": "scope_1007",
+        "detail": "Eligible Florida scope for ad_118, ranked second but unfunded after budget exhaustion."
+      },
+      {
+        "source_id": "ad-limit_419",
+        "detail": "Binding active cap USD 150 for ad_117 in scope_1006 effective 2026-07-14."
+      },
+      {
+        "source_id": "ad-limit_421",
+        "detail": "Active cap USD 75 for ad_118 in scope_1007 effective 2026-07-14."
+      },
+      {
+        "source_id": "outcome-report_3882",
+        "detail": "147 retained eligible Soundgear Clips orders for delivery_1847, reported 2026-07-04."
+      },
+      {
+        "source_id": "outcome-report_3884",
+        "detail": "105 retained eligible Soundgear Clips orders for delivery_1848, reported 2026-07-04."
+      },
+      {
+        "source_id": "secondary-report_1916",
+        "detail": "Return rate 36/486 = 7.41% for ad_117, within 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1917",
+        "detail": "Return rate 14/294 = 4.76% for ad_118, within 10% limit."
+      },
+      {
+        "source_id": "delivery_1847",
+        "detail": "California delivery for ad_117 with USD 689.50 spend."
+      },
+      {
+        "source_id": "delivery_1848",
+        "detail": "Florida delivery for ad_118 with USD 689.50 spend."
+      }
+    ],
+    "rationale": "Counting only paid, fulfilled Soundgear Clips orders retained through the return window, ad_117 in California costs $4.69 per retained order with a confirmed 7.41% return rate (36/486), within the 10% limit. ad_118 in Florida also passes at $6.57 and 4.76% (14/294), but ranks second for cost-per-outcome. Greedy allocation therefore uses the full $150 budget on ad_117 up to its binding active $150 cap, leaving $0 unallocated."
+  }
+}

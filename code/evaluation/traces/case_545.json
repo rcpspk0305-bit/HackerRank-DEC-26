@@ -1,0 +1,344 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "retrieved_source_ids": [
+    "ad-limit_119",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_545",
+    "delivery_1240",
+    "delivery_1241",
+    "outcome-report_2598",
+    "outcome-report_2599",
+    "outcome-report_2600",
+    "outcome-report_2601",
+    "scope_608",
+    "secondary-report_1309",
+    "secondary-report_1310"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.14195288717746735,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.14649848639965057,
+      "fund_and_test": 0.24814274907112122,
+      "test_only": 0.22042758762836456,
+      "hold_unallocated": 0.38493111729621887
+    },
+    "action_confidence": 0.38493111729621887,
+    "experiment_relevant_p": 0.19101034104824066,
+    "holdback_p": 0.9007517099380493,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.14195288717746735
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.19101034104824066
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9007517099380493
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.1799081563949585,
+        "probabilities": {
+          "fund": 0.14649848639965057,
+          "fund_and_test": 0.24814274907112122,
+          "test_only": 0.22042758762836456,
+          "hold_unallocated": 0.38493111729621887
+        }
+      }
+    },
+    "input_tokens": 1003
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=681 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2747 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.46
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2825 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 1.14
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2785 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.83
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_001 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.38"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_545",
+      "input_tokens": 1003,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.27,
+      "cost_usd": 4.72e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_545:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2266,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 436,
+      "thinking_level": "high",
+      "latency_ms": 2269.87,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_545:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5130,
+      "cached_input_tokens": 0,
+      "output_tokens": 966,
+      "thinking_tokens": 4454,
+      "thinking_level": "high",
+      "latency_ms": 16076.74,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_545:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 10674,
+      "cached_input_tokens": 4070,
+      "output_tokens": 996,
+      "thinking_tokens": 316,
+      "thinking_level": "high",
+      "latency_ms": 7439.81,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_545:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 12035,
+      "cached_input_tokens": 8140,
+      "output_tokens": 986,
+      "thinking_tokens": 549,
+      "thinking_level": "high",
+      "latency_ms": 8381.25,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 31108,
+  "total_output_tokens": 8725,
+  "total_latency_ms": 62638.0,
+  "total_cost_usd": 4.72e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_545",
+    "allocations": [],
+    "unallocated_budget_usd": 130.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "copy",
+        "proposed_change": "Test alternative call to action to improve conversion rate.",
+        "reference": "ad_97",
+        "reason": "Ad 97 has pending outcome data and requires further optimization to confirm efficacy.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_97",
+          "ad_98"
+        ],
+        "varied": [
+          "ad_id"
+        ],
+        "held_fixed": [
+          "scope_608"
+        ],
+        "finding": "Ad 98 is confirmed; ad 97 is pending. Cannot fund further due to caps.",
+        "decision_rule": "cost_per_outcome",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_545",
+        "detail": "Budget and success criteria."
+      },
+      {
+        "source_id": "scope_608",
+        "detail": "Scope constraints."
+      },
+      {
+        "source_id": "ad-limit_119",
+        "detail": "Ad limit for ad_98."
+      },
+      {
+        "source_id": "delivery_1240",
+        "detail": "Spend for ad_97."
+      },
+      {
+        "source_id": "delivery_1241",
+        "detail": "Spend for ad_98."
+      },
+      {
+        "source_id": "outcome-report_2600",
+        "detail": "Confirmed outcomes for ad_98."
+      },
+      {
+        "source_id": "secondary-report_1309",
+        "detail": "Secondary metric for ad_97."
+      },
+      {
+        "source_id": "secondary-report_1310",
+        "detail": "Secondary metric for ad_98."
+      }
+    ],
+    "rationale": "Ad 98 has 11 confirmed outcomes and meets the secondary metric limit, but its spend of $118.68 already exceeds the effective ad limit of $65. Ad 97 is currently pending evaluation; even if the campaign's 11 confirmed outcomes satisfy the requirement to fund unproven options, the scope's maximum spend limit of $130 is already exceeded. Thus, no further budget can be committed."
+  }
+}
