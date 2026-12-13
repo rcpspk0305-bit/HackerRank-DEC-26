@@ -1,0 +1,345 @@
+{
+  "case_id": "case_119",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "retrieved_source_ids": [
+    "ad-limit_82",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_119",
+    "delivery_887",
+    "delivery_888",
+    "delivery_889",
+    "outcome-report_1795",
+    "outcome-report_1796",
+    "outcome-report_1797",
+    "outcome-report_1799",
+    "outcome-report_1800",
+    "outcome-report_1801",
+    "outcome-report_1802",
+    "scope_377",
+    "scope_378",
+    "secondary-report_956",
+    "secondary-report_957",
+    "secondary-report_958"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.31931039690971375,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2195473164319992,
+      "fund_and_test": 0.392059326171875,
+      "test_only": 0.16813895106315613,
+      "hold_unallocated": 0.22025446593761444
+    },
+    "action_confidence": 0.392059326171875,
+    "experiment_relevant_p": 0.8633115291595459,
+    "holdback_p": 0.5736653208732605,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.31931039690971375
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8633115291595459
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5736653208732605
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.18941243489583334,
+        "probabilities": {
+          "fund": 0.2195473164319992,
+          "fund_and_test": 0.392059326171875,
+          "test_only": 0.16813895106315613,
+          "hold_unallocated": 0.22025446593761444
+        }
+      }
+    },
+    "input_tokens": 1050
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=732 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4064 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.24
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4062 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.88
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "Expecting property name enclosed in double quotes: line 112 column 7 (char 2812)"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_119",
+      "input_tokens": 1050,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 159.26,
+      "cost_usd": 4.9411764705882355e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_119:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2678,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 64,
+      "thinking_level": "high",
+      "latency_ms": 881.59,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_119:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5961,
+      "cached_input_tokens": 0,
+      "output_tokens": 1423,
+      "thinking_tokens": 4095,
+      "thinking_level": "high",
+      "latency_ms": 12149.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_119:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 11540,
+      "cached_input_tokens": 4065,
+      "output_tokens": 1422,
+      "thinking_tokens": 28,
+      "thinking_level": "high",
+      "latency_ms": 3446.76,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 21229,
+  "total_output_tokens": 7070,
+  "total_latency_ms": 20219.42,
+  "total_cost_usd": 4.9411764705882355e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_119",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "spend_usd": 268.44,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 153
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "spend_usd": 318.78,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 216
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "proposed_change": "Revise ad copy and CTA to match ad_55 ('Request a demo' with clearer AI-spend visibility messaging)",
+        "reference": "ad_55",
+        "reason": "Ad_54 delivered zero qualifying outcomes after $268.44 in spend. Since the settled cohort count is zero, a follow-up creative test is warranted per account guidelines.",
+        "source_id": "outcome-report_1799"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54",
+          "ad_160"
+        ],
+        "varied": [
+          "ad_copy",
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "channel",
+          "scope",
+          "brand"
+        ],
+        "finding": null,
+        "decision_rule": "Proceed with revised creative if cost per attended qualified demo <= $10.63 and no-show rate <= 20%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 65.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_119",
+        "detail": "Case configuration and question parameters."
+      },
+      {
+        "source_id": "scope_377",
+        "detail": "Eligible target scope for campaign 12 in Northeast US desktop."
+      },
+      {
+        "source_id": "ad-limit_82",
+        "detail": "Active delivery limit capping ad_55 spend at USD 65 on scope_377."
+      },
+      {
+        "source_id": "delivery_887",
+        "detail": "Delivery records for ad_54 on scope_377 showing $268.44 spend."
+      },
+      {
+        "source_id": "delivery_888",
+        "detail": "Delivery records for ad_55 on scope_377 showing $318.78 spend."
+      },
+      {
+        "source_id": "outcome-report_1799",
+        "detail": "Final reconciliation report for ad_54 showing 0 qualifying outcomes (settled count of zero)."
+      },
+      {
+        "source_id": "outcome-report_1797",
+        "detail": "Reconciliation report for ad_55 showing 30 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_956",
+        "detail": "No-show rate report for ad_54 (17.65%)."
+      },
+      {
+        "source_id": "secondary-report_957",
+        "detail": "No-show rate report for ad_55 (18.06%)."
+      }
+    ],
+    "rationale": "We commit USD 65.0 to ad_55 on scope_377 up to its active delivery cap, leaving USD 65.0 unallocated. Because ad_54's current cohort has a settled count of zero qualifying outcomes, we recommend and outline a follow-up creative test comparing ad_54 against a revised variant. This fits within remaining unallocated funds and meets the decision deadline."
+  }
+}

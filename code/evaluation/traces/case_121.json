@@ -1,0 +1,340 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "retrieved_source_ids": [
+    "ad-limit_57",
+    "ad-limit_58",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_121",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_798",
+    "delivery_799",
+    "delivery_800",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1595",
+    "outcome-report_1596",
+    "outcome-report_1597",
+    "outcome-report_1598",
+    "outcome-report_1599",
+    "outcome-report_1600",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_319",
+    "scope_320",
+    "secondary-report_867",
+    "secondary-report_868",
+    "secondary-report_869"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.27928608655929565,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.07458921521902084,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.07502373307943344,
+      "fund_and_test": 0.8633043169975281,
+      "test_only": 0.032131947576999664,
+      "hold_unallocated": 0.02953997254371643
+    },
+    "action_confidence": 0.8633043169975281,
+    "experiment_relevant_p": 0.9732692837715149,
+    "holdback_p": 0.4979305565357208,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.27928608655929565
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9732692837715149
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4979305565357208
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.8177390893300375,
+        "probabilities": {
+          "fund": 0.07502373307943344,
+          "fund_and_test": 0.8633043169975281,
+          "test_only": 0.032131947576999664,
+          "hold_unallocated": 0.02953997254371643
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.07458921521902084
+      }
+    },
+    "input_tokens": 1652
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3814 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.27
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_121",
+      "input_tokens": 1652,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 183.29,
+      "cost_usd": 7.774117647058822e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_121:free_medium:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2761,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 2817.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_121:free_medium:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8306,
+      "cached_input_tokens": 0,
+      "output_tokens": 1339,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 3753.84,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12719,
+  "total_output_tokens": 1377,
+  "total_latency_ms": 18076.69,
+  "total_cost_usd": 7.774117647058822e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_121",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52
+      }
+    ],
+    "unallocated_budget_usd": 132,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_218",
+        "element": "cta_and_copy",
+        "proposed_change": "Update CTA to 'Check Size' and incorporate explicit stock status in copy.",
+        "reference": "ad_93",
+        "reason": "Aligns with the request for early size cues to improve retention.",
+        "source_id": "ad_218"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current CTA)",
+          "Test (Explicit Size Availability Cue)"
+        ],
+        "varied": [
+          "CTA and Size Cue Copy"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "Creative Visuals"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: Lowest cost per retained order. Secondary: Return rate <= 10%.",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 132.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_121",
+        "detail": "Case context and goals."
+      },
+      {
+        "source_id": "scope_319",
+        "detail": "Rollout placement scope."
+      },
+      {
+        "source_id": "scope_320",
+        "detail": "Rollout placement scope."
+      },
+      {
+        "source_id": "ad-limit_58",
+        "detail": "Binding ad limit on ad_92/scope_319."
+      },
+      {
+        "source_id": "outcome-report_1595",
+        "detail": "Outcome data."
+      }
+    ],
+    "rationale": "Rollout funding is constrained by `ad-limit_58` for ad_92 in scope_319, and ad_93 is ineligible for further funding in scope_319 due to failed return rate limits. A test is proposed in California to measure if earlier size cues improve retention; the $60 budget requirement ($27 per arm + $6 setup) is well supported by the $132 unallocated balance and the deadline."
+  }
+}
