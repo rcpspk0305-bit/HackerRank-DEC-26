@@ -1,0 +1,790 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "retrieved_source_ids": [
+    "ab-test_479",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_479",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_675",
+    "delivery_676",
+    "delivery_677",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_1405",
+    "outcome-report_1406",
+    "outcome-report_1407",
+    "outcome-report_1408",
+    "outcome-report_1409",
+    "outcome-report_1410",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1117",
+    "scope_1254",
+    "scope_227",
+    "scope_228",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "secondary-report_608",
+    "secondary-report_609",
+    "secondary-report_610",
+    "secondary-report_611",
+    "secondary-report_770",
+    "secondary-report_771",
+    "secondary-report_772"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.729551374912262,
+    "ab_isolated_p": 0.9616310596466064,
+    "peer_comparable_p": 0.5827878713607788,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.08998490124940872,
+      "fund_and_test": 0.5233380794525146,
+      "test_only": 0.27789080142974854,
+      "hold_unallocated": 0.10878624022006989
+    },
+    "action_confidence": 0.5233380794525146,
+    "experiment_relevant_p": 0.695000171661377,
+    "holdback_p": 0.22387775778770447,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.729551374912262
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.695000171661377
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.22387775778770447
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.36445077260335285,
+        "probabilities": {
+          "fund": 0.08998490124940872,
+          "fund_and_test": 0.5233380794525146,
+          "test_only": 0.27789080142974854,
+          "hold_unallocated": 0.10878624022006989
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9616310596466064
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.5827878713607788
+      }
+    },
+    "input_tokens": 2097
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=621 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=9, media_calls=0",
+      "latency_ms": 0.71
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3663 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.71
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_117",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media_type": "video",
+      "visual_summary": "Two sisters travel together, running a 5K and attending a music festival while wearing JBL open-ear style headphones, demonstrating product styling, fit, and various activations.",
+      "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sister! Let's go to Salt Lake City and do a 5K, and then let's go to a music festival after. And she was like, 'Okay!' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival which was so much fun. We literally just played and quite literally danced the night away which I feel like we both needed. And then the next day it was the 5K. I was terrified because my sister is like really good at running and I'm definitely a beginner. But we were able to talk and listen to our music because of the open-sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly it was time to say goodbye. My fiancé picked me up from the airport. But yeah, I'm just grateful I have a yes-sister.",
+      "on_screen_text": [
+        "Being a long",
+        "not for the weak",
+        "actually be illegal",
+        "ask her to do",
+        "things with me",
+        "know I'm bringing",
+        "Soundgear Clips because",
+        "with their sis time",
+        "let's go to Salt Lake City",
+        "and do a 5K",
+        "music festival after",
+        "And she was like, \"Okay!\"",
+        "She also cooked",
+        "with this hairstyle",
+        "stuff like this more?",
+        "I feel like I'm",
+        "so basic",
+        "with my hair",
+        "But JBL actually",
+        "had an activation",
+        "at the festival",
+        "which was so",
+        "We literally just",
+        "played and quite literally",
+        "danced the night away",
+        "And then the next day",
+        "it was the 5K",
+        "I was terrified",
+        "because my sister is",
+        "really good",
+        "at running",
+        "and I'm definitely a",
+        "beginner",
+        "but we were able",
+        "to talk",
+        "and listen to our music because",
+        "open sound technology",
+        "on these Soundgear Clips",
+        "I'm obsessed with them",
+        "And then sadly",
+        "it was time",
+        "to say goodbye",
+        "My fiance picked",
+        "me up from",
+        "the airport",
+        "I'm just grateful",
+        "I have a yes sister"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02",
+          "description": "Sister embraces at the airport, starting their trip."
+        },
+        {
+          "range": "00:02–00:04",
+          "description": "Packing bags and getting ready for travel."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_118",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "media_type": "video",
+      "visual_summary": "Two women, one wearing a pink set and running gear and the other wearing a black athletic zip-up and leggings, participate in a 5K running event in Salt Lake City. They are seen running outdoors, using JBL Soundgear Clips open-ear headphones, visiting a JBL activation booth, attending a post-run party with a DJ, and making custom keychains.",
+      "audio_transcript": "Don't waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms close to you. That what y'all said? We're in Salt Lake City, we're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. Two seconds later... You're joking! Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, Sass, I made sure to bring my JBL Soundgear Clips because I want to be able to yab and sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we push through and I love the open sound technology that they have on these, and just that I could listen to my music, but hear everything around me because my favorite thing about running clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So, thanks mom for a built-in bestie. We stop by the JBL activation at the end and made these cute little keychains. Oh wow, we had so much freaking fun!",
+      "on_screen_text": [
+        "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "...her two seconds later"
+      ],
+      "offers_and_claims": [
+        "JBL Soundgear Clips open sound technology allows listening to music while hearing surrounding sounds"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:04.4",
+          "description": "One of the sisters running outdoors giving running advice while wearing pink athletic wear and JBL headphones."
+        },
+        {
+          "range": "00:00.4–00:01.7",
+          "description": "Close-up of the woman running and talking to the camera."
+        },
+        {
+          "range": "00:01.7–00:03.2",
+          "description": "The woman continues jogging along a residential street."
+        },
+        {
+          "range": "00:03.2–00:04.4",
+          "description": "Panning shot showing the runner and her surroundings."
+        },
+        {
+          "range": "00:04.4–00:10.2",
+          "description": "Both sisters together in a hotel room in Salt Lake City talking about doing a 5K."
+        },
+        {
+          "range": "00:31.7–00:33.0",
+          "description": "Participants running past a street intersection with a dog joining the run."
+        },
+        {
+          "range": "00:33.0–00:34.6",
+          "description": "Close-up of one of the sisters running and pointing while wearing her JBL earbuds."
+        },
+        {
+          "range": "00:34.6–00:35.8",
+          "description": "POV shot running down the sidewalk past a small dog on a leash."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_119",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot showing a person's ear being fitted with an Anker soundcore AeroClip 2 open-ear earbud that features a decorative diamond-like crystal cluster attachment. The branding 'ANKER' is visible in the top-left corner.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ANKER"
+      ],
+      "offers_and_claims": [
+        "Open-ear and on-trend",
+        "Pairs the clearest calls with a look for every outfit",
+        "Calls Clear, Looks Fire"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_120",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "media_type": "video",
+      "visual_summary": "Two women, one wearing a pink set and running gear and the other wearing a black athletic zip-up and leggings, participate in a 5K running event in Salt Lake City. They are seen running outdoors, using JBL Soundgear Clips open-ear headphones, visiting a JBL activation booth, attending a post-run party with a DJ, and making custom keychains.",
+      "audio_transcript": "Don't waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms close to you. That what y'all said? We're in Salt Lake City, we're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. Two seconds later... You're joking! Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, Sass, I made sure to bring my JBL Soundgear Clips because I want to be able to yab and sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we push through and I love the open sound technology that they have on these, and just that I could listen to my music, but hear everything around me because my favorite thing about running clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So, thanks mom for a built-in bestie. We stop by the JBL activation at the end and made these cute little keychains. Oh wow, we had so much freaking fun!",
+      "on_screen_text": [
+        "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "...her two seconds later"
+      ],
+      "offers_and_claims": [
+        "JBL Soundgear Clips open sound technology allows listening to music while hearing surrounding sounds"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:04.4",
+          "description": "One of the sisters running outdoors giving running advice while wearing pink athletic wear and JBL headphones."
+        },
+        {
+          "range": "00:00.4–00:01.7",
+          "description": "Close-up of the woman running and talking to the camera."
+        },
+        {
+          "range": "00:01.7–00:03.2",
+          "description": "The woman continues jogging along a residential street."
+        },
+        {
+          "range": "00:03.2–00:04.4",
+          "description": "Panning shot showing the runner and her surroundings."
+        },
+        {
+          "range": "00:04.4–00:10.2",
+          "description": "Both sisters together in a hotel room in Salt Lake City talking about doing a 5K."
+        },
+        {
+          "range": "00:31.7–00:33.0",
+          "description": "Participants running past a street intersection with a dog joining the run."
+        },
+        {
+          "range": "00:33.0–00:34.6",
+          "description": "Close-up of one of the sisters running and pointing while wearing her JBL earbuds."
+        },
+        {
+          "range": "00:34.6–00:35.8",
+          "description": "POV shot running down the sidewalk past a small dog on a leash."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_121",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media_type": "video",
+      "visual_summary": "Two sisters travel together, running a 5K and attending a music festival while wearing JBL open-ear style headphones, demonstrating product styling, fit, and various activations.",
+      "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sister! Let's go to Salt Lake City and do a 5K, and then let's go to a music festival after. And she was like, 'Okay!' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival which was so much fun. We literally just played and quite literally danced the night away which I feel like we both needed. And then the next day it was the 5K. I was terrified because my sister is like really good at running and I'm definitely a beginner. But we were able to talk and listen to our music because of the open-sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly it was time to say goodbye. My fiancé picked me up from the airport. But yeah, I'm just grateful I have a yes-sister.",
+      "on_screen_text": [
+        "Being a long",
+        "not for the weak",
+        "actually be illegal",
+        "ask her to do",
+        "things with me",
+        "know I'm bringing",
+        "Soundgear Clips because",
+        "with their sis time",
+        "let's go to Salt Lake City",
+        "and do a 5K",
+        "music festival after",
+        "And she was like, \"Okay!\"",
+        "She also cooked",
+        "with this hairstyle",
+        "stuff like this more?",
+        "I feel like I'm",
+        "so basic",
+        "with my hair",
+        "But JBL actually",
+        "had an activation",
+        "at the festival",
+        "which was so",
+        "We literally just",
+        "played and quite literally",
+        "danced the night away",
+        "And then the next day",
+        "it was the 5K",
+        "I was terrified",
+        "because my sister is",
+        "really good",
+        "at running",
+        "and I'm definitely a",
+        "beginner",
+        "but we were able",
+        "to talk",
+        "and listen to our music because",
+        "open sound technology",
+        "on these Soundgear Clips",
+        "I'm obsessed with them",
+        "And then sadly",
+        "it was time",
+        "to say goodbye",
+        "My fiance picked",
+        "me up from",
+        "the airport",
+        "I'm just grateful",
+        "I have a yes sister"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02",
+          "description": "Sister embraces at the airport, starting their trip."
+        },
+        {
+          "range": "00:02–00:04",
+          "description": "Packing bags and getting ready for travel."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_122",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "media_type": "image",
+      "visual_summary": "A person holding up an Anker soundcore clip-on earbud in front of the camera, with the person's face blurred in the background. The background features a wall with a golden circular framed element and the person is wearing a dark t-shirt with visible white letters.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "The Anker"
+      ],
+      "offers_and_claims": [
+        "The world's clearest open-ear clip-on earbuds for calls"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_181",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media_type": "video",
+      "visual_summary": "Two sisters travel together, running a 5K and attending a music festival while wearing JBL open-ear style headphones, demonstrating product styling, fit, and various activations.",
+      "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sister! Let's go to Salt Lake City and do a 5K, and then let's go to a music festival after. And she was like, 'Okay!' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival which was so much fun. We literally just played and quite literally danced the night away which I feel like we both needed. And then the next day it was the 5K. I was terrified because my sister is like really good at running and I'm definitely a beginner. But we were able to talk and listen to our music because of the open-sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly it was time to say goodbye. My fiancé picked me up from the airport. But yeah, I'm just grateful I have a yes-sister.",
+      "on_screen_text": [
+        "Being a long",
+        "not for the weak",
+        "actually be illegal",
+        "ask her to do",
+        "things with me",
+        "know I'm bringing",
+        "Soundgear Clips because",
+        "with their sis time",
+        "let's go to Salt Lake City",
+        "and do a 5K",
+        "music festival after",
+        "And she was like, \"Okay!\"",
+        "She also cooked",
+        "with this hairstyle",
+        "stuff like this more?",
+        "I feel like I'm",
+        "so basic",
+        "with my hair",
+        "But JBL actually",
+        "had an activation",
+        "at the festival",
+        "which was so",
+        "We literally just",
+        "played and quite literally",
+        "danced the night away",
+        "And then the next day",
+        "it was the 5K",
+        "I was terrified",
+        "because my sister is",
+        "really good",
+        "at running",
+        "and I'm definitely a",
+        "beginner",
+        "but we were able",
+        "to talk",
+        "and listen to our music because",
+        "open sound technology",
+        "on these Soundgear Clips",
+        "I'm obsessed with them",
+        "And then sadly",
+        "it was time",
+        "to say goodbye",
+        "My fiance picked",
+        "me up from",
+        "the airport",
+        "I'm just grateful",
+        "I have a yes sister"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02",
+          "description": "Sister embraces at the airport, starting their trip."
+        },
+        {
+          "range": "00:02–00:04",
+          "description": "Packing bags and getting ready for travel."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_200",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "media_type": "video",
+      "visual_summary": "Two women, one wearing a pink set and running gear and the other wearing a black athletic zip-up and leggings, participate in a 5K running event in Salt Lake City. They are seen running outdoors, using JBL Soundgear Clips open-ear headphones, visiting a JBL activation booth, attending a post-run party with a DJ, and making custom keychains.",
+      "audio_transcript": "Don't waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms close to you. That what y'all said? We're in Salt Lake City, we're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. Two seconds later... You're joking! Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, Sass, I made sure to bring my JBL Soundgear Clips because I want to be able to yab and sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we push through and I love the open sound technology that they have on these, and just that I could listen to my music, but hear everything around me because my favorite thing about running clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So, thanks mom for a built-in bestie. We stop by the JBL activation at the end and made these cute little keychains. Oh wow, we had so much freaking fun!",
+      "on_screen_text": [
+        "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "...her two seconds later"
+      ],
+      "offers_and_claims": [
+        "JBL Soundgear Clips open sound technology allows listening to music while hearing surrounding sounds"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:04.4",
+          "description": "One of the sisters running outdoors giving running advice while wearing pink athletic wear and JBL headphones."
+        },
+        {
+          "range": "00:00.4–00:01.7",
+          "description": "Close-up of the woman running and talking to the camera."
+        },
+        {
+          "range": "00:01.7–00:03.2",
+          "description": "The woman continues jogging along a residential street."
+        },
+        {
+          "range": "00:03.2–00:04.4",
+          "description": "Panning shot showing the runner and her surroundings."
+        },
+        {
+          "range": "00:04.4–00:10.2",
+          "description": "Both sisters together in a hotel room in Salt Lake City talking about doing a 5K."
+        },
+        {
+          "range": "00:31.7–00:33.0",
+          "description": "Participants running past a street intersection with a dog joining the run."
+        },
+        {
+          "range": "00:33.0–00:34.6",
+          "description": "Close-up of one of the sisters running and pointing while wearing her JBL earbuds."
+        },
+        {
+          "range": "00:34.6–00:35.8",
+          "description": "POV shot running down the sidewalk past a small dog on a leash."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_201",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "media_type": "video",
+      "visual_summary": "Two women, one wearing a pink set and running gear and the other wearing a black athletic zip-up and leggings, participate in a 5K running event in Salt Lake City. They are seen running outdoors, using JBL Soundgear Clips open-ear headphones, visiting a JBL activation booth, attending a post-run party with a DJ, and making custom keychains.",
+      "audio_transcript": "Don't waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms close to you. That what y'all said? We're in Salt Lake City, we're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. Two seconds later... You're joking! Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, Sass, I made sure to bring my JBL Soundgear Clips because I want to be able to yab and sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we push through and I love the open sound technology that they have on these, and just that I could listen to my music, but hear everything around me because my favorite thing about running clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So, thanks mom for a built-in bestie. We stop by the JBL activation at the end and made these cute little keychains. Oh wow, we had so much freaking fun!",
+      "on_screen_text": [
+        "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "...her two seconds later"
+      ],
+      "offers_and_claims": [
+        "JBL Soundgear Clips open sound technology allows listening to music while hearing surrounding sounds"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:04.4",
+          "description": "One of the sisters running outdoors giving running advice while wearing pink athletic wear and JBL headphones."
+        },
+        {
+          "range": "00:00.4–00:01.7",
+          "description": "Close-up of the woman running and talking to the camera."
+        },
+        {
+          "range": "00:01.7–00:03.2",
+          "description": "The woman continues jogging along a residential street."
+        },
+        {
+          "range": "00:03.2–00:04.4",
+          "description": "Panning shot showing the runner and her surroundings."
+        },
+        {
+          "range": "00:04.4–00:10.2",
+          "description": "Both sisters together in a hotel room in Salt Lake City talking about doing a 5K."
+        },
+        {
+          "range": "00:31.7–00:33.0",
+          "description": "Participants running past a street intersection with a dog joining the run."
+        },
+        {
+          "range": "00:33.0–00:34.6",
+          "description": "Close-up of one of the sisters running and pointing while wearing her JBL earbuds."
+        },
+        {
+          "range": "00:34.6–00:35.8",
+          "description": "POV shot running down the sidewalk past a small dog on a leash."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_479",
+      "input_tokens": 2097,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 278.96,
+      "cost_usd": 9.868235294117648e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_479:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3012,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 482,
+      "thinking_level": "high",
+      "latency_ms": 3204.59,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_479:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 17661,
+      "cached_input_tokens": 0,
+      "output_tokens": 1295,
+      "thinking_tokens": 1938,
+      "thinking_level": "high",
+      "latency_ms": 8560.2,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 22770,
+  "total_output_tokens": 3765,
+  "total_latency_ms": 26810.4,
+  "total_cost_usd": 9.868235294117648e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_479",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 472
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 618
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_181",
+        "element": "ad_copy",
+        "proposed_change": "Implement the tested creative edit, which includes the opening line: 'See how the clip sits around your ear before choosing a pair.'",
+        "reference": "ab-test_479, treatment arm ad_181",
+        "reason": "The treatment arm significantly outperformed the control in cost per retained order (5.87 USD vs 10.28 USD) while maintaining return rates within the 10% limit.",
+        "source_id": "ab-test_479"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_479",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media",
+          "offer",
+          "CTA",
+          "total spend"
+        ],
+        "finding": "The treatment arm (ad_181) outperformed the control (ad_117) with a lower cost per retained order (5.87 USD vs 10.28 USD) and a return rate of 8.74%.",
+        "decision_rule": "cost_per_outcome <= 10.28 USD, secondary <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_479",
+        "detail": "General case evidence."
+      },
+      {
+        "source_id": "scope_227",
+        "detail": "California scope."
+      },
+      {
+        "source_id": "ab-test_479",
+        "detail": "Proven superiority of ad_181."
+      },
+      {
+        "source_id": "outcome-report_1406",
+        "detail": "108 retained orders for ad_117."
+      },
+      {
+        "source_id": "outcome-report_1408",
+        "detail": "189 retained orders for ad_181."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_479) confirms that the proposed creative edit in ad_181 is superior, reducing cost per retained order to 5.87 USD (down from 10.28 USD) while meeting the return rate limit. The team should adopt this edit in California immediately. To date, 297 paid and fulfilled orders have been kept through the return window (108 from the control and 189 from the treatment)."
+  }
+}

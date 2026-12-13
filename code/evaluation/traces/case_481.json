@@ -1,0 +1,320 @@
+{
+  "case_id": "case_481",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "retrieved_source_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_481",
+    "delivery_1184",
+    "delivery_1185",
+    "delivery_1186",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_2474",
+    "outcome-report_2475",
+    "outcome-report_2476",
+    "outcome-report_2477",
+    "outcome-report_2478",
+    "outcome-report_2479",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_1148",
+    "scope_1222",
+    "scope_279",
+    "scope_280",
+    "scope_281",
+    "scope_282",
+    "scope_572",
+    "scope_573",
+    "secondary-report_1253",
+    "secondary-report_1254",
+    "secondary-report_1255",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.16696596145629883,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.10409605503082275,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.5536013841629028,
+      "fund_and_test": 0.3487207591533661,
+      "test_only": 0.02740158513188362,
+      "hold_unallocated": 0.07027627527713776
+    },
+    "action_confidence": 0.5536013841629028,
+    "experiment_relevant_p": 0.236957386136055,
+    "holdback_p": 0.14257942140102386,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.16696596145629883
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.236957386136055
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.14257942140102386
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.4048018455505371,
+        "probabilities": {
+          "fund": 0.5536013841629028,
+          "fund_and_test": 0.3487207591533661,
+          "test_only": 0.02740158513188362,
+          "hold_unallocated": 0.07027627527713776
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.10409605503082275
+      }
+    },
+    "input_tokens": 1547
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=691 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.19
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3405 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.59
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.55"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_481",
+      "input_tokens": 1547,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 196.78,
+      "cost_usd": 7.28e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_481:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2678,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 114,
+      "thinking_level": "high",
+      "latency_ms": 944.16,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_481:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 9503,
+      "cached_input_tokens": 0,
+      "output_tokens": 1221,
+      "thinking_tokens": 3233,
+      "thinking_level": "high",
+      "latency_ms": 9804.33,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13728,
+  "total_output_tokens": 4606,
+  "total_latency_ms": 14453.13,
+  "total_cost_usd": 7.28e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_481",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "spend_usd": 283.2,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 350
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "spend_usd": 283.2,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "video_and_copy",
+        "proposed_change": "Scale allocation to ad_107 which features the Payment Link workflow demonstration.",
+        "reference": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "reason": "ad_107 achieves the lowest cost per completed test-mode checkout ($3.73) while respecting the misrouting rate cap.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_481",
+        "detail": "Case ID and parameters for the marketing request."
+      },
+      {
+        "source_id": "scope_572",
+        "detail": "Eligible scope for US Eastern desktop ChromeOS merchants."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Winning ad variant ad_107 with cost per outcome of $3.73."
+      },
+      {
+        "source_id": "delivery_1184",
+        "detail": "Historical delivery record for ad_107 in scope_572 showing $283.20 spend and 76 outcomes."
+      },
+      {
+        "source_id": "outcome-report_2475",
+        "detail": "Qualifying outcome report for ad_107 (first completed test-mode checkouts)."
+      },
+      {
+        "source_id": "secondary-report_1253",
+        "detail": "Secondary metric report confirming live_mode_misrouting_rate of 2.0% (meets limit <= 2%)."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Alternative eligible ad variant ad_108 with cost per outcome of $5.06."
+      },
+      {
+        "source_id": "delivery_1185",
+        "detail": "Historical delivery record for ad_108 in scope_572 showing $283.20 spend and 56 outcomes."
+      }
+    ],
+    "rationale": "Ad ad_107 in US Eastern desktop scope scope_572 earns the next $140 by delivering the lowest cost per completed test-mode checkout ($3.73 per outcome) while safely meeting the 2% live-mode misrouting rate cap. Ad ad_108 yields a higher cost per outcome ($5.06) and is outranked. Historical spend for ad_107 is $283.20 across 76 qualifying outcomes."
+  }
+}

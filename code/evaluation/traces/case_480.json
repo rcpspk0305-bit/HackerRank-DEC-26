@@ -1,0 +1,309 @@
+{
+  "case_id": "case_480",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "retrieved_source_ids": [
+    "ad-limit_378",
+    "ad-limit_379",
+    "ad-limit_380",
+    "ad-limit_381",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_480",
+    "delivery_1773",
+    "delivery_1774",
+    "outcome-report_3725",
+    "outcome-report_3726",
+    "outcome-report_3727",
+    "outcome-report_3728",
+    "scope_955",
+    "scope_956",
+    "secondary-report_1842",
+    "secondary-report_1843"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03439591825008392,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.16466835141181946,
+      "fund_and_test": 0.1297832578420639,
+      "test_only": 0.43166258931159973,
+      "hold_unallocated": 0.2738857567310333
+    },
+    "action_confidence": 0.43166258931159973,
+    "experiment_relevant_p": 0.03699059784412384,
+    "holdback_p": 0.543876051902771,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03439591825008392
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03699059784412384
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.543876051902771
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.24221678574879965,
+        "probabilities": {
+          "fund": 0.16466835141181946,
+          "fund_and_test": 0.1297832578420639,
+          "test_only": 0.43166258931159973,
+          "hold_unallocated": 0.2738857567310333
+        }
+      }
+    },
+    "input_tokens": 1119
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2317 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 1.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2175 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.27
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\nallocations.1.allocation_usd\n  Input should be greater than 0 [type=greater_than, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/greater_than"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_480",
+      "input_tokens": 1119,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 116.74,
+      "cost_usd": 5.265882352941176e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_480:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2240,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 497,
+      "thinking_level": "high",
+      "latency_ms": 4576.64,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_480:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5491,
+      "cached_input_tokens": 0,
+      "output_tokens": 907,
+      "thinking_tokens": 3243,
+      "thinking_level": "high",
+      "latency_ms": 10166.46,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_480:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9748,
+      "cached_input_tokens": 0,
+      "output_tokens": 853,
+      "thinking_tokens": 196,
+      "thinking_level": "high",
+      "latency_ms": 3499.59,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 18598,
+  "total_output_tokens": 5718,
+  "total_latency_ms": 42588.13,
+  "total_cost_usd": 5.265882352941176e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_480",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 320
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_956"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 304
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_480",
+        "detail": "Case ID"
+      },
+      {
+        "source_id": "scope_955",
+        "detail": "Scope 955"
+      },
+      {
+        "source_id": "scope_956",
+        "detail": "Scope 956"
+      },
+      {
+        "source_id": "ad-limit_379",
+        "detail": "Ad Limit 379"
+      },
+      {
+        "source_id": "ad-limit_381",
+        "detail": "Ad Limit 381"
+      },
+      {
+        "source_id": "outcome-report_3726",
+        "detail": "Outcome Report 3726"
+      },
+      {
+        "source_id": "outcome-report_3728",
+        "detail": "Outcome Report 3728"
+      },
+      {
+        "source_id": "secondary-report_1842",
+        "detail": "Secondary Report 1842"
+      },
+      {
+        "source_id": "secondary-report_1843",
+        "detail": "Secondary Report 1843"
+      },
+      {
+        "source_id": "delivery_1773",
+        "detail": "Delivery 1773"
+      },
+      {
+        "source_id": "delivery_1774",
+        "detail": "Delivery 1774"
+      }
+    ],
+    "rationale": "ad_58 at scope_955 is the most efficient channel for first confirmed two-channel cross-posts (cost $5.17 per outcome). Given the $135 budget and active limits, I am allocating the entire amount to ad_58 at scope_955 to maximize results."
+  }
+}

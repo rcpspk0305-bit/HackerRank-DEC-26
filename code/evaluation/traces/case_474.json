@@ -1,0 +1,465 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "retrieved_source_ids": [
+    "ab-test_474",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_474",
+    "delivery_681",
+    "delivery_682",
+    "delivery_683",
+    "outcome-report_1417",
+    "outcome-report_1418",
+    "outcome-report_1419",
+    "outcome-report_1420",
+    "outcome-report_1421",
+    "outcome-report_1422",
+    "scope_231",
+    "scope_232",
+    "secondary-report_777",
+    "secondary-report_778",
+    "secondary-report_779"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8372096419334412,
+    "ab_isolated_p": 0.9335421323776245,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.10411068797111511,
+      "fund_and_test": 0.45683449506759644,
+      "test_only": 0.3259100019931793,
+      "hold_unallocated": 0.11314480751752853
+    },
+    "action_confidence": 0.45683449506759644,
+    "experiment_relevant_p": 0.7897877097129822,
+    "holdback_p": 0.31725025177001953,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8372096419334412
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7897877097129822
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.31725025177001953
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.27577932675679523,
+        "probabilities": {
+          "fund": 0.10411068797111511,
+          "fund_and_test": 0.45683449506759644,
+          "test_only": 0.3259100019931793,
+          "hold_unallocated": 0.11314480751752853
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9335421323776245
+      }
+    },
+    "input_tokens": 1376
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.22
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.46
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4526 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.84
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_123",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_124",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring the Bose Coastal Limited-Edition Collection, showcasing light blue over-ear headphones and matching earbuds on a blue background. A young woman wearing a denim jacket and the light blue Bose headphones dances and poses, while text overlays highlight the product names.",
+      "audio_transcript": "Upbeat background music with rhythmic beats.",
+      "on_screen_text": [
+        "BOSE",
+        "COASTAL LIMITED-EDITION COLLECTION",
+        "Soak up",
+        "Soak up epic sound",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "offers_and_claims": [
+        "Limited-edition Coastal Collection",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "cta_details": "Check availability",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "Displays the Bose Coastal Limited-Edition Collection with headphones and earbuds stacked against a blue background."
+        },
+        {
+          "range": "00:01.7–00:05.5",
+          "description": "A woman wearing a denim jacket and light blue Bose headphones poses and dances against a blue background with text overlays."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_125",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_126",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring the Bose Coastal Limited-Edition Collection, showcasing light blue over-ear headphones and matching earbuds on a blue background. A young woman wearing a denim jacket and the light blue Bose headphones dances and poses, while text overlays highlight the product names.",
+      "audio_transcript": "Upbeat background music with rhythmic beats.",
+      "on_screen_text": [
+        "BOSE",
+        "COASTAL LIMITED-EDITION COLLECTION",
+        "Soak up",
+        "Soak up epic sound",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "offers_and_claims": [
+        "Limited-edition Coastal Collection",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "cta_details": "Check availability",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "Displays the Bose Coastal Limited-Edition Collection with headphones and earbuds stacked against a blue background."
+        },
+        {
+          "range": "00:01.7–00:05.5",
+          "description": "A woman wearing a denim jacket and light blue Bose headphones poses and dances against a blue background with text overlays."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_182",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.46"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_474",
+      "input_tokens": 1376,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 179.67,
+      "cost_usd": 6.475294117647059e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_474:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2999,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 69,
+      "thinking_level": "high",
+      "latency_ms": 816.68,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_474:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7501,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 16,
+      "thinking_level": "high",
+      "latency_ms": 819.38,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_474:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 8221,
+      "cached_input_tokens": 6076,
+      "output_tokens": 1575,
+      "thinking_tokens": 3540,
+      "thinking_level": "high",
+      "latency_ms": 11359.4,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 20097,
+  "total_output_tokens": 5250,
+  "total_latency_ms": 20442.45,
+  "total_cost_usd": 6.475294117647059e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_474",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3725.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6749.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 744
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line: added 'Check availability for the Coastal Collection open earbuds first.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_182) generated $6,749.68 net value across 176 retained orders with a 7.53% return rate, outperforming Arm A (ad_123) which generated $3,725.68 net value across 104 retained orders with a 6.61% return rate. Both arms met the <=8.0% return rate limit.",
+        "decision_rule": "Choose the arm with the highest confirmed net value that satisfies the secondary return rate limit (<= 8.0%).",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_474",
+        "detail": "Case parameters and budget for New York."
+      },
+      {
+        "source_id": "scope_231",
+        "detail": "Eligible scope in New York (iOS mobile)."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Control ad variant (Shop Sport Open Earbuds)."
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Treatment ad variant with creative edit ('Check availability for the Coastal Collection open earbuds first.')."
+      },
+      {
+        "source_id": "ab-test_474",
+        "detail": "Completed A/B test comparing control ad_123 and treatment ad_182."
+      },
+      {
+        "source_id": "delivery_681",
+        "detail": "Delivery record for ad_123 in New York."
+      },
+      {
+        "source_id": "delivery_682",
+        "detail": "Delivery record for ad_182 in New York."
+      },
+      {
+        "source_id": "outcome-report_1417",
+        "detail": "Funnel outcome report for ad_123."
+      },
+      {
+        "source_id": "outcome-report_1418",
+        "detail": "Success outcome report for ad_123."
+      },
+      {
+        "source_id": "outcome-report_1419",
+        "detail": "Funnel outcome report for ad_182."
+      },
+      {
+        "source_id": "outcome-report_1420",
+        "detail": "Success outcome report for ad_182."
+      },
+      {
+        "source_id": "secondary-report_777",
+        "detail": "Secondary return rate report for ad_123."
+      },
+      {
+        "source_id": "secondary-report_778",
+        "detail": "Secondary return rate report for ad_182."
+      }
+    ],
+    "rationale": "Yes, the team can confidently apply the proposed creative edit in New York before the next flight. The A/B test (ab-test_474) demonstrated that treatment ad ad_182 successfully met the return rate limit (7.53% <= 8.0%) while significantly outperforming control ad ad_123 in net contribution ($6,749.68 vs. $3,725.68) and retained orders (176 vs. 104). Consequently, the entire $155.00 budget for scope_231 is allocated to the winning creative variant ad_182."
+  }
+}
