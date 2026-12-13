@@ -1,0 +1,556 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "retrieved_source_ids": [
+    "ad-limit_54",
+    "ad-limit_55",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_490",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "delivery_795",
+    "delivery_796",
+    "delivery_797",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1589",
+    "outcome-report_1590",
+    "outcome-report_1591",
+    "outcome-report_1592",
+    "outcome-report_1593",
+    "outcome-report_1594",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "scope_317",
+    "scope_318",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595",
+    "secondary-report_864",
+    "secondary-report_865",
+    "secondary-report_866"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6964778900146484,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.5369560122489929,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.0432228222489357,
+      "fund_and_test": 0.8927712440490723,
+      "test_only": 0.03844141587615013,
+      "hold_unallocated": 0.025564558804035187
+    },
+    "action_confidence": 0.8927712440490723,
+    "experiment_relevant_p": 0.9699997305870056,
+    "holdback_p": 0.5070376396179199,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6964778900146484
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9699997305870056
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5070376396179199
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.8570283253987631,
+        "probabilities": {
+          "fund": 0.0432228222489357,
+          "fund_and_test": 0.8927712440490723,
+          "test_only": 0.03844141587615013,
+          "hold_unallocated": 0.025564558804035187
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.5369560122489929
+      }
+    },
+    "input_tokens": 1742
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=660 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.53
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=5, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4758 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.7
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_168",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media_type": "image",
+      "visual_summary": "Static studio image on a light-to-dark grey gradient background with a soft spotlight beneath the vehicle. One white Renault Kangoo Van panel van, with black lower bumpers/trim, black grille, dark-tinted windshield and side windows, is centered in a three-quarter front view facing right. No people are present. Large white headline text is at top left and a large white outlined Renault diamond logo is at bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO VAN",
+        "KANGOO VAN"
+      ],
+      "offers_and_claims": [
+        "Ask a participating dealer to book a Kangoo E-Tech electric test drive"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo Van with headline text at top left and Renault diamond logo at bottom right; no movement, people, or spoken audio."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_169",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media_type": "image",
+      "visual_summary": "Static studio image on a light-to-dark grey gradient background with a soft spotlight beneath the vehicle. One white Renault Kangoo Van panel van, with black lower bumpers/trim, black grille, dark-tinted windshield and side windows, is centered in a three-quarter front view facing right. No people are present. Large white headline text is at top left and a large white outlined Renault diamond logo is at bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO VAN",
+        "KANGOO VAN"
+      ],
+      "offers_and_claims": [
+        "Ask a participating dealer to book a Kangoo E-Tech electric test drive"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo Van with headline text at top left and Renault diamond logo at bottom right; no movement, people, or spoken audio."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_75",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media_type": "image",
+      "visual_summary": "Static studio image on a light-to-dark grey gradient background with a soft spotlight beneath the vehicle. One white Renault Kangoo Van panel van, with black lower bumpers/trim, black grille, dark-tinted windshield and side windows, is centered in a three-quarter front view facing right. No people are present. Large white headline text is at top left and a large white outlined Renault diamond logo is at bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO VAN",
+        "KANGOO VAN"
+      ],
+      "offers_and_claims": [
+        "Ask a participating dealer to book a Kangoo E-Tech electric test drive"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo Van with headline text at top left and Renault diamond logo at bottom right; no movement, people, or spoken audio."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_76",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "media_type": "image",
+      "visual_summary": "Static vertical outdoor daytime image of a single white Renault Kangoo van in three-quarter front view parked on a paved street in the center-left. Background shows a green building/wall on the left and a blue brick building with windows on the right under a clear blue sky. A large diagonal shadow covers the lower foreground. No people or other vehicles are visible. White model-name text is positioned at the top left and a white Renault diamond logo is at the bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO",
+        "E-TECH ELECTRIC"
+      ],
+      "offers_and_claims": [
+        "Book a Kangoo E-Tech electric test drive with a participating Renault dealer"
+      ],
+      "cta_details": "Book Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo E-Tech Electric van parked on a street with blue and green buildings in the background, model-name text at top left, and Renault logo at bottom right."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_77",
+      "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media_type": "image",
+      "visual_summary": "A vertical advertisement featuring an orange Ford Ranger Plug-In Hybrid pickup truck parked on a wet, reflective surface in front of a dramatic, misty mountain landscape. The top half of the image shows the vehicle in a scenic outdoor setting. The bottom half is a solid black block containing large blue and white text. Various logos and award seals are visible in the upper left corner.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "2026 Ford Ranger PHEV",
+        "WHAT CAR? VAN OF THE YEAR ANNUALS 2026",
+        "DO MORE. BOOK A 72HR TEST DRIVE.",
+        "FORD RANGER® PLUG-IN HYBRID",
+        "Colour coded door handles not UK specification",
+        "READY SET Ford®"
+      ],
+      "offers_and_claims": [
+        "72HR TEST DRIVE"
+      ],
+      "cta_details": "DO MORE. BOOK A 72HR TEST DRIVE.",
+      "timestamped_events": [],
+      "model": "gemma-4-26b-a4b-it"
+    },
+    {
+      "ad_id": "ad_78",
+      "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media_type": "image",
+      "visual_summary": "The image is a split composition. The top half shows a night scene where two women are unloading boxes from the back of a white Ford E-Transit Custom van. The van's rear doors are open, revealing a well-lit interior with several blue boxes stacked inside. The bottom half features a black background with large, bold blue and white text.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "CLOCK IN,",
+        "FULLY CHARGED",
+        "Discover more today",
+        "ALL-ELECTRIC FORD E-TRANSIT® CUSTOM™",
+        "READY SET Ford"
+      ],
+      "offers_and_claims": [
+        "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant."
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemma-4-26b-a4b-it"
+    },
+    {
+      "ad_id": "ad_79",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media_type": "image",
+      "visual_summary": "Static studio image on a light-to-dark grey gradient background with a soft spotlight beneath the vehicle. One white Renault Kangoo Van panel van, with black lower bumpers/trim, black grille, dark-tinted windshield and side windows, is centered in a three-quarter front view facing right. No people are present. Large white headline text is at top left and a large white outlined Renault diamond logo is at bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO VAN",
+        "KANGOO VAN"
+      ],
+      "offers_and_claims": [
+        "Ask a participating dealer to book a Kangoo E-Tech electric test drive"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo Van with headline text at top left and Renault diamond logo at bottom right; no movement, people, or spoken audio."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_80",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "media_type": "image",
+      "visual_summary": "Static vertical outdoor daytime image of a single white Renault Kangoo van in three-quarter front view parked on a paved street in the center-left. Background shows a green building/wall on the left and a blue brick building with windows on the right under a clear blue sky. A large diagonal shadow covers the lower foreground. No people or other vehicles are visible. White model-name text is positioned at the top left and a white Renault diamond logo is at the bottom right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "RENAULT KANGOO",
+        "E-TECH ELECTRIC"
+      ],
+      "offers_and_claims": [
+        "Book a Kangoo E-Tech electric test drive with a participating Renault dealer"
+      ],
+      "cta_details": "Book Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing the white Renault Kangoo E-Tech Electric van parked on a street with blue and green buildings in the background, model-name text at top left, and Renault logo at bottom right."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_490",
+      "input_tokens": 1742,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 160.78,
+      "cost_usd": 8.197647058823529e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_490:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2669,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 224,
+      "thinking_level": "medium",
+      "latency_ms": 1090.69,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_490:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 12046,
+      "cached_input_tokens": 0,
+      "output_tokens": 1681,
+      "thinking_tokens": 3728,
+      "thinking_level": "medium",
+      "latency_ms": 11606.97,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 16457,
+  "total_output_tokens": 5683,
+  "total_latency_ms": 12864.62,
+  "total_cost_usd": 8.197647058823529e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_490",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 41.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 12,
+          "denominator": 58
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 46
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "CTA and booking cue",
+        "proposed_change": "Test clearer booking cues such as 'Book Now' compared to 'Learn More' to optimize appointment conversions.",
+        "reference": "ad_75 vs ad_76",
+        "reason": "Clearer CTAs drive engagement but must be balanced against dealer no-show rates.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_75",
+          "ad_76"
+        ],
+        "varied": [
+          "CTA and booking cue"
+        ],
+        "held_fixed": [
+          "audience",
+          "region",
+          "device",
+          "channel"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant achieving lower cost per attended test drive while maintaining dealer no-show rate <= 18%.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 41.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_490",
+        "detail": "Case and budget parameters"
+      },
+      {
+        "source_id": "scope_317",
+        "detail": "Greater London scope and cap"
+      },
+      {
+        "source_id": "scope_318",
+        "detail": "West Midlands scope and cap"
+      },
+      {
+        "source_id": "ad-limit_55",
+        "detail": "Active ad limit for ad_75 in scope_317"
+      },
+      {
+        "source_id": "outcome-report_1589",
+        "detail": "Attended test drive outcomes for delivery_795"
+      },
+      {
+        "source_id": "outcome-report_1591",
+        "detail": "Attended test drive outcomes for delivery_796"
+      },
+      {
+        "source_id": "outcome-report_1593",
+        "detail": "Attended test drive outcomes for delivery_797"
+      },
+      {
+        "source_id": "secondary-report_864",
+        "detail": "Dealer no-show rate for delivery_795"
+      },
+      {
+        "source_id": "secondary-report_865",
+        "detail": "Dealer no-show rate for delivery_796"
+      },
+      {
+        "source_id": "secondary-report_866",
+        "detail": "Dealer no-show rate for delivery_797"
+      }
+    ],
+    "rationale": "We funded the approved rollout placements for ad_75 in Greater London (scope_317) at its $85 cap and ad_76 in West Midlands (scope_318) at its $78 cap, as both met the 18% dealer no-show rate limit. Ad_76 in Greater London was excluded due to exceeding the no-show threshold at 20.69%. The remaining $41 balance in Greater London is insufficient to fund a two-arm A/B test of clearer booking cues at the required minimum of $28 per arm ($56 total), meaning the budget does not currently support the test slot."
+  }
+}

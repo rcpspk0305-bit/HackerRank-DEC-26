@@ -1,0 +1,284 @@
+{
+  "case_id": "case_492",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "retrieved_source_ids": [
+    "ad-limit_386",
+    "ad-limit_387",
+    "ad-limit_388",
+    "ad-limit_389",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_492",
+    "delivery_1787",
+    "delivery_1788",
+    "outcome-report_3753",
+    "outcome-report_3754",
+    "outcome-report_3755",
+    "outcome-report_3756",
+    "scope_966",
+    "scope_967",
+    "secondary-report_1856",
+    "secondary-report_1857"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04158129543066025,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.10084212571382523,
+      "fund_and_test": 0.12487636506557465,
+      "test_only": 0.3554534316062927,
+      "hold_unallocated": 0.4188280701637268
+    },
+    "action_confidence": 0.4188280701637268,
+    "experiment_relevant_p": 0.03600732982158661,
+    "holdback_p": 0.8268156051635742,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04158129543066025
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03600732982158661
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8268156051635742
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.22510409355163574,
+        "probabilities": {
+          "fund": 0.10084212571382523,
+          "fund_and_test": 0.12487636506557465,
+          "test_only": 0.3554534316062927,
+          "hold_unallocated": 0.4188280701637268
+        }
+      }
+    },
+    "input_tokens": 1178
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3223 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.57
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.42"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_492",
+      "input_tokens": 1178,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 90.7,
+      "cost_usd": 5.543529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_492:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2241,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 81,
+      "thinking_level": "high",
+      "latency_ms": 780.05,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_492:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5136,
+      "cached_input_tokens": 0,
+      "output_tokens": 1191,
+      "thinking_tokens": 1919,
+      "thinking_level": "high",
+      "latency_ms": 6358.36,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8555,
+  "total_output_tokens": 3213,
+  "total_latency_ms": 10908.63,
+  "total_cost_usd": 5.543529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_492",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_967"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_966"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 276,
+        "primary": {
+          "name": "net_value",
+          "value": 10648.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_967"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "net_value",
+          "value": 7624.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 276
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_492",
+        "detail": "Case parameters and budget"
+      },
+      {
+        "source_id": "scope_966",
+        "detail": "New York scope"
+      },
+      {
+        "source_id": "scope_967",
+        "detail": "Massachusetts scope"
+      },
+      {
+        "source_id": "ad-limit_387",
+        "detail": "Active spend limit of $0 for ad_123 in scope_966"
+      },
+      {
+        "source_id": "ad-limit_389",
+        "detail": "Active spend limit of $77 for ad_124 in scope_967"
+      },
+      {
+        "source_id": "delivery_1787",
+        "detail": "Delivery metrics for ad_123"
+      },
+      {
+        "source_id": "delivery_1788",
+        "detail": "Delivery metrics for ad_124"
+      },
+      {
+        "source_id": "outcome-report_3753",
+        "detail": "Outcome report for ad_123 orders placed"
+      },
+      {
+        "source_id": "outcome-report_3754",
+        "detail": "Outcome report for ad_123 retained orders"
+      },
+      {
+        "source_id": "outcome-report_3755",
+        "detail": "Outcome report for ad_124 orders placed"
+      },
+      {
+        "source_id": "outcome-report_3756",
+        "detail": "Outcome report for ad_124 retained orders"
+      },
+      {
+        "source_id": "secondary-report_1856",
+        "detail": "Return rate secondary report for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1857",
+        "detail": "Return rate secondary report for ad_124"
+      }
+    ],
+    "rationale": "We can allocate $77.00 of additional spend to ad_124 in scope_967 (Massachusetts) under its active operational capacity limit. Scope_966 (New York) is capped at $0 spend due to local stock limitations prior to the June 22 release. The remaining $78.00 of the $155.00 total budget is left unallocated due to these active capacity constraints."
+  }
+}

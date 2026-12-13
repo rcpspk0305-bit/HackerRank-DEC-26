@@ -1,0 +1,316 @@
+{
+  "case_id": "case_488",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "retrieved_source_ids": [
+    "ad-limit_382",
+    "ad-limit_383",
+    "ad-limit_384",
+    "ad-limit_385",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_488",
+    "delivery_1779",
+    "delivery_1780",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_3737",
+    "outcome-report_3738",
+    "outcome-report_3739",
+    "outcome-report_3740",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "scope_961",
+    "scope_962",
+    "secondary-report_1848",
+    "secondary-report_1849",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03713817894458771,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.24628259241580963,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.17799043655395508,
+      "fund_and_test": 0.2068895697593689,
+      "test_only": 0.1845857799053192,
+      "hold_unallocated": 0.4305341839790344
+    },
+    "action_confidence": 0.4305341839790344,
+    "experiment_relevant_p": 0.09197549521923065,
+    "holdback_p": 0.8738226294517517,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03713817894458771
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.09197549521923065
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8738226294517517
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.24071224530537924,
+        "probabilities": {
+          "fund": 0.17799043655395508,
+          "fund_and_test": 0.2068895697593689,
+          "test_only": 0.1845857799053192,
+          "hold_unallocated": 0.4305341839790344
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.24628259241580963
+      }
+    },
+    "input_tokens": 1732
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=660 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=5, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2917 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.65
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_488",
+      "input_tokens": 1732,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 193.0,
+      "cost_usd": 8.150588235294117e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_488:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2672,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 575,
+      "thinking_level": "high",
+      "latency_ms": 2499.75,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_488:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9376,
+      "cached_input_tokens": 0,
+      "output_tokens": 1075,
+      "thinking_tokens": 2904,
+      "thinking_level": "high",
+      "latency_ms": 11743.54,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13780,
+  "total_output_tokens": 4592,
+  "total_latency_ms": 32343.32,
+  "total_cost_usd": 8.150588235294117e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_488",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_488",
+        "detail": "Case ID for budget and campaign context"
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "Eligible scope for London mobile iOS users"
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "Eligible scope for West Midlands mobile Android users"
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Active limit for scope_961"
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Active limit for scope_962"
+      },
+      {
+        "source_id": "outcome-report_3738",
+        "detail": "Outcome report for ad_75"
+      },
+      {
+        "source_id": "outcome-report_3740",
+        "detail": "Outcome report for ad_76"
+      },
+      {
+        "source_id": "secondary-report_1848",
+        "detail": "Secondary report for ad_75"
+      },
+      {
+        "source_id": "secondary-report_1849",
+        "detail": "Secondary report for ad_76"
+      },
+      {
+        "source_id": "delivery_1779",
+        "detail": "Delivery report for ad_75"
+      },
+      {
+        "source_id": "delivery_1780",
+        "detail": "Delivery report for ad_76"
+      }
+    ],
+    "rationale": "The most efficient ad, ad_75 on scope_961 (cost per outcome: 3.23 USD, no-show rate: 15.62%), has an active capacity limit of 155 USD. Given the campaign budget of 155 USD, allocating the entire budget to this ad provides the highest outcome potential while adhering to all performance and capacity constraints."
+  }
+}
