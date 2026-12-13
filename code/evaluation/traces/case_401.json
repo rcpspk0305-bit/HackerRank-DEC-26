@@ -1,0 +1,446 @@
+{
+  "case_id": "case_401",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "retrieved_source_ids": [
+    "ad-limit_569",
+    "ad-limit_570",
+    "ad-limit_571",
+    "ad-limit_572",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_401",
+    "delivery_2428",
+    "delivery_2429",
+    "outcome-report_5091",
+    "outcome-report_5092",
+    "outcome-report_5093",
+    "outcome-report_5094",
+    "scope_1423",
+    "scope_1424",
+    "secondary-report_2439",
+    "secondary-report_2440"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7868008017539978,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.057195767760276794,
+      "fund_and_test": 0.4283783733844757,
+      "test_only": 0.400289922952652,
+      "hold_unallocated": 0.11413594335317612
+    },
+    "action_confidence": 0.4283783733844757,
+    "experiment_relevant_p": 0.9446630477905273,
+    "holdback_p": 0.6001260876655579,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7868008017539978
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9446630477905273
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6001260876655579
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.23783783117930093,
+        "probabilities": {
+          "fund": 0.057195767760276794,
+          "fund_and_test": 0.4283783733844757,
+          "test_only": 0.400289922952652,
+          "hold_unallocated": 0.11413594335317612
+        }
+      }
+    },
+    "input_tokens": 1256
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.38
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4926 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.64
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_157",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_158",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_46",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_47",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "media_type": "image",
+      "visual_summary": "Static photo of a data center aisle with no people. A long row of tall black server racks lines the left side receding into the distance; foreground racks show upper sections with colored indicator lights, cabling and vents, and lower sections with large beige/tan rectangular panels and black vented inserts. The right foreground floor is a white grated raised floor. Overhead fluorescent ceiling lights illuminate the aisle, which ends in a dark glass-walled corridor in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Static image of the data center aisle with black server racks on the left, white grated floor on the right, and overhead lighting; no movement, text overlay, or CTA button visible in the image itself"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_48",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "media_type": "image",
+      "visual_summary": "Static photo of a data center aisle with no people. A long row of tall black server racks lines the left side receding into the distance; foreground racks show upper sections with colored indicator lights, cabling and vents, and lower sections with large beige/tan rectangular panels and black vented inserts. The right foreground floor is a white grated raised floor. Overhead fluorescent ceiling lights illuminate the aisle, which ends in a dark glass-walled corridor in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Static image of the data center aisle with black server racks on the left, white grated floor on the right, and overhead lighting; no movement, text overlay, or CTA button visible in the image itself"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_49",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_401",
+      "input_tokens": 1256,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 108.75,
+      "cost_usd": 5.910588235294117e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_401:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3085,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 77,
+      "thinking_level": "high",
+      "latency_ms": 1028.2,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_401:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7847,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 16,
+      "thinking_level": "high",
+      "latency_ms": 715.29,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_401:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 8136,
+      "cached_input_tokens": 6075,
+      "output_tokens": 1660,
+      "thinking_tokens": 4194,
+      "thinking_level": "high",
+      "latency_ms": 13466.96,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 20324,
+  "total_output_tokens": 5997,
+  "total_latency_ms": 26493.97,
+  "total_cost_usd": 5.910588235294117e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_401",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 132
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "Ad copy and audience positioning",
+        "proposed_change": "Update ad copy to more explicitly highlight infrastructure architects and enterprise engineering leaders as the target audience for sizing guidance.",
+        "reference": "ad_47 ad_copy",
+        "reason": "Directly addresses the draft creative question on whether the sizing guide should show its audience more explicitly.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "Ad copy and visual asset (general AI factory planning vs. sizing/cost considerations & audience focus)"
+        ],
+        "held_fixed": [
+          "Platform",
+          "Channel",
+          "Objective",
+          "Success Event"
+        ],
+        "finding": null,
+        "decision_rule": "If ad_47 achieves a lower cost per unique confirmed AI factory guide download than ad_46 while maintaining failed guide delivery rate <= 8.0%, allocate scaling budget to ad_47; otherwise retain ad_46.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_401",
+        "detail": "Case configuration and $120 budget constraint."
+      },
+      {
+        "source_id": "scope_1423",
+        "detail": "Eligible scope for ad_46 in Northeast."
+      },
+      {
+        "source_id": "scope_1424",
+        "detail": "Eligible scope for ad_47 on West Coast."
+      },
+      {
+        "source_id": "ad-limit_570",
+        "detail": "Active spend clearance limit ($70) for ad_46."
+      },
+      {
+        "source_id": "ad-limit_571",
+        "detail": "Active spend clearance limit ($50) for ad_47."
+      },
+      {
+        "source_id": "delivery_2428",
+        "detail": "Historical delivery report for ad_46 with spend $434.04."
+      },
+      {
+        "source_id": "delivery_2429",
+        "detail": "Historical delivery report for ad_47 with spend $434.04."
+      },
+      {
+        "source_id": "outcome-report_5091",
+        "detail": "Form submission report for ad_46."
+      },
+      {
+        "source_id": "outcome-report_5092",
+        "detail": "Confirmed AI factory guide download report (96 outcomes) for ad_46."
+      },
+      {
+        "source_id": "outcome-report_5093",
+        "detail": "Form submission report for ad_47."
+      },
+      {
+        "source_id": "outcome-report_5094",
+        "detail": "Confirmed AI factory guide download report (72 outcomes) for ad_47."
+      },
+      {
+        "source_id": "secondary-report_2439",
+        "detail": "Failed guide delivery rate report (3.03%) for ad_46."
+      },
+      {
+        "source_id": "secondary-report_2440",
+        "detail": "Failed guide delivery rate report (5.26%) for ad_47."
+      }
+    ],
+    "rationale": "The current $120 budget is fully allocated across active limits: $70 to ad_46 (scope_1423) and $50 to ad_47 (scope_1424), leaving $0 to roll over into next week's budget. Both ad variants meet confirmed primary efficiency targets and secondary delivery safety thresholds (<= 8.0% failed delivery rate). To test the second variant later regarding explicit audience visibility for the sizing guide, a proposed A/B comparison between ad_46 and ad_47 is outlined once testing funds become available."
+  }
+}
