@@ -1,0 +1,261 @@
+{
+  "case_id": "case_57",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "retrieved_source_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_57",
+    "delivery_1964",
+    "delivery_1965",
+    "delivery_1966",
+    "delivery_1967",
+    "outcome-report_4127",
+    "outcome-report_4128",
+    "outcome-report_4129",
+    "outcome-report_4130",
+    "outcome-report_4131",
+    "outcome-report_4132",
+    "outcome-report_4133",
+    "outcome-report_4134",
+    "scope_1084",
+    "scope_1085",
+    "scope_1086",
+    "secondary-report_2032",
+    "secondary-report_2033",
+    "secondary-report_2034"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0606083981692791,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.3096523582935333,
+      "fund_and_test": 0.20308269560337067,
+      "test_only": 0.1584254503250122,
+      "hold_unallocated": 0.3288394808769226
+    },
+    "action_confidence": 0.3288394808769226,
+    "experiment_relevant_p": 0.5174623131752014,
+    "holdback_p": 0.31739485263824463,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0606083981692791
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.5174623131752014
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.31739485263824463
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.1051193078358968,
+        "probabilities": {
+          "fund": 0.3096523582935333,
+          "fund_and_test": 0.20308269560337067,
+          "test_only": 0.1584254503250122,
+          "hold_unallocated": 0.3288394808769226
+        }
+      }
+    },
+    "input_tokens": 1061
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1080 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_57",
+      "input_tokens": 1061,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 147.26,
+      "cost_usd": 4.9929411764705885e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_57:gem_med:gemma-4-26b-a4b-it:t0",
+      "input_tokens": 2278,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 621,
+      "thinking_level": null,
+      "latency_ms": 15018.01,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_57:gem_med:gemma-4-26b-a4b-it:t1",
+      "input_tokens": 7305,
+      "cached_input_tokens": 0,
+      "output_tokens": 919,
+      "thinking_tokens": 3159,
+      "thinking_level": null,
+      "latency_ms": 88269.34,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10644,
+  "total_output_tokens": 4737,
+  "total_latency_ms": 108454.95,
+  "total_cost_usd": 4.9929411764705885e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_57",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_57",
+        "detail": "Budget and objective context"
+      },
+      {
+        "source_id": "scope_1085",
+        "detail": "Eligible scope for current allocation"
+      },
+      {
+        "source_id": "delivery_1967",
+        "detail": "Reference extract used for benchmark assessment"
+      },
+      {
+        "source_id": "outcome-report_4128",
+        "detail": "Outcome data for ad_28"
+      },
+      {
+        "source_id": "secondary-report_2032",
+        "detail": "Secondary metric data for ad_28"
+      },
+      {
+        "source_id": "outcome-report_4130",
+        "detail": "Outcome data for ad_29"
+      },
+      {
+        "source_id": "secondary-report_2033",
+        "detail": "Secondary metric data for ad_29"
+      }
+    ],
+    "rationale": "The report for delivery_1967 is not a usable benchmark because it lacks data for the required success event (four_distinct_lines_active_and_ports_complete). To minimize cost per outcome, the full budget of $145.00 should be allocated to ad_28 in scope_1085, which achieved a lower cost per outcome of $5.10 and met all secondary failure rate constraints."
+  }
+}

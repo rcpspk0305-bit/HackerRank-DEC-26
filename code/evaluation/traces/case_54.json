@@ -1,0 +1,313 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "retrieved_source_ids": [
+    "ad-limit_713",
+    "ad-limit_714",
+    "ad-limit_715",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_54",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "delivery_825",
+    "delivery_826",
+    "delivery_827",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1650",
+    "outcome-report_1652",
+    "outcome-report_1653",
+    "outcome-report_1654",
+    "outcome-report_1655",
+    "outcome-report_1656",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "scope_336",
+    "scope_337",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_894",
+    "secondary-report_895",
+    "secondary-report_896"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0353175513446331,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.4089755117893219,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.6076132655143738,
+      "fund_and_test": 0.30783769488334656,
+      "test_only": 0.01850338652729988,
+      "hold_unallocated": 0.06604564934968948
+    },
+    "action_confidence": 0.6076132655143738,
+    "experiment_relevant_p": 0.027733221650123596,
+    "holdback_p": 0.19822055101394653,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0353175513446331
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.027733221650123596
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.19822055101394653
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.47681768735249835,
+        "probabilities": {
+          "fund": 0.6076132655143738,
+          "fund_and_test": 0.30783769488334656,
+          "test_only": 0.01850338652729988,
+          "hold_unallocated": 0.06604564934968948
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.4089755117893219
+      }
+    },
+    "input_tokens": 1625
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2735 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.46
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.61"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_54",
+      "input_tokens": 1625,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 207.22,
+      "cost_usd": 7.647058823529411e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_54:gem_high:gemini-3.5-flash:t0",
+      "input_tokens": 2333,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 57,
+      "thinking_level": "high",
+      "latency_ms": 18473.22,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_54:gem_high:gemini-3.5-flash:t1",
+      "input_tokens": 8369,
+      "cached_input_tokens": 0,
+      "output_tokens": 954,
+      "thinking_tokens": 4511,
+      "thinking_level": "high",
+      "latency_ms": 43233.46,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12327,
+  "total_output_tokens": 5560,
+  "total_latency_ms": 61919.69,
+  "total_cost_usd": 7.647058823529411e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_54",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 1180
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 156,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_54",
+        "detail": "Case context for campaign_09 California Fold8 switcher order evaluation."
+      },
+      {
+        "source_id": "scope_336",
+        "detail": "Eligible scope for YouTube in California targeting phone switchers (age 35-54)."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Ad variant ad_41 featuring group chats feature."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad variant ad_42 featuring Quick Share feature."
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed booking block cap of $150 for ad_41 on scope_336."
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Signed booking block cap of $71 for ad_42 on scope_336."
+      },
+      {
+        "source_id": "delivery_825",
+        "detail": "Historical delivery record for ad_41 on scope_336 with spend $1453.08."
+      },
+      {
+        "source_id": "delivery_826",
+        "detail": "Historical delivery record for ad_42 on scope_336 with spend $1453.08."
+      },
+      {
+        "source_id": "outcome-report_1654",
+        "detail": "Outcome report confirming 108 retained orders for ad_41 on scope_336."
+      },
+      {
+        "source_id": "outcome-report_1653",
+        "detail": "Outcome report confirming 156 retained orders for ad_42 on scope_336."
+      },
+      {
+        "source_id": "secondary-report_894",
+        "detail": "Secondary report confirming 7.63% return rate (90/1180) for ad_41 on scope_336."
+      },
+      {
+        "source_id": "secondary-report_895",
+        "detail": "Secondary report confirming 7.41% return rate (72/972) for ad_42 on scope_336."
+      }
+    ],
+    "rationale": "Both ad_41 (7.63%) and ad_42 (7.41%) meet the secondary return rate ceiling of <= 10.0% in scope_336. Scaling the $150 booking for ad_41 projects 11 retained orders (150 / 1453.08 * 108 = 11.15, rounded down to 11), while scaling the $71 booking for ad_42 projects 7 retained orders (71 / 1453.08 * 156 = 7.62, rounded down to 7). Thus, booking ad_41 at $150 supports more retained orders, leaving $10 unallocated from the $160 budget."
+  }
+}

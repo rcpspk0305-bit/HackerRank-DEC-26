@@ -1,0 +1,407 @@
+{
+  "case_id": "case_50",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "retrieved_source_ids": [
+    "ad-limit_09",
+    "ad-limit_10",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_50",
+    "delivery_750",
+    "delivery_751",
+    "delivery_752",
+    "outcome-report_1499",
+    "outcome-report_1500",
+    "outcome-report_1501",
+    "outcome-report_1502",
+    "outcome-report_1503",
+    "outcome-report_1504",
+    "scope_287",
+    "scope_288",
+    "secondary-report_819",
+    "secondary-report_820",
+    "secondary-report_821"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.10849186033010483,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.12994465231895447,
+      "fund_and_test": 0.6350635886192322,
+      "test_only": 0.10858979821205139,
+      "hold_unallocated": 0.12640200555324554
+    },
+    "action_confidence": 0.6350635886192322,
+    "experiment_relevant_p": 0.8960952162742615,
+    "holdback_p": 0.6389461755752563,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.10849186033010483
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8960952162742615
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6389461755752563
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.5134181181589762,
+        "probabilities": {
+          "fund": 0.12994465231895447,
+          "fund_and_test": 0.6350635886192322,
+          "test_only": 0.10858979821205139,
+          "hold_unallocated": 0.12640200555324554
+        }
+      }
+    },
+    "input_tokens": 1244
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5296 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.7
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "OpenRouter free pool failed: nvidia/nemotron-3-ultra-550b-a55b:free -> HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.64"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_50",
+      "input_tokens": 1244,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 146.91,
+      "cost_usd": 5.854117647058823e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_50:or_high:t0",
+      "input_tokens": 2410,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1328.79,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_50:or_high:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_50:gem_high:gemini-3.5-flash:t0",
+      "input_tokens": 2423,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 123,
+      "thinking_level": "high",
+      "latency_ms": 6174.54,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_50:gem_high:gemini-3.5-flash:t1",
+      "input_tokens": 6342,
+      "cached_input_tokens": 0,
+      "output_tokens": 1885,
+      "thinking_tokens": 4881,
+      "thinking_level": "high",
+      "latency_ms": 57059.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12419,
+  "total_output_tokens": 6977,
+  "total_latency_ms": 64772.82,
+  "total_cost_usd": 5.854117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_50",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68.0
+      }
+    ],
+    "unallocated_budget_usd": 51.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "ad_copy",
+        "proposed_change": "Include upfront dresser model verification instructions prior to requesting a kit.",
+        "reference": "ad_01",
+        "reason": "Reduces kit eligibility rejection rate by filtering out non-eligible dresser owners before submission.",
+        "source_id": "ad_143"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_01",
+          "ad_143"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope_id"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt ad_143 over ad_01 if it achieves lower cost per confirmed eligible kit request while keeping kit eligibility rejection rate <= 12.0%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 51.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_50",
+        "detail": "Campaign case ID case_50 for campaign_01."
+      },
+      {
+        "source_id": "scope_287",
+        "detail": "Eligible scope in New York City with scope spend cap of $99."
+      },
+      {
+        "source_id": "scope_288",
+        "detail": "Eligible scope in Chicago with scope spend cap of $68."
+      },
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Active ad limit capping spend for ad_01 in scope_287 at $47."
+      },
+      {
+        "source_id": "delivery_750",
+        "detail": "Delivery record for ad_01 in scope_287."
+      },
+      {
+        "source_id": "delivery_751",
+        "detail": "Delivery record for ad_05 in scope_288."
+      },
+      {
+        "source_id": "delivery_752",
+        "detail": "Delivery record for ad_05 in scope_287."
+      },
+      {
+        "source_id": "outcome-report_1499",
+        "detail": "Confirmed eligible kit requests report for ad_01 in scope_287."
+      },
+      {
+        "source_id": "outcome-report_1501",
+        "detail": "Confirmed eligible kit requests report for ad_05 in scope_288."
+      },
+      {
+        "source_id": "outcome-report_1503",
+        "detail": "Confirmed eligible kit requests report for ad_05 in scope_287."
+      },
+      {
+        "source_id": "secondary-report_819",
+        "detail": "Secondary rejection rate report for ad_01 in scope_287."
+      },
+      {
+        "source_id": "secondary-report_820",
+        "detail": "Secondary rejection rate report for ad_05 in scope_288."
+      },
+      {
+        "source_id": "secondary-report_821",
+        "detail": "Secondary rejection rate report for ad_05 in scope_287."
+      }
+    ],
+    "rationale": "Allocated $47.0 to ad_01 in scope_287 (NYC, bound by active cap ad-limit_10) and $68.0 to ad_05 in scope_288 (Chicago, scope cap $68), leaving $51.0 unallocated because ad_05 in scope_287 fails the 12% rejection rate threshold. The proposed NYC test comparing ad_01 and ad_143 costs $50.0 ($22 floor x 2 arms + $6 setup fee), which fits within the $51.0 available unallocated budget. With 1 delivery day and 2 fulfillment review days starting January 28, results will be ready on January 31, meeting the decision deadline."
+  }
+}

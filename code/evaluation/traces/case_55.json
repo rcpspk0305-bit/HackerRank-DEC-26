@@ -1,0 +1,309 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "retrieved_source_ids": [
+    "ad-limit_72",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_55",
+    "delivery_828",
+    "delivery_829",
+    "delivery_830",
+    "outcome-report_1657",
+    "outcome-report_1658",
+    "outcome-report_1659",
+    "outcome-report_1661",
+    "outcome-report_1662",
+    "outcome-report_1663",
+    "outcome-report_1664",
+    "scope_338",
+    "scope_339",
+    "secondary-report_897",
+    "secondary-report_898",
+    "secondary-report_899"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.32885265350341797,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.08376319706439972,
+      "fund_and_test": 0.3967290222644806,
+      "test_only": 0.3545852601528168,
+      "hold_unallocated": 0.16492260992527008
+    },
+    "action_confidence": 0.3967290222644806,
+    "experiment_relevant_p": 0.8403889536857605,
+    "holdback_p": 0.6996361613273621,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.32885265350341797
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8403889536857605
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6996361613273621
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.19563869635264078,
+        "probabilities": {
+          "fund": 0.08376319706439972,
+          "fund_and_test": 0.3967290222644806,
+          "test_only": 0.3545852601528168,
+          "hold_unallocated": 0.16492260992527008
+        }
+      }
+    },
+    "input_tokens": 1008
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3921 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.52
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_55",
+      "input_tokens": 1008,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 150.77,
+      "cost_usd": 4.743529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_55:gem_high:gemini-3.5-flash:t0",
+      "input_tokens": 2283,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 80,
+      "thinking_level": "high",
+      "latency_ms": 31872.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_55:gem_high:gemini-3.5-flash:t1",
+      "input_tokens": 5581,
+      "cached_input_tokens": 0,
+      "output_tokens": 1364,
+      "thinking_tokens": 3435,
+      "thinking_level": "high",
+      "latency_ms": 43600.36,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8872,
+  "total_output_tokens": 4917,
+  "total_latency_ms": 75629.52,
+  "total_cost_usd": 4.743529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_55",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 266.9,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 725
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 316.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 565
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "cta",
+        "proposed_change": "Change CTA from 'Learn more' to 'Download' to directly prompt guide acquisition.",
+        "reference": "ad_47",
+        "reason": "ad_46 generated 0 confirmed downloads with 'Learn more', whereas ad_47 achieved 60 downloads with 'Download'.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "cta",
+          "ad_copy",
+          "media"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform"
+        ],
+        "finding": null,
+        "decision_rule": "Select ad variant with lowest cost_per_outcome while maintaining failed_guide_delivery_rate <= 8.0%.",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 60.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_55",
+        "detail": "Case ID for DGX guide campaign"
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Eligible target scope in Northeast Facebook feed"
+      },
+      {
+        "source_id": "ad-limit_72",
+        "detail": "Active limit restricting spend on ad_47 to $60"
+      },
+      {
+        "source_id": "delivery_828",
+        "detail": "Ad delivery record for ad_46"
+      },
+      {
+        "source_id": "delivery_829",
+        "detail": "Ad delivery record for ad_47"
+      },
+      {
+        "source_id": "outcome-report_1661",
+        "detail": "Outcome report confirming 0 downloads for ad_46"
+      },
+      {
+        "source_id": "outcome-report_1659",
+        "detail": "Outcome report confirming 60 downloads for ad_47"
+      },
+      {
+        "source_id": "secondary-report_897",
+        "detail": "Secondary metric report for ad_46"
+      },
+      {
+        "source_id": "secondary-report_898",
+        "detail": "Secondary metric report for ad_47"
+      }
+    ],
+    "rationale": "We commit $60 to ad_47 under scope_338, which is constrained by active cap ad-limit_72, achieving a confirmed cost per outcome of $5.28 and a 5.31% failed guide delivery rate. Ad_46 produced zero confirmed downloads (outcome-report_1661), making its primary metric unavailable and ineligible for allocation, leaving $60 unallocated. Since ad_46's settled count is zero, we propose a follow-up creative test comparing ad_46 against ad_47 (or an updated CTA/copy variant) funded within the remaining $60 testing allowance."
+  }
+}
