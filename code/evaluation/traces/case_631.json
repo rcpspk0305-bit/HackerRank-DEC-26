@@ -1,0 +1,475 @@
+{
+  "case_id": "case_631",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "retrieved_source_ids": [
+    "ad-limit_621",
+    "ad-limit_622",
+    "ad-limit_623",
+    "ad-limit_624",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_631",
+    "delivery_2465",
+    "delivery_2466",
+    "delivery_2467",
+    "outcome-report_5165",
+    "outcome-report_5166",
+    "outcome-report_5167",
+    "outcome-report_5168",
+    "outcome-report_5169",
+    "outcome-report_5170",
+    "scope_1451",
+    "scope_1452",
+    "secondary-report_2476",
+    "secondary-report_2477",
+    "secondary-report_2478"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.5654730796813965,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.14372794330120087,
+      "fund_and_test": 0.7251787185668945,
+      "test_only": 0.0793556421995163,
+      "hold_unallocated": 0.05173766613006592
+    },
+    "action_confidence": 0.7251787185668945,
+    "experiment_relevant_p": 0.8354069590568542,
+    "holdback_p": 0.4803834557533264,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.5654730796813965
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8354069590568542
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4803834557533264
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.6335716247558594,
+        "probabilities": {
+          "fund": 0.14372794330120087,
+          "fund_and_test": 0.7251787185668945,
+          "test_only": 0.0793556421995163,
+          "hold_unallocated": 0.05173766613006592
+        }
+      }
+    },
+    "input_tokens": 1296
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=681 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.36
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5946 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.87
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_100",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "media_type": "image",
+      "visual_summary": "Static indoor lifestyle photo in a room with beige walls and floor. Top-left foreground shows a white PUMA leaping-cat logo over a partial wall with green paint marks. Center background: one woman standing wearing a black crop top, red-and-black striped long-sleeve hooded top, long red plaid skirt, and red sneakers. Right foreground: one man seated on a red speaker box wearing a black cap, red t-shirt, dark patterned tracksuit with orange side stripes, and red PUMA sneakers with white soles. Left side: a wooden table/bench holding one silver boombox with two speakers. Right side: a metal three-tier rolling cart with one small electric fan on top. Four colorful posters are mounted on the back wall.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Early Access and much more are waiting for you on the PUMA App"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing two models in PUMA clothing and red sneakers in a styled indoor room with a boombox, fan, cart, posters, and PUMA logo in the top-left corner; no motion, spoken audio, or on-image CTA button."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_174",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "media_type": "image",
+      "visual_summary": "Static indoor lifestyle photo in a room with beige walls and floor. Top-left foreground shows a white PUMA leaping-cat logo over a partial wall with green paint marks. Center background: one woman standing wearing a black crop top, red-and-black striped long-sleeve hooded top, long red plaid skirt, and red sneakers. Right foreground: one man seated on a red speaker box wearing a black cap, red t-shirt, dark patterned tracksuit with orange side stripes, and red PUMA sneakers with white soles. Left side: a wooden table/bench holding one silver boombox with two speakers. Right side: a metal three-tier rolling cart with one small electric fan on top. Four colorful posters are mounted on the back wall.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Early Access and much more are waiting for you on the PUMA App"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing two models in PUMA clothing and red sneakers in a styled indoor room with a boombox, fan, cart, posters, and PUMA logo in the top-left corner; no motion, spoken audio, or on-image CTA button."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_97",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "media_type": "image",
+      "visual_summary": "Static indoor lifestyle photo in a room with beige walls and floor. Top-left foreground shows a white PUMA leaping-cat logo over a partial wall with green paint marks. Center background: one woman standing wearing a black crop top, red-and-black striped long-sleeve hooded top, long red plaid skirt, and red sneakers. Right foreground: one man seated on a red speaker box wearing a black cap, red t-shirt, dark patterned tracksuit with orange side stripes, and red PUMA sneakers with white soles. Left side: a wooden table/bench holding one silver boombox with two speakers. Right side: a metal three-tier rolling cart with one small electric fan on top. Four colorful posters are mounted on the back wall.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Early Access and much more are waiting for you on the PUMA App"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing two models in PUMA clothing and red sneakers in a styled indoor room with a boombox, fan, cart, posters, and PUMA logo in the top-left corner; no motion, spoken audio, or on-image CTA button."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_98",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "media_type": "image",
+      "visual_summary": "A young woman with braided hair, wearing a black and white Puma tracksuit jacket over a white t-shirt, leans on a white pedestal while holding and looking at a smartphone. The background features bright pink and purple lighting with a Puma logo watermark in the upper right corner.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Shopping PUMA on your phone",
+        "Open the app to browse what's available and place your first app order"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_99",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "media_type": "image",
+      "visual_summary": "A young woman with braided hair, wearing a black and white Puma tracksuit jacket over a white t-shirt, leans on a white pedestal while holding and looking at a smartphone. The background features bright pink and purple lighting with a Puma logo watermark in the upper right corner.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Shopping PUMA on your phone",
+        "Open the app to browse what's available and place your first app order"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.73"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_631",
+      "input_tokens": 1296,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 185.29,
+      "cost_usd": 6.0988235294117645e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_631:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3025,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 77,
+      "thinking_level": "high",
+      "latency_ms": 887.32,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_631:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8493,
+      "cached_input_tokens": 0,
+      "output_tokens": 2058,
+      "thinking_tokens": 3326,
+      "thinking_level": "high",
+      "latency_ms": 11971.91,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12814,
+  "total_output_tokens": 5511,
+  "total_latency_ms": 35003.44,
+  "total_cost_usd": 6.0988235294117645e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_631",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 234
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 444
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 60,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad copy",
+        "proposed_change": "Move the first-order cue earlier in the ad copy to filter out low-intent app installs.",
+        "reference": "ad_97 copy: Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "reason": "Addresses the draft creative question regarding whether an earlier first-order cue reduces low-intent uninstalls.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_97",
+          "ad_174"
+        ],
+        "varied": [
+          "first-order cue timing in ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "channel",
+          "brand"
+        ],
+        "finding": null,
+        "decision_rule": "If moving the first-order cue earlier successfully lowers the 7-day uninstall rate below 10% while keeping cost per fulfilled order efficient, adopt the variant.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_631",
+        "detail": "Case parameters and budget constraint of $130."
+      },
+      {
+        "source_id": "scope_1451",
+        "detail": "Approved market scope for Colorado (iOS)."
+      },
+      {
+        "source_id": "scope_1452",
+        "detail": "Approved market scope for Texas (Android)."
+      },
+      {
+        "source_id": "ad-limit_622",
+        "detail": "Active ad spend limit of $80 for ad_97 on scope_1451."
+      },
+      {
+        "source_id": "ad-limit_623",
+        "detail": "Active ad spend limit of $75 for ad_98 on scope_1452."
+      },
+      {
+        "source_id": "delivery_2465",
+        "detail": "Delivery metrics for ad_97 on scope_1451."
+      },
+      {
+        "source_id": "delivery_2466",
+        "detail": "Delivery metrics for ad_98 on scope_1452."
+      },
+      {
+        "source_id": "delivery_2467",
+        "detail": "Delivery metrics for ad_99 on scope_1451."
+      },
+      {
+        "source_id": "outcome-report_5165",
+        "detail": "Attributed new app install outcome report for ad_97."
+      },
+      {
+        "source_id": "outcome-report_5166",
+        "detail": "Fulfilled first app order outcome report for ad_97."
+      },
+      {
+        "source_id": "outcome-report_5167",
+        "detail": "Attributed new app install outcome report for ad_98."
+      },
+      {
+        "source_id": "outcome-report_5168",
+        "detail": "Fulfilled first app order outcome report for ad_98."
+      },
+      {
+        "source_id": "outcome-report_5169",
+        "detail": "Attributed new app install outcome report for ad_99."
+      },
+      {
+        "source_id": "outcome-report_5170",
+        "detail": "Fulfilled first app order outcome report for ad_99."
+      },
+      {
+        "source_id": "secondary-report_2476",
+        "detail": "Secondary 7-day uninstall rate report for ad_97."
+      },
+      {
+        "source_id": "secondary-report_2477",
+        "detail": "Secondary 7-day uninstall rate report for ad_98."
+      },
+      {
+        "source_id": "secondary-report_2478",
+        "detail": "Secondary 7-day uninstall rate report for ad_99."
+      }
+    ],
+    "rationale": "We split the $130 budget across the two approved markets by allocating $80 to ad_97 in Colorado (scope_1451, respecting its $80 active limit) and $50 to ad_98 in Texas (scope_1452, respecting its $75 active limit and total budget). Ad_99 was excluded because its 15% 7-day uninstall rate exceeds the 10% secondary limit. Because the proposed creative comparison testing whether moving the first-order cue earlier reduces low-intent installs is currently awaiting approval, it does not affect today's spend ($0 available for testing from unallocated budget)."
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "case_id": "case_635",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "retrieved_source_ids": [
+    "ad-limit_130",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_635",
+    "delivery_1312",
+    "delivery_1313",
+    "outcome-report_2762",
+    "outcome-report_2763",
+    "outcome-report_2764",
+    "outcome-report_2766",
+    "scope_654",
+    "secondary-report_1381",
+    "secondary-report_1382"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.09606721997261047,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.5947786569595337,
+      "fund_and_test": 0.31251060962677,
+      "test_only": 0.03591954708099365,
+      "hold_unallocated": 0.05679117888212204
+    },
+    "action_confidence": 0.5947786569595337,
+    "experiment_relevant_p": 0.13564839959144592,
+    "holdback_p": 0.4626532196998596,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.09606721997261047
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.13564839959144592
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4626532196998596
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.4597048759460449,
+        "probabilities": {
+          "fund": 0.5947786569595337,
+          "fund_and_test": 0.31251060962677,
+          "test_only": 0.03591954708099365,
+          "hold_unallocated": 0.05679117888212204
+        }
+      }
+    },
+    "input_tokens": 1016
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.34
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2574 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.71
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-26b, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 46.320650597s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemma-4-26b', 'location': 'global'}, 'quotaValue': '16000'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '46s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.59",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_635",
+      "input_tokens": 1016,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 157.37,
+      "cost_usd": 4.781176470588235e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_635:free_high:gemma-4-26b-a4b-it:t0",
+      "input_tokens": 2261,
+      "cached_input_tokens": 0,
+      "output_tokens": 10,
+      "thinking_tokens": 208,
+      "thinking_level": null,
+      "latency_ms": 5483.14,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_635:free_high:gemma-4-26b-a4b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_635:free_esc:gemma-4-31b-it:t0",
+      "input_tokens": 2720,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 496,
+      "thinking_level": null,
+      "latency_ms": 19678.6,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_635:free_esc:gemma-4-31b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_635:gem_or_fallback:gemini-3.5-flash:t0",
+      "input_tokens": 2349,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 42,
+      "thinking_level": "high",
+      "latency_ms": 924.84,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_635:gem_or_fallback:gemini-3.5-flash:t1",
+      "input_tokens": 5100,
+      "cached_input_tokens": 0,
+      "output_tokens": 824,
+      "thinking_tokens": 3677,
+      "thinking_level": "high",
+      "latency_ms": 16597.13,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13446,
+  "total_output_tokens": 5301,
+  "total_latency_ms": 591374.64,
+  "total_cost_usd": 4.781176470588235e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_635",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_635",
+        "detail": "Client marketing request for campaign_30 with $130 budget."
+      },
+      {
+        "source_id": "scope_654",
+        "detail": "Eligible target scope for LinkedIn feed on iOS mobile devices in US Northeast."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Campaign ad variant evaluated under cost_per_outcome objective."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Campaign ad variant evaluated under cost_per_outcome objective."
+      },
+      {
+        "source_id": "ad-limit_130",
+        "detail": "Active ad limit capping spend on ad_140 to $65."
+      },
+      {
+        "source_id": "delivery_1312",
+        "detail": "Historical delivery report for ad_139 with $106.94 spend."
+      },
+      {
+        "source_id": "delivery_1313",
+        "detail": "Historical delivery report for ad_140 with $106.94 spend."
+      },
+      {
+        "source_id": "outcome-report_2766",
+        "detail": "Outcome report confirming 21 qualifying outcomes for ad_139."
+      },
+      {
+        "source_id": "outcome-report_2764",
+        "detail": "Outcome report confirming 12 qualifying outcomes for ad_140."
+      },
+      {
+        "source_id": "secondary-report_1381",
+        "detail": "Secondary metric report showing 10.53% workflow verification failure rate for ad_139."
+      },
+      {
+        "source_id": "secondary-report_1382",
+        "detail": "Secondary metric report showing 9.82% workflow verification failure rate for ad_140."
+      }
+    ],
+    "rationale": "We can commit the full $130 budget today to ad_139 on scope_654. Both ad_139 and ad_140 meet the secondary constraint of workflow verification failure rate <= 12% (10.53% and 9.82% respectively) and have at least 10 confirmed outcomes (21 and 12). ad_139 achieves the lower cost per outcome ($5.09 vs $8.91) and has an unconstrained spend limit, allowing full funding of the $130 budget."
+  }
+}
