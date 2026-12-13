@@ -1,0 +1,452 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "retrieved_source_ids": [
+    "ab-test_458",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_458",
+    "delivery_587",
+    "delivery_588",
+    "delivery_589",
+    "outcome-report_1229",
+    "outcome-report_1230",
+    "outcome-report_1231",
+    "outcome-report_1232",
+    "outcome-report_1233",
+    "outcome-report_1234",
+    "scope_169",
+    "scope_170",
+    "secondary-report_678",
+    "secondary-report_679",
+    "secondary-report_680"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6879167556762695,
+    "ab_isolated_p": 0.9395603537559509,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.043489113450050354,
+      "fund_and_test": 0.3371327221393585,
+      "test_only": 0.32807669043540955,
+      "hold_unallocated": 0.291301429271698
+    },
+    "action_confidence": 0.3371327221393585,
+    "experiment_relevant_p": 0.8462682962417603,
+    "holdback_p": 0.26096510887145996,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6879167556762695
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8462682962417603
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.26096510887145996
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.11617696285247803,
+        "probabilities": {
+          "fund": 0.043489113450050354,
+          "fund_and_test": 0.3371327221393585,
+          "test_only": 0.32807669043540955,
+          "hold_unallocated": 0.291301429271698
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9395603537559509
+      }
+    },
+    "input_tokens": 1422
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.41
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3909 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.62
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_159",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_50",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_51",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring Calico Critters toys, showing a dollhouse (Red Roof Country Home), miniature animal figures, children playing with the toys, holiday-themed decorations, and packaging.",
+      "audio_transcript": "Calico Critters. Come and see, it's holiday time. Everyone is full of joy, waiting for the party to begin. Families and friends are arriving, singing and dancing, happy moments in love. It's a magical night, sharing laughter, warmth, and heartfelt moments together. Best wishes from Red Roof Country Home Secret Attic Playroom.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Each set sold separately.",
+        "Batteries not included.",
+        "Dramatization used for advertising purpose.",
+        "Red Roof Country Home Gift Set - Secret Attic Playroom"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.1",
+          "description": "Introductory shot of the Calico Critters dollhouse with a snowy holiday border."
+        },
+        {
+          "range": "00:03.1–00:05.1",
+          "description": "The dollhouse opens up to reveal interior rooms filled with miniature figures and furniture."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_52",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_53",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring Calico Critters toys, showing a dollhouse (Red Roof Country Home), miniature animal figures, children playing with the toys, holiday-themed decorations, and packaging.",
+      "audio_transcript": "Calico Critters. Come and see, it's holiday time. Everyone is full of joy, waiting for the party to begin. Families and friends are arriving, singing and dancing, happy moments in love. It's a magical night, sharing laughter, warmth, and heartfelt moments together. Best wishes from Red Roof Country Home Secret Attic Playroom.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Each set sold separately.",
+        "Batteries not included.",
+        "Dramatization used for advertising purpose.",
+        "Red Roof Country Home Gift Set - Secret Attic Playroom"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.1",
+          "description": "Introductory shot of the Calico Critters dollhouse with a snowy holiday border."
+        },
+        {
+          "range": "00:03.1–00:05.1",
+          "description": "The dollhouse opens up to reveal interior rooms filled with miniature figures and furniture."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_458",
+      "input_tokens": 1422,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 127.94,
+      "cost_usd": 6.691764705882354e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_458:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2995,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 130,
+      "thinking_level": "high",
+      "latency_ms": 992.28,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_458:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8816,
+      "cached_input_tokens": 0,
+      "output_tokens": 1307,
+      "thinking_tokens": 3512,
+      "thinking_level": "high",
+      "latency_ms": 10242.88,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13233,
+  "total_output_tokens": 4999,
+  "total_latency_ms": 14873.36,
+  "total_cost_usd": 6.691764705882354e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_458",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "net_value",
+          "value": 3457.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "net_value",
+          "value": 1819.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 602
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_458",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_159) with the creative edit generated USD 3,457.72 net value from 161 retained eligible orders and a 7.08% late delivery rate, outperforming Arm A (ad_50 control) which generated USD 1,819.72 net value from 98 retained orders and a 7.14% late delivery rate. Both met the <=8% late gift delivery limit.",
+        "decision_rule": "Select the variant with higher net value that meets the late gift delivery rate limit <=8%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_458",
+        "detail": "Case marketing parameters and budget constraints."
+      },
+      {
+        "source_id": "scope_169",
+        "detail": "Eligible target scope in Northeast iOS mobile."
+      },
+      {
+        "source_id": "ad_159",
+        "detail": "Treatment ad variant with opening delivery check copy."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Control ad variant."
+      },
+      {
+        "source_id": "ab-test_458",
+        "detail": "Completed A/B test comparing control and treatment ads in Northeast."
+      },
+      {
+        "source_id": "delivery_587",
+        "detail": "Control delivery report."
+      },
+      {
+        "source_id": "delivery_588",
+        "detail": "Treatment delivery report."
+      },
+      {
+        "source_id": "outcome-report_1230",
+        "detail": "Retained eligible playset orders for control."
+      },
+      {
+        "source_id": "outcome-report_1232",
+        "detail": "Retained eligible playset orders for treatment."
+      },
+      {
+        "source_id": "secondary-report_678",
+        "detail": "Late gift delivery rate for control."
+      },
+      {
+        "source_id": "secondary-report_679",
+        "detail": "Late gift delivery rate for treatment."
+      }
+    ],
+    "rationale": "The A/B test conclusively shows that the proposed creative edit (ad_159) significantly outperforms the control (ad_50), generating USD 3,457.72 in net value from 161 retained eligible playset orders compared to USD 1,819.72 from 98 orders, while successfully keeping the late gift delivery rate at 7.08% (well below the 8.0% limit). Therefore, the team can and should apply the proposed creative edit in Northeast before the next flight. The full $125.0 budget is allocated to ad_159 in scope_169."
+  }
+}
