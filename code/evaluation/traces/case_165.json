@@ -1,0 +1,393 @@
+{
+  "case_id": "case_165",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "retrieved_source_ids": [
+    "ad-limit_501",
+    "ad-limit_502",
+    "ad-limit_503",
+    "ad-limit_504",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_165",
+    "delivery_2385",
+    "delivery_2386",
+    "outcome-report_5005",
+    "outcome-report_5006",
+    "outcome-report_5007",
+    "outcome-report_5008",
+    "scope_1388",
+    "scope_1389",
+    "secondary-report_2396",
+    "secondary-report_2397"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6738945841789246,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.0474005788564682,
+      "fund_and_test": 0.48323512077331543,
+      "test_only": 0.3691886365413666,
+      "hold_unallocated": 0.10017567873001099
+    },
+    "action_confidence": 0.48323512077331543,
+    "experiment_relevant_p": 0.9133027195930481,
+    "holdback_p": 0.5008869171142578,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6738945841789246
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9133027195930481
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5008869171142578
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3109801610310872,
+        "probabilities": {
+          "fund": 0.0474005788564682,
+          "fund_and_test": 0.48323512077331543,
+          "test_only": 0.3691886365413666,
+          "hold_unallocated": 0.10017567873001099
+        }
+      }
+    },
+    "input_tokens": 1286
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=698 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {
+        "ad_ids": [
+          "ad_135",
+          "ad_136"
+        ]
+      },
+      "ok": true,
+      "summary": "assets=2, media_calls=0",
+      "latency_ms": 0.24
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3687 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.1
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_135",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video",
+      "visual_summary": "Two young men in sweaters are having a casual business meeting at a wooden table in an office setting. The walls are light grey with a framed picture on the left and a framed whiteboard on the right. One man is sitting on the left while the other sits on the right using a closed laptop that he eventually turns towards his partner. The ad ends with the company logo on a white background.",
+      "audio_transcript": "So, agents can now use a computer. Uh, what changes? You do a lot of firing tasks off. So, instead of planning the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So, you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+      "on_screen_text": [
+        "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta_details": "Open the starter exercise",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00.9",
+          "description": "Speaker starts the conversation by asking how using a computer changes agents."
+        },
+        {
+          "range": "00:00.9–00:02.1",
+          "description": "The other person starts explaining the concept of 'firing tasks off' instead of planning in small chunks."
+        },
+        {
+          "range": "00:02.1–00:02.9",
+          "description": "Speaker continues explaining how the system can split tasks across different models and return results."
+        },
+        {
+          "range": "00:03.2–00:07.1",
+          "description": "Speaker finishes the explanation, mentioning the ability to quickly scan demos to find the best output, followed by the logo screen."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_136",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media_type": "video",
+      "visual_summary": "A man is sitting at a desk with a laptop, speaking to the camera. Behind him is a wall with framed pictures and a dark chalkboard with drawings. The final frames feature a black and white company logo followed by the company name 'CURSOR'.",
+      "audio_transcript": "One of the really cool things that we've found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code and it was not that helpful or not that enjoyable. Now they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+      "on_screen_text": [
+        "CURSOR"
+      ],
+      "offers_and_claims": [
+        "Having multiple agents run on a single prompt allows you to get working prototypes and demos of their work.",
+        "Quickly move through and see which result is the best."
+      ],
+      "cta_details": "Sign Up",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.0",
+          "description": "The man sitting at the laptop starts talking about the new features."
+        },
+        {
+          "range": "00:00–00:03.7",
+          "description": "Close-up of the man as he explains the benefit of using multiple agents on a single prompt."
+        },
+        {
+          "range": "00:01.0–00:02.1",
+          "description": "Wide angle view showing the desk environment."
+        },
+        {
+          "range": "00:02.1–00:03",
+          "description": "The man gestures with his hands while explaining the previous issues."
+        },
+        {
+          "range": "00:03.7–00:10.3",
+          "description": "The man concludes his explanation on how the agents provide working prototypes and demonstrates the efficiency of the new system."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_165",
+      "input_tokens": 1286,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 181.08,
+      "cost_usd": 6.0517647058823524e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_165:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3099,
+      "cached_input_tokens": 0,
+      "output_tokens": 70,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 992.51,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_165:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 7974,
+      "cached_input_tokens": 0,
+      "output_tokens": 1255,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 4938.02,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12359,
+  "total_output_tokens": 1325,
+  "total_latency_ms": 12128.22,
+  "total_cost_usd": 6.0517647058823524e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_165",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1388"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1389"
+        },
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1388"
+        },
+        "spend_usd": 438.06,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 506
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1389"
+        },
+        "spend_usd": 438.06,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 258
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "visual/content",
+        "proposed_change": "Incorporate a short on-screen graphic or narrative beat showing a 'Test Passed' checkmark before displaying the demo interface in the video.",
+        "reference": "Based on the draft creative question: 'should the ad show a passing test result before the demo preview?'",
+        "reason": "This tests if visualizing the passing test requirement increases conversion readiness for the developer.",
+        "source_id": null
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current video)",
+          "Variant (Video with 'Test Passed' indicator added)"
+        ],
+        "varied": [
+          "Visual inclusion of test result"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "Core copy",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: lowest cost_per_outcome. Secondary: first_exercise_test_failure_rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_165",
+        "detail": "Client marketing request case_165"
+      },
+      {
+        "source_id": "scope_1388",
+        "detail": "Eligible scope for ad_135"
+      },
+      {
+        "source_id": "scope_1389",
+        "detail": "Eligible scope for ad_139"
+      },
+      {
+        "source_id": "ad-limit_502",
+        "detail": "Active limit on ad_135"
+      },
+      {
+        "source_id": "ad-limit_503",
+        "detail": "Active limit on ad_136"
+      }
+    ],
+    "rationale": "The remaining $125 budget is fully allocated to fulfill the $72 cap on ad_135 and $53 cap on ad_136, exhausting the available funds; consequently, $0 is available for next week's budget from this allocation. To test the proposed creative edit, I recommend an A/B comparison between the current video and a new version featuring a 'Test Passed' visual indicator, to be evaluated based on cost per outcome and test failure rate."
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "case_id": "case_164",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "retrieved_source_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_164",
+    "delivery_923",
+    "delivery_924",
+    "delivery_925",
+    "outcome-report_1878",
+    "outcome-report_1880",
+    "outcome-report_1881",
+    "outcome-report_1883",
+    "outcome-report_1884",
+    "outcome-report_5212",
+    "scope_400",
+    "scope_401",
+    "secondary-report_992",
+    "secondary-report_993",
+    "secondary-report_994"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.2986847162246704,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.635357141494751,
+      "fund_and_test": 0.3032309412956238,
+      "test_only": 0.044402968138456345,
+      "hold_unallocated": 0.017008861526846886
+    },
+    "action_confidence": 0.635357141494751,
+    "experiment_relevant_p": 0.19529417157173157,
+    "holdback_p": 0.06897224485874176,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.2986847162246704
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.19529417157173157
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.06897224485874176
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.5138095219930013,
+        "probabilities": {
+          "fund": 0.635357141494751,
+          "fund_and_test": 0.3032309412956238,
+          "test_only": 0.044402968138456345,
+          "hold_unallocated": 0.017008861526846886
+        }
+      }
+    },
+    "input_tokens": 1036
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2863 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.53
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.64"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_164",
+      "input_tokens": 1036,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 144.18,
+      "cost_usd": 4.8752941176470584e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_164:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2305,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 42,
+      "thinking_level": "high",
+      "latency_ms": 755.95,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_164:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5683,
+      "cached_input_tokens": 0,
+      "output_tokens": 1027,
+      "thinking_tokens": 3829,
+      "thinking_level": "high",
+      "latency_ms": 10723.37,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9024,
+  "total_output_tokens": 4920,
+  "total_latency_ms": 15375.88,
+  "total_cost_usd": 4.8752941176470584e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_164",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_164",
+        "detail": "Case ID for IKEA NYC anchoring kit request allocation."
+      },
+      {
+        "source_id": "scope_400",
+        "detail": "Eligible scope for New York City mobile iOS users."
+      },
+      {
+        "source_id": "delivery_923",
+        "detail": "Delivery for ad_01 in scope_400 with spend $111.83."
+      },
+      {
+        "source_id": "delivery_924",
+        "detail": "Delivery for ad_05 in scope_400 with spend $111.83."
+      },
+      {
+        "source_id": "outcome-report_5212",
+        "detail": "Operational dashboard export confirming 27 eligible kit requests for ad_01."
+      },
+      {
+        "source_id": "outcome-report_1881",
+        "detail": "Signed seven-day reconciliation confirming 17 eligible kit requests for ad_05."
+      },
+      {
+        "source_id": "secondary-report_992",
+        "detail": "Secondary report for ad_01 showing 9.3% rejection rate."
+      },
+      {
+        "source_id": "secondary-report_993",
+        "detail": "Secondary report for ad_05 showing 9.62% rejection rate."
+      }
+    ],
+    "rationale": "Ad_01 achieves the lowest cost per confirmed eligible kit request at $4.14 compared to ad_05 at $6.58, both well within the 12% rejection rate limit. Allocating the remaining $120.00 budget to ad_01 in New York City (scope_400) maximizes qualifying outcomes based on operational fulfillment reconciliation."
+  }
+}
