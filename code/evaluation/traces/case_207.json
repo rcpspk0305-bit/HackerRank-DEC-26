@@ -1,0 +1,440 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "retrieved_source_ids": [
+    "ad-limit_513",
+    "ad-limit_514",
+    "ad-limit_515",
+    "ad-limit_516",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_207",
+    "delivery_2393",
+    "delivery_2394",
+    "outcome-report_5021",
+    "outcome-report_5022",
+    "outcome-report_5023",
+    "outcome-report_5024",
+    "scope_1394",
+    "scope_1395",
+    "secondary-report_2404",
+    "secondary-report_2405"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7362420558929443,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.08459349721670151,
+      "fund_and_test": 0.4847339391708374,
+      "test_only": 0.33524322509765625,
+      "hold_unallocated": 0.09542938321828842
+    },
+    "action_confidence": 0.4847339391708374,
+    "experiment_relevant_p": 0.9435755014419556,
+    "holdback_p": 0.8732578754425049,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7362420558929443
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9435755014419556
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8732578754425049
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3129785855611165,
+        "probabilities": {
+          "fund": 0.08459349721670151,
+          "fund_and_test": 0.4847339391708374,
+          "test_only": 0.33524322509765625,
+          "hold_unallocated": 0.09542938321828842
+        }
+      }
+    },
+    "input_tokens": 1270
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.2
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4831 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.73
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_132",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman with blonde hair wearing a rust-colored top stands in an office breakroom or kitchen area, looking confused or skeptical at a wisp of smoke rising from a coffee setup on the counter. She is holding a white coffee mug. Text overlays appear over the image, including the LinkedIn logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [
+        "Cut the bull$pend."
+      ],
+      "cta_details": "Try the campaign exercise",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_133",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_134",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman with blonde hair wearing a rust-colored top stands in an office breakroom or kitchen area, looking confused or skeptical at a wisp of smoke rising from a coffee setup on the counter. She is holding a white coffee mug. Text overlays appear over the image, including the LinkedIn logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [
+        "Cut the bull$pend."
+      ],
+      "cta_details": "Try the campaign exercise",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_184",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_207",
+      "input_tokens": 1270,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 180.56,
+      "cost_usd": 5.976470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_207:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3093,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 83,
+      "thinking_level": "high",
+      "latency_ms": 1152.49,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_207:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7372,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 29,
+      "thinking_level": "high",
+      "latency_ms": 929.28,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_207:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 7677,
+      "cached_input_tokens": 4047,
+      "output_tokens": 1722,
+      "thinking_tokens": 4687,
+      "thinking_level": "high",
+      "latency_ms": 14194.62,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 19412,
+  "total_output_tokens": 6571,
+  "total_latency_ms": 38405.02,
+  "total_cost_usd": 5.976470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_207",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_184",
+        "element": "headline",
+        "proposed_change": "Lead with the draft-to-publish step before the high-level benefit.",
+        "reference": "ad_184 ad_copy",
+        "reason": "Tests whether front-loading the draft-to-publish workflow instruction improves conversion efficiency over ad_131.",
+        "source_id": "ad_184"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131",
+          "ad_184"
+        ],
+        "varied": [
+          "headline draft-to-publish order"
+        ],
+        "held_fixed": [
+          "visual asset",
+          "CTA",
+          "target audience"
+        ],
+        "finding": null,
+        "decision_rule": "Deploy ad_184 if cost per verified first sandbox campaign published is lower than ad_131 while maintaining first sandbox publish failure rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_207",
+        "detail": "Case ID for campaign 28 allocation and analysis."
+      },
+      {
+        "source_id": "scope_1394",
+        "detail": "Eligible scope in Texas for ad_131."
+      },
+      {
+        "source_id": "scope_1395",
+        "detail": "Eligible scope in New York for ad_132."
+      },
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Active ad limit of $70 for ad_131 on scope_1394."
+      },
+      {
+        "source_id": "ad-limit_515",
+        "detail": "Active ad limit of $50 for ad_132 on scope_1395."
+      },
+      {
+        "source_id": "ad-limit_516",
+        "detail": "Next allocation window limit of $120 for ad_131."
+      },
+      {
+        "source_id": "delivery_2393",
+        "detail": "Historical delivery report for ad_131 with spend $733.8."
+      },
+      {
+        "source_id": "delivery_2394",
+        "detail": "Historical delivery report for ad_132 with spend $733.8."
+      },
+      {
+        "source_id": "outcome-report_5021",
+        "detail": "Funnel report for delivery_2393."
+      },
+      {
+        "source_id": "outcome-report_5022",
+        "detail": "Verified first sandbox campaign published report for delivery_2393 (126 outcomes)."
+      },
+      {
+        "source_id": "outcome-report_5023",
+        "detail": "Funnel report for delivery_2394."
+      },
+      {
+        "source_id": "outcome-report_5024",
+        "detail": "Verified first sandbox campaign published report for delivery_2394 (90 outcomes)."
+      },
+      {
+        "source_id": "secondary-report_2404",
+        "detail": "Secondary failure rate report for delivery_2393 (8.33%)."
+      },
+      {
+        "source_id": "secondary-report_2405",
+        "detail": "Secondary failure rate report for delivery_2394 (6.94%)."
+      }
+    ],
+    "rationale": "The remaining $120 budget is fully allocated to active ad limits: $70 to ad_131 on scope_1394 and $50 to ad_132 on scope_1395, supporting verified first sandbox campaigns published. Next week's allocation window (ad-limit_516) supports $120 for ad_131. To test whether the draft-to-publish step should precede the high-level benefit, we propose a comparison between control ad_131 and variant ad_184, evaluating cost per outcome and ensuring failure rate remains <= 10%."
+  }
+}

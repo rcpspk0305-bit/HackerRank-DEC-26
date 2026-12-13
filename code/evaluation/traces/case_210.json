@@ -1,0 +1,302 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "retrieved_source_ids": [
+    "ad-limit_90",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_210",
+    "delivery_964",
+    "delivery_965",
+    "delivery_966",
+    "outcome-report_1972",
+    "outcome-report_1973",
+    "outcome-report_1974",
+    "outcome-report_1975",
+    "outcome-report_1977",
+    "outcome-report_1978",
+    "outcome-report_1979",
+    "scope_427",
+    "scope_428",
+    "secondary-report_1033",
+    "secondary-report_1034",
+    "secondary-report_1035"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.21979770064353943,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.13690632581710815,
+      "fund_and_test": 0.32134366035461426,
+      "test_only": 0.25517141819000244,
+      "hold_unallocated": 0.2865786552429199
+    },
+    "action_confidence": 0.32134366035461426,
+    "experiment_relevant_p": 0.7106831669807434,
+    "holdback_p": 0.7511793375015259,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.21979770064353943
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7106831669807434
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7511793375015259
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.09512488047281902,
+        "probabilities": {
+          "fund": 0.13690632581710815,
+          "fund_and_test": 0.32134366035461426,
+          "test_only": 0.25517141819000244,
+          "hold_unallocated": 0.2865786552429199
+        }
+      }
+    },
+    "input_tokens": 1030
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=698 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2973 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.46
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 32.381478808s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '32s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_210",
+      "input_tokens": 1030,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 111.85,
+      "cost_usd": 4.8470588235294115e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_210:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_210:or_med:t0",
+      "input_tokens": 2832,
+      "cached_input_tokens": 116,
+      "output_tokens": 135,
+      "thinking_tokens": 51,
+      "thinking_level": "medium",
+      "latency_ms": 16251.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_210:or_med:t1",
+      "input_tokens": 6204,
+      "cached_input_tokens": 2804,
+      "output_tokens": 984,
+      "thinking_tokens": 907,
+      "thinking_level": "medium",
+      "latency_ms": 5336.07,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10066,
+  "total_output_tokens": 2077,
+  "total_latency_ms": 21874.88,
+  "total_cost_usd": 4.8470588235294115e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_210",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 587.85,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 640
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 698.05,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 430
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_210",
+        "detail": "Case case_210, budget USD 125, cost_per_outcome objective, secondary limit 12%."
+      },
+      {
+        "source_id": "scope_427",
+        "detail": "Allocated eligible scope scope_427."
+      },
+      {
+        "source_id": "ad-limit_90",
+        "detail": "Binding active cap USD 62 for ad_136 in scope_427 effective 2026-10-05."
+      },
+      {
+        "source_id": "outcome-report_1974",
+        "detail": "55 confirmed first submitted reviews for ad_136 delivery_965."
+      },
+      {
+        "source_id": "secondary-report_1034",
+        "detail": "45/430 = 10.47% first exercise test failure rate for ad_136, confirmed and within 12% limit."
+      },
+      {
+        "source_id": "delivery_965",
+        "detail": "Delivery for ad_136 in scope_427 supporting confirmed outcome."
+      },
+      {
+        "source_id": "outcome-report_1975",
+        "detail": "ad_135 qualifying outcome count null and pending, settles 2026-10-10, so not a settled zero."
+      },
+      {
+        "source_id": "outcome-report_1979",
+        "detail": "Dashboard count 0 is a placeholder; signed qualifying outcome report controls."
+      },
+      {
+        "source_id": "secondary-report_1033",
+        "detail": "65/640 = 10.16% secondary rate for ad_135, confirmed but primary remains pending."
+      },
+      {
+        "source_id": "delivery_964",
+        "detail": "Delivery for ad_135 in scope_427 with pending primary outcome."
+      }
+    ],
+    "rationale": "Commit USD 62 now to ad_136 in scope_427, its confirmed USD 12.69 cost per first submitted review of a passing agent change with a confirmed 10.47% failure rate within the 12% limit, capped by ad-limit_90, leaving USD 63 unallocated. Do not fund or revise ad_135 yet: its primary outcome is pending with a null unsettled count settling 2026-10-10, and the dashboard zero is only a placeholder, so the account-note condition for a follow-up ad_135 creative test (settled count of zero) is not met. Reassess ad_135 creatively only after its signed qualifying outcome settles, crediting one review per eligible developer once the assigned change passes and the review is submitted."
+  }
+}
