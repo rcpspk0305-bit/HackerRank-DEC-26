@@ -1,0 +1,368 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "retrieved_source_ids": [
+    "ad-limit_338",
+    "ad-limit_339",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_430",
+    "delivery_1713",
+    "delivery_1714",
+    "delivery_1715",
+    "outcome-report_3599",
+    "outcome-report_3600",
+    "outcome-report_3601",
+    "outcome-report_3602",
+    "outcome-report_3603",
+    "outcome-report_3604",
+    "outcome-report_3605",
+    "scope_913",
+    "scope_914",
+    "secondary-report_1782",
+    "secondary-report_1783",
+    "secondary-report_1784"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.14315307140350342,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.19387054443359375,
+      "fund_and_test": 0.20673027634620667,
+      "test_only": 0.27818387746810913,
+      "hold_unallocated": 0.32121530175209045
+    },
+    "action_confidence": 0.32121530175209045,
+    "experiment_relevant_p": 0.15074236690998077,
+    "holdback_p": 0.5842730402946472,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.14315307140350342
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.15074236690998077
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5842730402946472
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.09495373566945393,
+        "probabilities": {
+          "fund": 0.19387054443359375,
+          "fund_and_test": 0.20673027634620667,
+          "test_only": 0.27818387746810913,
+          "hold_unallocated": 0.32121530175209045
+        }
+      }
+    },
+    "input_tokens": 1200
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4220 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.85
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4277 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 1.19
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3922 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.67
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCOPE_CAP_EXCEEDED",
+          "severity": "error",
+          "message": "Total allocated $144.0 in scope_913 exceeds scope max_spend_usd=$72.0"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\nallocations.1.allocation_usd\n  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.13/v/greater_than"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_430",
+      "input_tokens": 1200,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 143.08,
+      "cost_usd": 5.647058823529411e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_430:free_medium:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2260,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 34,
+      "thinking_level": "medium",
+      "latency_ms": 906.93,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_430:free_medium:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5612,
+      "cached_input_tokens": 0,
+      "output_tokens": 1515,
+      "thinking_tokens": 4510,
+      "thinking_level": "medium",
+      "latency_ms": 13632.46,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_430:free_medium:gemini-3.5-flash-lite:t2",
+      "input_tokens": 11703,
+      "cached_input_tokens": 4069,
+      "output_tokens": 1535,
+      "thinking_tokens": 697,
+      "thinking_level": "medium",
+      "latency_ms": 5144.42,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_430:free_medium:gemini-3.5-flash-lite:t3",
+      "input_tokens": 14044,
+      "cached_input_tokens": 10177,
+      "output_tokens": 1395,
+      "thinking_tokens": 238,
+      "thinking_level": "medium",
+      "latency_ms": 3744.33,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 34819,
+  "total_output_tokens": 9946,
+  "total_latency_ms": 44520.83,
+  "total_cost_usd": 5.647058823529411e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_430",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 550
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "spend_usd": 1143.38,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 663
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "video",
+        "proposed_change": "Maintain creative variant ad_67 for Greater London festive holiday shopping.",
+        "reference": "delivery_1713",
+        "reason": "Outperforms ad_68 with a lower cost per fulfilled multipack order ($4.80 vs $7.69) while meeting cancellation rate limits.",
+        "source_id": "outcome-report_3600"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_430",
+        "detail": "Case parameters and budget for campaign evaluation."
+      },
+      {
+        "source_id": "scope_913",
+        "detail": "Greater London eligible scope."
+      },
+      {
+        "source_id": "scope_914",
+        "detail": "West Midlands eligible scope."
+      },
+      {
+        "source_id": "ad-limit_338",
+        "detail": "Active spend limit for ad_67 on scope_913."
+      },
+      {
+        "source_id": "delivery_1713",
+        "detail": "Delivery metrics for ad_67 on scope_913."
+      },
+      {
+        "source_id": "delivery_1715",
+        "detail": "Delivery metrics for ad_68 on scope_914."
+      },
+      {
+        "source_id": "outcome-report_3600",
+        "detail": "Fulfilled featured multipack order outcomes for ad_67."
+      },
+      {
+        "source_id": "secondary-report_1782",
+        "detail": "Stock-related cancellation rate report for ad_67."
+      }
+    ],
+    "rationale": "Ad variant ad_67 achieved the lowest cost per fulfilled featured multipack order ($4.80) in Greater London (scope_913) and should be funded up to its $72 scope cap, with the remaining eligible budget allocated to ad_68 in West Midlands (scope_914) up to its $35 cap. Both variants satisfy secondary cancellation rate limits below 8.0%, leaving $38 unallocated due to market scope limits."
+  }
+}
