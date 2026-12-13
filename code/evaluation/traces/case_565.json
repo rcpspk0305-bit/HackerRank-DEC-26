@@ -1,0 +1,422 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "retrieved_source_ids": [
+    "ab-test_565",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_565",
+    "delivery_693",
+    "delivery_694",
+    "delivery_695",
+    "delivery_696",
+    "outcome-report_1441",
+    "outcome-report_1442",
+    "outcome-report_1443",
+    "outcome-report_1444",
+    "outcome-report_1445",
+    "outcome-report_1446",
+    "outcome-report_1447",
+    "outcome-report_1448",
+    "scope_239",
+    "scope_240",
+    "secondary-report_791",
+    "secondary-report_792",
+    "secondary-report_793",
+    "secondary-report_794"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.5911591053009033,
+    "ab_isolated_p": 0.9673047661781311,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.1513727903366089,
+      "fund_and_test": 0.44674617052078247,
+      "test_only": 0.12902487814426422,
+      "hold_unallocated": 0.2728561758995056
+    },
+    "action_confidence": 0.44674617052078247,
+    "experiment_relevant_p": 0.7942116260528564,
+    "holdback_p": 0.5293660163879395,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.5911591053009033
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7942116260528564
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5293660163879395
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.2623282273610433,
+        "probabilities": {
+          "fund": 0.1513727903366089,
+          "fund_and_test": 0.44674617052078247,
+          "test_only": 0.12902487814426422,
+          "hold_unallocated": 0.2728561758995056
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9673047661781311
+      }
+    },
+    "input_tokens": 1259
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.35
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3091 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 2.18
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3139 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.69
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_132",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman with blonde hair wearing a rust-colored top stands in an office breakroom or kitchen area, looking confused or skeptical at a wisp of smoke rising from a coffee setup on the counter. She is holding a white coffee mug. Text overlays appear over the image, including the LinkedIn logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [
+        "Cut the bull$pend."
+      ],
+      "cta_details": "Try the campaign exercise",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_133",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_134",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman with blonde hair wearing a rust-colored top stands in an office breakroom or kitchen area, looking confused or skeptical at a wisp of smoke rising from a coffee setup on the counter. She is holding a white coffee mug. Text overlays appear over the image, including the LinkedIn logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [
+        "Cut the bull$pend."
+      ],
+      "cta_details": "Try the campaign exercise",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_184",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_239 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_565",
+      "input_tokens": 1259,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 177.14,
+      "cost_usd": 5.924705882352941e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_565:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3015,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 1964.97,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_565:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8079,
+      "cached_input_tokens": 0,
+      "output_tokens": 1112,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 6582.56,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_565:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9248,
+      "cached_input_tokens": 0,
+      "output_tokens": 1132,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 6501.75,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 21601,
+  "total_output_tokens": 2294,
+  "total_latency_ms": 35329.39,
+  "total_cost_usd": 5.924705882352941e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_565",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption"
+        ],
+        "held_fixed": [
+          "Offer",
+          "CTA",
+          "Media",
+          "Market",
+          "Channel"
+        ],
+        "finding": "The newer ad (ad_184) outperformed the incumbent (ad_131), achieving a significantly lower cost per outcome ($5.6 vs $11.2) while maintaining a publication failure rate (8.77%) below the 10% limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_565",
+        "detail": "Campaign case ID."
+      },
+      {
+        "source_id": "scope_239",
+        "detail": "Texas scope."
+      },
+      {
+        "source_id": "ab-test_565",
+        "detail": "Analysis of A/B test between ad_131 and ad_184."
+      },
+      {
+        "source_id": "delivery_693",
+        "detail": "Delivery data for ad_131."
+      },
+      {
+        "source_id": "delivery_694",
+        "detail": "Delivery data for ad_184 (arm 2a)."
+      },
+      {
+        "source_id": "delivery_695",
+        "detail": "Delivery data for ad_184 (arm 2b)."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_565) demonstrated that ad_184 significantly outperformed ad_131 with a cost per outcome of $5.6 versus $11.2, while successfully meeting the secondary failure rate limit of <10%. Therefore, Texas should finance the newer ad_184 for the next enrollment to optimize for lower costs. Both ads have met the publication verification requirement."
+  }
+}
