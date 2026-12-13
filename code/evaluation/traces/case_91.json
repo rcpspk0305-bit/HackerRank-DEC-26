@@ -1,0 +1,362 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "retrieved_source_ids": [
+    "ad-limit_48",
+    "ad-limit_49",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_91",
+    "delivery_789",
+    "delivery_790",
+    "delivery_791",
+    "outcome-report_1577",
+    "outcome-report_1578",
+    "outcome-report_1579",
+    "outcome-report_1580",
+    "outcome-report_1581",
+    "outcome-report_1582",
+    "scope_313",
+    "scope_314",
+    "secondary-report_858",
+    "secondary-report_859",
+    "secondary-report_860"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.06772374361753464,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.0710178017616272,
+      "fund_and_test": 0.8175194263458252,
+      "test_only": 0.06864768266677856,
+      "hold_unallocated": 0.042814984917640686
+    },
+    "action_confidence": 0.8175194263458252,
+    "experiment_relevant_p": 0.9445176720619202,
+    "holdback_p": 0.4954034090042114,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.06772374361753464
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9445176720619202
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4954034090042114
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.7566925684611002,
+        "probabilities": {
+          "fund": 0.0710178017616272,
+          "fund_and_test": 0.8175194263458252,
+          "test_only": 0.06864768266677856,
+          "hold_unallocated": 0.042814984917640686
+        }
+      }
+    },
+    "input_tokens": 1111
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5232 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.06
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.82"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_91",
+      "input_tokens": 1111,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 180.29,
+      "cost_usd": 5.2282352941176466e-05
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_91:paid_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2725,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 151,
+      "thinking_level": "high",
+      "latency_ms": 1100.66,
+      "cost_usd": 0.00129
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_91:paid_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6010,
+      "cached_input_tokens": 0,
+      "output_tokens": 1798,
+      "thinking_tokens": 3738,
+      "thinking_level": "high",
+      "latency_ms": 11013.11,
+      "cost_usd": 0.015643
+    }
+  ],
+  "total_input_tokens": 9846,
+  "total_output_tokens": 5725,
+  "total_latency_ms": 12300.24,
+  "total_cost_usd": 0.016985282352941177,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_91",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83.0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64.0
+      }
+    ],
+    "unallocated_budget_usd": 27.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_62",
+        "element": "workspace prompt text",
+        "proposed_change": "Incorporate explicit two-channel check instructions and announcement verification guidance to improve publication reliability.",
+        "reference": "ad_62",
+        "reason": "Ad 62 provides clear instructions on checking live status across both assigned channels, which helps maintain failure rates below the 12% threshold.",
+        "source_id": "ad_62"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_58",
+          "ad_62"
+        ],
+        "varied": [
+          "workspace prompt copy"
+        ],
+        "held_fixed": [
+          "channel",
+          "geo",
+          "device",
+          "targeting"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the winning variant if it achieves a lower cost per confirmed cross-post while keeping the two-channel publication failure rate <= 12%.",
+        "estimated_cost_usd": 48.0,
+        "available_for_test_usd": 27.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_91",
+        "detail": "Case parameters and budget"
+      },
+      {
+        "source_id": "scope_313",
+        "detail": "US Eastern scope"
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "US Pacific scope"
+      },
+      {
+        "source_id": "ad-limit_49",
+        "detail": "Signed placement clearance for ad_58 in scope_313"
+      },
+      {
+        "source_id": "delivery_789",
+        "detail": "Delivery report for ad_58 in scope_313"
+      },
+      {
+        "source_id": "delivery_790",
+        "detail": "Delivery report for ad_61 in scope_314"
+      },
+      {
+        "source_id": "delivery_791",
+        "detail": "Delivery report for ad_61 in scope_313"
+      },
+      {
+        "source_id": "outcome-report_1577",
+        "detail": "Outcome report for ad_58"
+      },
+      {
+        "source_id": "outcome-report_1579",
+        "detail": "Outcome report for ad_61 in scope_314"
+      },
+      {
+        "source_id": "outcome-report_1581",
+        "detail": "Outcome report for ad_61 in scope_313"
+      },
+      {
+        "source_id": "secondary-report_858",
+        "detail": "Secondary report for ad_58"
+      },
+      {
+        "source_id": "secondary-report_859",
+        "detail": "Secondary report for ad_61 in scope_314"
+      },
+      {
+        "source_id": "secondary-report_860",
+        "detail": "Secondary report for ad_61 in scope_313"
+      }
+    ],
+    "rationale": "Rollout allocations fund approved mature placements up to their applicable caps: $83 for ad_58 in US Eastern (respecting ad-limit_49) and $64 for ad_61 in US Pacific, while ad_61 in US Eastern is disqualified for exceeding the 12% failure rate limit. The remaining $27 balance in US Eastern is insufficient to support the $48 minimum required for a two-arm test ($24 per arm), though the decision deadline is supported. Switching is justified if an alternative prompt achieves lower cost per outcome while maintaining publication failure rates at or below 12%."
+  }
+}

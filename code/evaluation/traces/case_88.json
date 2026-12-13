@@ -1,0 +1,326 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "retrieved_source_ids": [
+    "ad-limit_12",
+    "ad-limit_13",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_88",
+    "delivery_753",
+    "delivery_754",
+    "delivery_755",
+    "outcome-report_1505",
+    "outcome-report_1506",
+    "outcome-report_1507",
+    "outcome-report_1508",
+    "outcome-report_1509",
+    "outcome-report_1510",
+    "scope_289",
+    "scope_290",
+    "secondary-report_822",
+    "secondary-report_823",
+    "secondary-report_824"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.05547472462058067,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.3208211362361908,
+      "fund_and_test": 0.523428738117218,
+      "test_only": 0.04065485671162605,
+      "hold_unallocated": 0.11509525775909424
+    },
+    "action_confidence": 0.523428738117218,
+    "experiment_relevant_p": 0.556307315826416,
+    "holdback_p": 0.6067533493041992,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.05547472462058067
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.556307315826416
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6067533493041992
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.36457165082295734,
+        "probabilities": {
+          "fund": 0.3208211362361908,
+          "fund_and_test": 0.523428738117218,
+          "test_only": 0.04065485671162605,
+          "hold_unallocated": 0.11509525775909424
+        }
+      }
+    },
+    "input_tokens": 1272
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.49
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3093 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.66
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_88",
+      "input_tokens": 1272,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 405.18,
+      "cost_usd": 5.985882352941177e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_88:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2675,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 369,
+      "thinking_level": "high",
+      "latency_ms": 2824.94,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_88:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6840,
+      "cached_input_tokens": 0,
+      "output_tokens": 1119,
+      "thinking_tokens": 5169,
+      "thinking_level": "high",
+      "latency_ms": 14875.05,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10787,
+  "total_output_tokens": 6695,
+  "total_latency_ms": 28624.26,
+  "total_cost_usd": 5.985882352941177e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_88",
+    "allocations": [],
+    "unallocated_budget_usd": 166.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_01",
+          "ad_143"
+        ],
+        "varied": [
+          "creative"
+        ],
+        "held_fixed": [
+          "scope",
+          "audience"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: cost_per_outcome (lowest); Secondary: kit_eligibility_rejection_rate <= 12%",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 166.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_88",
+        "detail": "Case ID for context."
+      },
+      {
+        "source_id": "scope_289",
+        "detail": "NYC scope."
+      },
+      {
+        "source_id": "scope_290",
+        "detail": "Chicago scope."
+      },
+      {
+        "source_id": "ad-limit_13",
+        "detail": "Active limits and test quote."
+      },
+      {
+        "source_id": "delivery_753",
+        "detail": "Delivery report for ad_01."
+      },
+      {
+        "source_id": "delivery_754",
+        "detail": "Delivery report for ad_05@scope_290."
+      },
+      {
+        "source_id": "delivery_755",
+        "detail": "Delivery report for ad_05@scope_289."
+      },
+      {
+        "source_id": "secondary-report_822",
+        "detail": "Secondary metrics for ad_01."
+      },
+      {
+        "source_id": "secondary-report_823",
+        "detail": "Secondary metrics for ad_05@scope_290."
+      },
+      {
+        "source_id": "secondary-report_824",
+        "detail": "Secondary metrics for ad_05@scope_289."
+      }
+    ],
+    "rationale": "Existing IKEA bookings in NYC and Chicago have reached their respective effective spending caps, preventing further allocation. The proposed model-check opening test in New York City ($50) fits within the remaining $166 budget and can be completed by the January 31 result deadline, as it starts on January 28."
+  }
+}
