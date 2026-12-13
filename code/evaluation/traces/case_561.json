@@ -1,0 +1,477 @@
+{
+  "case_id": "case_561",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "retrieved_source_ids": [
+    "ab-test_561",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_561",
+    "delivery_614",
+    "delivery_615",
+    "delivery_616",
+    "outcome-report_1283",
+    "outcome-report_1284",
+    "outcome-report_1285",
+    "outcome-report_1286",
+    "outcome-report_1287",
+    "outcome-report_1288",
+    "scope_187",
+    "scope_188",
+    "secondary-report_706",
+    "secondary-report_707",
+    "secondary-report_709"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7317839860916138,
+    "ab_isolated_p": 0.894808828830719,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.05256558582186699,
+      "fund_and_test": 0.4751444160938263,
+      "test_only": 0.3402212858200073,
+      "hold_unallocated": 0.1320687234401703
+    },
+    "action_confidence": 0.4751444160938263,
+    "experiment_relevant_p": 0.796576976776123,
+    "holdback_p": 0.39530742168426514,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7317839860916138
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.796576976776123
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.39530742168426514
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3001925547917684,
+        "probabilities": {
+          "fund": 0.05256558582186699,
+          "fund_and_test": 0.4751444160938263,
+          "test_only": 0.3402212858200073,
+          "hold_unallocated": 0.1320687234401703
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.894808828830719
+      }
+    },
+    "input_tokens": 1343
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.72
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3699 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.65
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3812 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.91
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_166",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_68",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed commercial featuring two people and two dancing reindeer partying with Red Bull cans. Later, a pink sleigh carries a Red Bull Zero can and a Red Bull The Pink Edition can.",
+      "audio_transcript": "Upbeat holiday music playing throughout.",
+      "on_screen_text": [
+        "RED BULL ZERO",
+        "ZERO CALORIES",
+        "THE PINK EDITION SUGAREFREE",
+        "Forest Fruits",
+        "ENERGY DRINK",
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and dancing reindeer enjoying Red Bull drinks at a party."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Product shot of a pink sleigh carrying Red Bull Zero and Red Bull The Pink Edition cans, ending with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_69",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_70",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed commercial featuring two people and two dancing reindeer partying with Red Bull cans. Later, a pink sleigh carries a Red Bull Zero can and a Red Bull The Pink Edition can.",
+      "audio_transcript": "Upbeat holiday music playing throughout.",
+      "on_screen_text": [
+        "RED BULL ZERO",
+        "ZERO CALORIES",
+        "THE PINK EDITION SUGAREFREE",
+        "Forest Fruits",
+        "ENERGY DRINK",
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and dancing reindeer enjoying Red Bull drinks at a party."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Product shot of a pink sleigh carrying Red Bull Zero and Red Bull The Pink Edition cans, ending with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_187 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_561",
+      "input_tokens": 1343,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 188.74,
+      "cost_usd": 6.319999999999999e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_561:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2987,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 532,
+      "thinking_level": "high",
+      "latency_ms": 4151.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_561:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8822,
+      "cached_input_tokens": 0,
+      "output_tokens": 1243,
+      "thinking_tokens": 1795,
+      "thinking_level": "high",
+      "latency_ms": 8443.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_561:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 11917,
+      "cached_input_tokens": 8130,
+      "output_tokens": 1277,
+      "thinking_tokens": 606,
+      "thinking_level": "high",
+      "latency_ms": 5198.63,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 25069,
+  "total_output_tokens": 5503,
+  "total_latency_ms": 35717.84,
+  "total_cost_usd": 6.319999999999999e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_561",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "caption",
+        "proposed_change": "Maintain the treatment edit pending secondary metric confirmation.",
+        "reference": "ab-test_561",
+        "reason": "While Arm B (ad_166) showed a superior cost per outcome ($3.98), the secondary cancellation rate is pending (settles 2026-12-23). Full adoption must wait until the cancellation rate is confirmed to be under the 8% limit.",
+        "source_id": "ad_166"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_561",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption_opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "total_arm_spend"
+        ],
+        "finding": "Arm B (ad_166) demonstrated lower cost per outcome ($3.98 vs $6.54), but cancellation rate is pending.",
+        "decision_rule": "Primary cost per outcome < control; Secondary cancellation rate <= 8%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_561",
+        "detail": "Client marketing request and budget parameters."
+      },
+      {
+        "source_id": "scope_187",
+        "detail": "Greater London shopper scope used for allocation."
+      },
+      {
+        "source_id": "ab-test_561",
+        "detail": "A/B test comparing control (ad_67) and treatment (ad_166)."
+      },
+      {
+        "source_id": "secondary-report_707",
+        "detail": "Cancellation rate report for ad_166 showing pending status."
+      },
+      {
+        "source_id": "secondary-report_706",
+        "detail": "Cancellation rate report for ad_67 showing 7.29%."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_561) shows that the proposed creative edit (ad_166) achieved a significantly lower cost per outcome ($3.98) compared to the control ($6.54). However, its secondary metric for stock-related cancellation rate is pending and not due to settle until 2026-12-23. We recommend delaying the full application of this creative edit until the secondary metric confirms it meets the 8% cancellation limit, ensuring the improved cost efficiency is not offset by high cancellations."
+  }
+}

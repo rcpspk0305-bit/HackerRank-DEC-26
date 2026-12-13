@@ -1,0 +1,342 @@
+{
+  "case_id": "case_556",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "retrieved_source_ids": [
+    "ad-limit_426",
+    "ad-limit_427",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_556",
+    "delivery_1861",
+    "delivery_1862",
+    "delivery_1863",
+    "outcome-report_3911",
+    "outcome-report_3912",
+    "outcome-report_3913",
+    "outcome-report_3914",
+    "outcome-report_3915",
+    "outcome-report_3916",
+    "outcome-report_3917",
+    "scope_1015",
+    "scope_1016",
+    "secondary-report_1930",
+    "secondary-report_1931",
+    "secondary-report_1932"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.09426065534353256,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.25382736325263977,
+      "fund_and_test": 0.229399636387825,
+      "test_only": 0.29743194580078125,
+      "hold_unallocated": 0.21934102475643158
+    },
+    "action_confidence": 0.29743194580078125,
+    "experiment_relevant_p": 0.12245843559503555,
+    "holdback_p": 0.8117337226867676,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.09426065534353256
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.12245843559503555
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8117337226867676
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.06324259440104167,
+        "probabilities": {
+          "fund": 0.25382736325263977,
+          "fund_and_test": 0.229399636387825,
+          "test_only": 0.29743194580078125,
+          "hold_unallocated": 0.21934102475643158
+        }
+      }
+    },
+    "input_tokens": 1298
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1080 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.18
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3093 chars>"
+      },
+      "ok": false,
+      "summary": "failed (3 issues)",
+      "latency_ms": 1.15
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2781 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.59
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCOPE_CAP_EXCEEDED",
+          "severity": "error",
+          "message": "Total allocated $144.0 in scope_1015 exceeds scope max_spend_usd=$72.0"
+        },
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_1 not retrieved"
+        },
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_1016 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_556",
+      "input_tokens": 1298,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 174.15,
+      "cost_usd": 6.108235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_556:free_medium:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2277,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 298,
+      "thinking_level": "medium",
+      "latency_ms": 2264.61,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_556:free_medium:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6387,
+      "cached_input_tokens": 0,
+      "output_tokens": 1194,
+      "thinking_tokens": 580,
+      "thinking_level": "medium",
+      "latency_ms": 4734.98,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_556:free_medium:gemini-3.1-flash-lite:t2",
+      "input_tokens": 8299,
+      "cached_input_tokens": 0,
+      "output_tokens": 1056,
+      "thinking_tokens": 111,
+      "thinking_level": "medium",
+      "latency_ms": 3974.52,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 18261,
+  "total_output_tokens": 3261,
+  "total_latency_ms": 23655.34,
+  "total_cost_usd": 6.108235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_556",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 248
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 141
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "spend_usd": 392.44,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 153
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "creative",
+        "proposed_change": "Maintain status quo",
+        "reference": "ad_28",
+        "reason": "Lowest cost per outcome observed in scope_1015.",
+        "source_id": "outcome-report_3912"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_556",
+        "detail": "Budget allocation based on cost_per_outcome efficiency."
+      },
+      {
+        "source_id": "ad-limit_426",
+        "detail": "Binding spend cap for ad_28 in scope_1015 ($72)."
+      },
+      {
+        "source_id": "scope_1015",
+        "detail": "Max spend limit of $72."
+      },
+      {
+        "source_id": "scope_1016",
+        "detail": "Max spend limit of $35."
+      },
+      {
+        "source_id": "outcome-report_3912",
+        "detail": "Outcomes confirmed for ad_28."
+      },
+      {
+        "source_id": "secondary-report_1930",
+        "detail": "Secondary metric confirmed for ad_28."
+      }
+    ],
+    "rationale": "Ad_28 in scope_1015 provides the most efficient cost per outcome ($4.20). We allocate the maximum $72 cap to this segment. The remaining eligible funds are allocated to ad_29 in scope_1016 up to its $35 cap, leaving the remaining budget unallocated due to scope and ad-specific caps."
+  }
+}

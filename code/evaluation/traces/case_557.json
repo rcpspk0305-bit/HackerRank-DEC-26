@@ -1,0 +1,315 @@
+{
+  "case_id": "case_557",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "retrieved_source_ids": [
+    "ad-limit_428",
+    "ad-limit_429",
+    "ad-limit_430",
+    "ad-limit_431",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_557",
+    "delivery_1864",
+    "delivery_1865",
+    "outcome-report_3918",
+    "outcome-report_3919",
+    "outcome-report_3920",
+    "outcome-report_3921",
+    "scope_1017",
+    "scope_1018",
+    "secondary-report_1933",
+    "secondary-report_1934"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03299214318394661,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.09061185270547867,
+      "fund_and_test": 0.11516363173723221,
+      "test_only": 0.3142772316932678,
+      "hold_unallocated": 0.47994735836982727
+    },
+    "action_confidence": 0.47994735836982727,
+    "experiment_relevant_p": 0.05022789537906647,
+    "holdback_p": 0.7344306111335754,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03299214318394661
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.05022789537906647
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7344306111335754
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.30659647782643634,
+        "probabilities": {
+          "fund": 0.09061185270547867,
+          "fund_and_test": 0.11516363173723221,
+          "test_only": 0.3142772316932678,
+          "hold_unallocated": 0.47994735836982727
+        }
+      }
+    },
+    "input_tokens": 1219
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3592 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.76
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3460 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.57
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\nallocations.0.allocation_usd\n  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.13/v/greater_than"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_557",
+      "input_tokens": 1219,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.11,
+      "cost_usd": 5.7364705882352944e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_557:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2240,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 63,
+      "thinking_level": "high",
+      "latency_ms": 754.56,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_557:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5214,
+      "cached_input_tokens": 0,
+      "output_tokens": 1298,
+      "thinking_tokens": 2139,
+      "thinking_level": "high",
+      "latency_ms": 7358.18,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_557:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 8760,
+      "cached_input_tokens": 4060,
+      "output_tokens": 1242,
+      "thinking_tokens": 195,
+      "thinking_level": "high",
+      "latency_ms": 3176.08,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 17433,
+  "total_output_tokens": 4959,
+  "total_latency_ms": 21057.17,
+  "total_cost_usd": 5.7364705882352944e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_557",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1017"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 6260.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 675
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 4232.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 558
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_557",
+        "detail": "Case context and budget parameters"
+      },
+      {
+        "source_id": "scope_1017",
+        "detail": "Eligible scope in Northeast for tablet"
+      },
+      {
+        "source_id": "scope_1018",
+        "detail": "Eligible scope in Midwest for mobile"
+      },
+      {
+        "source_id": "ad-limit_429",
+        "detail": "Active limit restricting ad_50 on scope_1017 to 0 USD spend"
+      },
+      {
+        "source_id": "ad-limit_431",
+        "detail": "Active limit approving 62 USD backup capacity for ad_51 on scope_1018"
+      },
+      {
+        "source_id": "delivery_1864",
+        "detail": "Historical delivery report for ad_50 showing 1175.07 USD spend"
+      },
+      {
+        "source_id": "delivery_1865",
+        "detail": "Historical delivery report for ad_51 showing 1175.07 USD spend"
+      },
+      {
+        "source_id": "outcome-report_3918",
+        "detail": "Playset order placed outcome report for delivery_1864"
+      },
+      {
+        "source_id": "outcome-report_3919",
+        "detail": "Retained eligible playset order outcome report for delivery_1864"
+      },
+      {
+        "source_id": "outcome-report_3920",
+        "detail": "Playset order placed outcome report for delivery_1865"
+      },
+      {
+        "source_id": "outcome-report_3921",
+        "detail": "Retained eligible playset order outcome report for delivery_1865"
+      },
+      {
+        "source_id": "secondary-report_1933",
+        "detail": "Late gift delivery rate report for delivery_1864"
+      },
+      {
+        "source_id": "secondary-report_1934",
+        "detail": "Late gift delivery rate report for delivery_1865"
+      }
+    ],
+    "rationale": "We allocated $62.00 to ad_51 in scope_1018, fully utilizing its approved local backup capacity. Scope_1017 received $0.00 due to stock unavailability and an active zero-spend limit on ad_50. The remaining $63.00 of the campaign budget is left unallocated because further spend is constrained by local inventory limits before the decision deadline."
+  }
+}
