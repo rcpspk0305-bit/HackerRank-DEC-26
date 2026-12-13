@@ -1,0 +1,274 @@
+{
+  "case_id": "case_436",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "retrieved_source_ids": [
+    "ad-limit_340",
+    "ad-limit_341",
+    "ad-limit_342",
+    "ad-limit_343",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_436",
+    "delivery_1720",
+    "delivery_1721",
+    "outcome-report_3614",
+    "outcome-report_3615",
+    "outcome-report_3616",
+    "outcome-report_3617",
+    "scope_919",
+    "scope_920",
+    "secondary-report_1789",
+    "secondary-report_1790"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.027325745671987534,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.1884913593530655,
+      "fund_and_test": 0.32723554968833923,
+      "test_only": 0.2288309931755066,
+      "hold_unallocated": 0.2554421126842499
+    },
+    "action_confidence": 0.32723554968833923,
+    "experiment_relevant_p": 0.03147774189710617,
+    "holdback_p": 0.8288489580154419,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.027325745671987534
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03147774189710617
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8288489580154419
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.10298073291778564,
+        "probabilities": {
+          "fund": 0.1884913593530655,
+          "fund_and_test": 0.32723554968833923,
+          "test_only": 0.2288309931755066,
+          "hold_unallocated": 0.2554421126842499
+        }
+      }
+    },
+    "input_tokens": 1150
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3194 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.86
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_436",
+      "input_tokens": 1150,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 163.87,
+      "cost_usd": 5.411764705882353e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_436:free_medium:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2235,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 42,
+      "thinking_level": "medium",
+      "latency_ms": 788.57,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_436:free_medium:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5057,
+      "cached_input_tokens": 0,
+      "output_tokens": 1168,
+      "thinking_tokens": 2159,
+      "thinking_level": "medium",
+      "latency_ms": 7554.34,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8442,
+  "total_output_tokens": 3391,
+  "total_latency_ms": 19634.98,
+  "total_cost_usd": 5.411764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_436",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_920"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_919"
+        },
+        "spend_usd": 1344.72,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 41,
+          "denominator": 738
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_920"
+        },
+        "spend_usd": 1344.72,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 819
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_436",
+        "detail": "Case context and budget parameters"
+      },
+      {
+        "source_id": "scope_919",
+        "detail": "Greater London mobile iOS scope"
+      },
+      {
+        "source_id": "scope_920",
+        "detail": "West Midlands mobile Android scope"
+      },
+      {
+        "source_id": "ad-limit_341",
+        "detail": "Active limit of USD 0 for ad_67 at scope_919"
+      },
+      {
+        "source_id": "ad-limit_343",
+        "detail": "Active limit of USD 72 for ad_68 at scope_920"
+      },
+      {
+        "source_id": "delivery_1720",
+        "detail": "Historical delivery for ad_67 at scope_919"
+      },
+      {
+        "source_id": "delivery_1721",
+        "detail": "Historical delivery for ad_68 at scope_920"
+      },
+      {
+        "source_id": "outcome-report_3615",
+        "detail": "Qualifying outcomes for ad_67"
+      },
+      {
+        "source_id": "outcome-report_3617",
+        "detail": "Qualifying outcomes for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1789",
+        "detail": "Stock-related cancellation rate for ad_67"
+      },
+      {
+        "source_id": "secondary-report_1790",
+        "detail": "Stock-related cancellation rate for ad_68"
+      }
+    ],
+    "rationale": "Based on active operational limits as of 2026-12-17, ad_67 in Greater London (scope_919) has zero available capacity due to local stock limits (ad-limit_341). Meanwhile, ad_68 in the West Midlands (scope_920) is approved for up to USD 72.00 in backup capacity (ad-limit_343) while successfully meeting the secondary cancellation rate limit of <=8.0%. We allocate the maximum available USD 72.00 to ad_68, leaving USD 73.00 unallocated due to binding local inventory and active spend caps."
+  }
+}
