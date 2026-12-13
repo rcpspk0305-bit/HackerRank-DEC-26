@@ -1,0 +1,273 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_49",
+    "delivery_1335",
+    "delivery_1336",
+    "delivery_1337",
+    "delivery_1338",
+    "outcome-report_2810",
+    "outcome-report_2811",
+    "outcome-report_2812",
+    "outcome-report_2813",
+    "outcome-report_2814",
+    "outcome-report_2815",
+    "outcome-report_2816",
+    "outcome-report_2817",
+    "scope_666",
+    "scope_667",
+    "scope_668",
+    "scope_669",
+    "secondary-report_1404",
+    "secondary-report_1405",
+    "secondary-report_1406",
+    "secondary-report_1407"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.06802300363779068,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2820083200931549,
+      "fund_and_test": 0.2889019846916199,
+      "test_only": 0.21629010140895844,
+      "hold_unallocated": 0.21279960870742798
+    },
+    "action_confidence": 0.2889019846916199,
+    "experiment_relevant_p": 0.05707919970154762,
+    "holdback_p": 0.5051763653755188,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.06802300363779068
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.05707919970154762
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5051763653755188
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.05186931292215983,
+        "probabilities": {
+          "fund": 0.2820083200931549,
+          "fund_and_test": 0.2889019846916199,
+          "test_only": 0.21629010140895844,
+          "hold_unallocated": 0.21279960870742798
+        }
+      }
+    },
+    "input_tokens": 1070
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 1.3
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/2, metrics=2, limits=0",
+      "latency_ms": 0.45
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3003 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 2.01
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_49",
+      "input_tokens": 1070,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 671.54,
+      "cost_usd": 5.035294117647059e-05
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_49:paid_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2244,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 129,
+      "thinking_level": "medium",
+      "latency_ms": 1757.61,
+      "cost_usd": 0.0010507
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_49:paid_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5881,
+      "cached_input_tokens": 0,
+      "output_tokens": 1035,
+      "thinking_tokens": 1292,
+      "thinking_level": "medium",
+      "latency_ms": 5078.22,
+      "cost_usd": 0.0075818000000000005
+    }
+  ],
+  "total_input_tokens": 9195,
+  "total_output_tokens": 2478,
+  "total_latency_ms": 7539.55,
+  "total_cost_usd": 0.008682852941176471,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_49",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_668"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 296
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 316
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_49",
+        "detail": "Case identifier for campaign optimization"
+      },
+      {
+        "source_id": "scope_666",
+        "detail": "Eligible scope for Parbhani mobile iOS customers"
+      },
+      {
+        "source_id": "scope_668",
+        "detail": "Eligible scope for Nashik mobile Android customers"
+      },
+      {
+        "source_id": "delivery_1335",
+        "detail": "Delivery record for ad_72 in scope_666"
+      },
+      {
+        "source_id": "delivery_1337",
+        "detail": "Delivery record for ad_71 in scope_668"
+      },
+      {
+        "source_id": "outcome-report_2811",
+        "detail": "Verified eligible in-store purchases outcome report for delivery_1335"
+      },
+      {
+        "source_id": "outcome-report_2815",
+        "detail": "Verified eligible in-store purchases outcome report for delivery_1337"
+      },
+      {
+        "source_id": "secondary-report_1404",
+        "detail": "Invalid campaign code rate secondary report for delivery_1335"
+      },
+      {
+        "source_id": "secondary-report_1406",
+        "detail": "Invalid campaign code rate secondary report for delivery_1337"
+      }
+    ],
+    "rationale": "The next budget should be allocated entirely to Parbhani (scope_666 with ad_72) as it delivers the most efficient cost per verified in-store purchase at $5.98 while comfortably meeting the invalid campaign code rate limit of 10%. Regional and device breakdowns matter most here because mobile iOS users in Parbhani significantly outperform Android users in Nashik on cost efficiency."
+  }
+}

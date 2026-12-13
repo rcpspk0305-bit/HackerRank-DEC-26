@@ -1,0 +1,298 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_44",
+    "delivery_2374",
+    "delivery_2375",
+    "outcome-report_4983",
+    "outcome-report_4984",
+    "outcome-report_4985",
+    "outcome-report_4986",
+    "scope_1380",
+    "secondary-report_2385",
+    "secondary-report_2386"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03811976686120033,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.3785954415798187,
+      "fund_and_test": 0.3509686291217804,
+      "test_only": 0.12438024580478668,
+      "hold_unallocated": 0.1460556834936142
+    },
+    "action_confidence": 0.3785954415798187,
+    "experiment_relevant_p": 0.04799678921699524,
+    "holdback_p": 0.37489616870880127,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03811976686120033
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04799678921699524
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.37489616870880127
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.17146058877309164,
+        "probabilities": {
+          "fund": 0.3785954415798187,
+          "fund_and_test": 0.3509686291217804,
+          "test_only": 0.12438024580478668,
+          "hold_unallocated": 0.1460556834936142
+        }
+      }
+    },
+    "input_tokens": 1042
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=0",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4150 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 9.78
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3373 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.78
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.38"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_44",
+      "input_tokens": 1042,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 295.62,
+      "cost_usd": 4.9035294117647054e-05
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_44:paid_high:gemini-3.8-flash:t0",
+      "input_tokens": 2311,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 64,
+      "thinking_level": "high",
+      "latency_ms": 37820.23,
+      "cost_usd": 0.00205575
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_44:paid_high:gemini-3.8-flash:t1",
+      "input_tokens": 4852,
+      "cached_input_tokens": 2327,
+      "output_tokens": 1485,
+      "thinking_tokens": 4452,
+      "thinking_level": "high",
+      "latency_ms": 67865.61,
+      "cost_usd": 0.02590275
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_44:paid_high:gemini-3.8-flash:t2",
+      "input_tokens": 10913,
+      "cached_input_tokens": 4883,
+      "output_tokens": 1208,
+      "thinking_tokens": 60,
+      "thinking_level": "high",
+      "latency_ms": 14578.61,
+      "cost_usd": 0.01293975
+    }
+  ],
+  "total_input_tokens": 19118,
+  "total_output_tokens": 7291,
+  "total_latency_ms": 120893.9,
+  "total_cost_usd": 0.04094728529411765,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_44",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 3624.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 3224.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 496
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_44",
+        "detail": "Campaign case for Barnes & Noble Calico Critters playsets allocation."
+      },
+      {
+        "source_id": "scope_1380",
+        "detail": "Eligible scope for Instagram feed in US Northeast on iOS targeting adult gift shoppers, max spend $125."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad variant featuring the Cozy Cottage playset."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Ad variant featuring the Country Home playset."
+      },
+      {
+        "source_id": "delivery_2374",
+        "detail": "Delivery for ad_50 in scope_1380 with $775.10 historical spend."
+      },
+      {
+        "source_id": "delivery_2375",
+        "detail": "Delivery for ad_51 in scope_1380 with $775.10 historical spend."
+      },
+      {
+        "source_id": "outcome-report_4984",
+        "detail": "Settled outcome report showing 200 retained eligible playset orders for ad_50."
+      },
+      {
+        "source_id": "outcome-report_4986",
+        "detail": "Settled outcome report showing 160 retained eligible playset orders for ad_51."
+      },
+      {
+        "source_id": "secondary-report_2385",
+        "detail": "Confirmed secondary metric report for ad_50 showing late gift delivery rate of 4.29% (18/420), meeting <= 8.0% limit."
+      },
+      {
+        "source_id": "secondary-report_2386",
+        "detail": "Confirmed secondary metric report for ad_51 showing late gift delivery rate of 4.84% (24/496), meeting <= 8.0% limit."
+      }
+    ],
+    "rationale": "Ad_50 (Calico Critters Cozy Cottage) should lead the final $125 block because it produces higher net contribution ($3,624.90 vs $3,224.90) and higher return per spend than ad_51 (Country Home). Both variants comfortably satisfy the secondary limit with late gift delivery rates of 4.29% and 4.84% respectively against the 8.0% cap. Therefore, the entire $125.00 budget is allocated to ad_50 on scope_1380."
+  }
+}

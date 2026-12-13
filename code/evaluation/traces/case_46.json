@@ -1,0 +1,362 @@
+{
+  "case_id": "case_46",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_46",
+    "delivery_1960",
+    "delivery_1961",
+    "delivery_1962",
+    "delivery_1963",
+    "outcome-report_4119",
+    "outcome-report_4120",
+    "outcome-report_4121",
+    "outcome-report_4122",
+    "outcome-report_4123",
+    "outcome-report_4124",
+    "outcome-report_4125",
+    "outcome-report_4126",
+    "scope_1081",
+    "scope_1082",
+    "scope_1083",
+    "secondary-report_2029",
+    "secondary-report_2030",
+    "secondary-report_2031"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0521523542702198,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.30090126395225525,
+      "fund_and_test": 0.24807702004909515,
+      "test_only": 0.08045192807912827,
+      "hold_unallocated": 0.37056973576545715
+    },
+    "action_confidence": 0.37056973576545715,
+    "experiment_relevant_p": 0.6675355434417725,
+    "holdback_p": 0.5642842054367065,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0521523542702198
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6675355434417725
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5642842054367065
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.1607596476872762,
+        "probabilities": {
+          "fund": 0.30090126395225525,
+          "fund_and_test": 0.24807702004909515,
+          "test_only": 0.08045192807912827,
+          "hold_unallocated": 0.37056973576545715
+        }
+      }
+    },
+    "input_tokens": 930
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3425 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 18.37
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3212 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.4
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.37"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_46",
+      "input_tokens": 930,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 149.35,
+      "cost_usd": 4.376470588235294e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_46:or_high:t0",
+      "input_tokens": 2399,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 927.93,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_46:or_high:t1",
+      "input_tokens": 2835,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 16,
+      "thinking_level": "high",
+      "latency_ms": 1587.37,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_46:or_high:t2",
+      "input_tokens": 5974,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "thinking_tokens": 26,
+      "thinking_level": "high",
+      "latency_ms": 1824.68,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_46:or_high:t3",
+      "input_tokens": 6061,
+      "cached_input_tokens": 4384,
+      "output_tokens": 1507,
+      "thinking_tokens": 992,
+      "thinking_level": "high",
+      "latency_ms": 57168.4,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_46:or_high:t4",
+      "input_tokens": 8688,
+      "cached_input_tokens": 4384,
+      "output_tokens": 1188,
+      "thinking_tokens": 84,
+      "thinking_level": "high",
+      "latency_ms": 25506.68,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 26887,
+  "total_output_tokens": 3886,
+  "total_latency_ms": 87187.85,
+  "total_cost_usd": 4.376470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_46",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 255
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "delivery_1962 (ad_61@scope_1083)",
+          "delivery_1960 (ad_58@scope_1082)"
+        ],
+        "varied": [
+          "scope (US Pacific vs US Eastern)",
+          "ad_variant (ad_61 vs ad_58)"
+        ],
+        "held_fixed": [
+          "campaign",
+          "platform",
+          "success_event"
+        ],
+        "finding": null,
+        "decision_rule": "Benchmark comparison only; scope_1083 is ineligible. delivery_1963 (reference) has no cross-post outcomes.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_46",
+        "detail": "Campaign case with eligible scope_1082 only"
+      },
+      {
+        "source_id": "scope_1082",
+        "detail": "Eligible US Eastern scope, max_spend_usd=135"
+      },
+      {
+        "source_id": "delivery_1960",
+        "detail": "ad_58@scope_1082 delivery with 75 outcomes at $4.14 CPO"
+      },
+      {
+        "source_id": "delivery_1961",
+        "detail": "ad_61@scope_1082 delivery with 55 outcomes at $5.64 CPO"
+      },
+      {
+        "source_id": "outcome-report_4120",
+        "detail": "75 first_confirmed_two_channel_cross_post for delivery_1960"
+      },
+      {
+        "source_id": "outcome-report_4122",
+        "detail": "55 first_confirmed_two_channel_cross_post for delivery_1961"
+      },
+      {
+        "source_id": "secondary-report_2029",
+        "detail": "10.42% failure rate (25/240) for delivery_1960"
+      },
+      {
+        "source_id": "secondary-report_2030",
+        "detail": "9.8% failure rate (25/255) for delivery_1961"
+      },
+      {
+        "source_id": "delivery_1963",
+        "detail": "Reference extract: scope_1081 (ineligible), ad_58, only click data, no cross-post outcomes"
+      },
+      {
+        "source_id": "delivery_1962",
+        "detail": "scope_1083 (ineligible), ad_61, 125 outcomes at $2.92 CPO, 9.45% failure rate"
+      }
+    ],
+    "rationale": "Only scope_1082 (US Eastern) is eligible with a $135 cap. Both ad_58 and ad_61 meet the ≤12% failure rate limit with confirmed cost_per_outcome metrics. ad_58 has lower cost_per_outcome ($4.14 vs $5.64) so it receives the full $135 allocation. The reference delivery_1963 is in ineligible scope_1081 and lacks cross-post outcome data — it only reports clicks — so it cannot benchmark the success event. Past stronger performance in delivery_1962 (US Pacific, 125 outcomes at $2.92) is in ineligible scope_1083 and not usable for this allocation."
+  }
+}
