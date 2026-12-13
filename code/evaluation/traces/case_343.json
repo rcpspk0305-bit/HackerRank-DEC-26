@@ -1,0 +1,403 @@
+{
+  "case_id": "case_343",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "retrieved_source_ids": [
+    "ad-limit_755",
+    "ad-limit_757",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_343",
+    "delivery_1075",
+    "delivery_1076",
+    "delivery_1077",
+    "outcome-report_2229",
+    "outcome-report_2230",
+    "outcome-report_2231",
+    "outcome-report_2232",
+    "outcome-report_2234",
+    "outcome-report_2235",
+    "scope_500",
+    "scope_501",
+    "secondary-report_1144",
+    "secondary-report_1145",
+    "secondary-report_1146"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.030010482296347618,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.4029703438282013,
+      "fund_and_test": 0.2516275644302368,
+      "test_only": 0.013065568171441555,
+      "hold_unallocated": 0.33233657479286194
+    },
+    "action_confidence": 0.4029703438282013,
+    "experiment_relevant_p": 0.03916871175169945,
+    "holdback_p": 0.0662631168961525,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.030010482296347618
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03916871175169945
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.0662631168961525
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.20396045843760172,
+        "probabilities": {
+          "fund": 0.4029703438282013,
+          "fund_and_test": 0.2516275644302368,
+          "test_only": 0.013065568171441555,
+          "hold_unallocated": 0.33233657479286194
+        }
+      }
+    },
+    "input_tokens": 1236
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=636 chars",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3293 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.66
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3281 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.75
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3291 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.73
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=636 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3097 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.68
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, proposed comparisons require comparison_id=None and non-empty decision_rule [type=value_error, input_value={'status': 'proposed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=True inconsistent with available=0.0 vs est=160.0"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id ad_81_vs_ad_82 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_343",
+      "input_tokens": 1236,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 137.55,
+      "cost_usd": 5.816470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_343:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2331,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 710,
+      "thinking_level": "high",
+      "latency_ms": 3635.7,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_343:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6440,
+      "cached_input_tokens": 0,
+      "output_tokens": 1215,
+      "thinking_tokens": 1922,
+      "thinking_level": "high",
+      "latency_ms": 7795.24,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_343:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9704,
+      "cached_input_tokens": 6102,
+      "output_tokens": 1204,
+      "thinking_tokens": 138,
+      "thinking_level": "high",
+      "latency_ms": 3187.31,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_343:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 11110,
+      "cached_input_tokens": 8136,
+      "output_tokens": 1214,
+      "thinking_tokens": 766,
+      "thinking_level": "high",
+      "latency_ms": 4762.22,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_343:free_esc:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2394,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 390,
+      "thinking_level": "high",
+      "latency_ms": 1547.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_343:free_esc:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6451,
+      "cached_input_tokens": 0,
+      "output_tokens": 1106,
+      "thinking_tokens": 2659,
+      "thinking_level": "high",
+      "latency_ms": 8466.36,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 39666,
+  "total_output_tokens": 11384,
+  "total_latency_ms": 43009.33,
+  "total_cost_usd": 5.816470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_343",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "spend_usd": 683.04,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 57.3,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "spend_usd": 683.04,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "net_value",
+          "value": 89.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_343",
+        "detail": "Case ID for Amazon Grocery Atlanta campaign"
+      },
+      {
+        "source_id": "scope_500",
+        "detail": "Eligible scope in Atlanta for mobile iOS users"
+      },
+      {
+        "source_id": "ad-limit_755",
+        "detail": "Active limit and finance terms for Ad 81 ($6.10 contribution)"
+      },
+      {
+        "source_id": "ad-limit_757",
+        "detail": "Active limit and finance terms for Ad 82 ($9.40 contribution)"
+      },
+      {
+        "source_id": "delivery_1075",
+        "detail": "Historical delivery for Ad 81"
+      },
+      {
+        "source_id": "delivery_1076",
+        "detail": "Historical delivery for Ad 82"
+      },
+      {
+        "source_id": "outcome-report_2230",
+        "detail": "Historical fulfilled first grocery orders for Ad 81 (176)"
+      },
+      {
+        "source_id": "outcome-report_2232",
+        "detail": "Historical fulfilled first grocery orders for Ad 82 (128)"
+      },
+      {
+        "source_id": "secondary-report_1144",
+        "detail": "Substitution rate for Ad 81 (8.0%)"
+      },
+      {
+        "source_id": "secondary-report_1145",
+        "detail": "Substitution rate for Ad 82 (7.23%)"
+      }
+    ],
+    "rationale": "Amazon Grocery's Atlanta first-order placement alternatives were evaluated using historical conversion rates and signed finance terms. Ad 82 yields $89.40 in projected net value (29 projected qualifying orders at $9.40 contribution minus $0.80 incentive, less the $160 reservation), outperforming Ad 81's $57.30 net value. Therefore, the full $160 budget is allocated to Ad 82 on scope_500, with both ads successfully meeting the 10% substitution rate limit."
+  }
+}

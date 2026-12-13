@@ -1,0 +1,308 @@
+{
+  "case_id": "case_346",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "retrieved_source_ids": [
+    "ad-limit_752",
+    "ad-limit_754",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_346",
+    "delivery_1081",
+    "delivery_1082",
+    "delivery_1083",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_2243",
+    "outcome-report_2244",
+    "outcome-report_2245",
+    "outcome-report_2246",
+    "outcome-report_2248",
+    "outcome-report_2249",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_504",
+    "scope_505",
+    "secondary-report_1150",
+    "secondary-report_1151",
+    "secondary-report_1152",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.05442287027835846,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.23303888738155365,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.5613642334938049,
+      "fund_and_test": 0.3567635416984558,
+      "test_only": 0.01752449944615364,
+      "hold_unallocated": 0.06434768438339233
+    },
+    "action_confidence": 0.5613642334938049,
+    "experiment_relevant_p": 0.040097929537296295,
+    "holdback_p": 0.05038755387067795,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.05442287027835846
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.040097929537296295
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.05038755387067795
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.41515231132507324,
+        "probabilities": {
+          "fund": 0.5613642334938049,
+          "fund_and_test": 0.3567635416984558,
+          "test_only": 0.01752449944615364,
+          "hold_unallocated": 0.06434768438339233
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.23303888738155365
+      }
+    },
+    "input_tokens": 1725
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3332 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.73
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.56"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_346",
+      "input_tokens": 1725,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 193.52,
+      "cost_usd": 8.117647058823529e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_346:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2777,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 308,
+      "thinking_level": "high",
+      "latency_ms": 1255.89,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_346:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 9068,
+      "cached_input_tokens": 0,
+      "output_tokens": 1189,
+      "thinking_tokens": 4149,
+      "thinking_level": "high",
+      "latency_ms": 9988.81,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13570,
+  "total_output_tokens": 5684,
+  "total_latency_ms": 28129.85,
+  "total_cost_usd": 8.117647058823529e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_346",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 207,
+        "primary": {
+          "name": "net_value",
+          "value": 289.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 364
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "net_value",
+          "value": 396.85,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 200
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_346",
+        "detail": "Client marketing request case ID for California Air Monarch IV booking."
+      },
+      {
+        "source_id": "scope_504",
+        "detail": "Eligible delivery scope in California for mobile iOS users."
+      },
+      {
+        "source_id": "ad-limit_752",
+        "detail": "Active finance terms and $125 booking cap for ad_92 ($17.80 contribution per order)."
+      },
+      {
+        "source_id": "ad-limit_754",
+        "detail": "Active finance terms and $125 booking cap for ad_93 ($27.85 contribution per order)."
+      },
+      {
+        "source_id": "delivery_1081",
+        "detail": "Historical delivery record for ad_92 with spend $899.19 and 207 retained orders."
+      },
+      {
+        "source_id": "delivery_1082",
+        "detail": "Historical delivery record for ad_93 with spend $899.19 and 153 retained orders."
+      },
+      {
+        "source_id": "outcome-report_2244",
+        "detail": "Historical retained qualifying outcome report for ad_92 (207 outcomes)."
+      },
+      {
+        "source_id": "outcome-report_2246",
+        "detail": "Historical retained qualifying outcome report for ad_93 (153 outcomes)."
+      },
+      {
+        "source_id": "secondary-report_1150",
+        "detail": "Settled return rate secondary report for ad_92 (7.14%)."
+      },
+      {
+        "source_id": "secondary-report_1151",
+        "detail": "Settled return rate secondary report for ad_93 (7.00%)."
+      }
+    ],
+    "rationale": "Ad_93 (scope_504) delivers a projected net value of $396.85 from 21 projected qualifying orders under the $125 full-budget reservation, outperforming ad_92 ($289.40 net value from 28 orders). Both ads satisfy the <10% return ceiling requirement with settled historical return rates of 7.00% and 7.14% respectively. Therefore, the entire $125 budget is allocated to ad_93 to maximize contribution."
+  }
+}

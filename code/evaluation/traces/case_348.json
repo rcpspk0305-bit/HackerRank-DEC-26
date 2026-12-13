@@ -1,0 +1,281 @@
+{
+  "case_id": "case_348",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "retrieved_source_ids": [
+    "ad-limit_105",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_348",
+    "delivery_1084",
+    "delivery_1085",
+    "outcome-report_2250",
+    "outcome-report_2251",
+    "outcome-report_2252",
+    "outcome-report_2254",
+    "scope_506",
+    "secondary-report_1153",
+    "secondary-report_1154"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.182218536734581,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.4914659857749939,
+      "fund_and_test": 0.4361361861228943,
+      "test_only": 0.02819732017815113,
+      "hold_unallocated": 0.04420047998428345
+    },
+    "action_confidence": 0.4914659857749939,
+    "experiment_relevant_p": 0.1984304040670395,
+    "holdback_p": 0.2788302004337311,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.182218536734581
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.1984304040670395
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2788302004337311
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.3219546476999919,
+        "probabilities": {
+          "fund": 0.4914659857749939,
+          "fund_and_test": 0.4361361861228943,
+          "test_only": 0.02819732017815113,
+          "hold_unallocated": 0.04420047998428345
+        }
+      }
+    },
+    "input_tokens": 1272
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3577 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.81
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.49"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_348",
+      "input_tokens": 1272,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 122.48,
+      "cost_usd": 5.985882352941177e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_348:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2257,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 38,
+      "thinking_level": "high",
+      "latency_ms": 762.91,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_348:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5571,
+      "cached_input_tokens": 0,
+      "output_tokens": 1275,
+      "thinking_tokens": 3657,
+      "thinking_level": "high",
+      "latency_ms": 10510.03,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9100,
+  "total_output_tokens": 4992,
+  "total_latency_ms": 30787.95,
+  "total_cost_usd": 5.985882352941177e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_348",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "spend_usd": 135.61,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "spend_usd": 135.61,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_348",
+        "detail": "Case ID for campaign evaluation and decision deadline."
+      },
+      {
+        "source_id": "scope_506",
+        "detail": "Serviceable Instagram feed scope in Mumbai for iPhone owners."
+      },
+      {
+        "source_id": "ad-limit_105",
+        "detail": "Active spend limit (max $75) on ad_34 at scope_506."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Top-performing ad variant with 22 confirmed outcomes and $6.16 cost per outcome."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Alternative ad variant with 13 confirmed outcomes and $10.43 cost per outcome."
+      },
+      {
+        "source_id": "delivery_1084",
+        "detail": "Delivery record for ad_33 with $135.61 spend."
+      },
+      {
+        "source_id": "delivery_1085",
+        "detail": "Delivery record for ad_34 with $135.61 spend."
+      },
+      {
+        "source_id": "outcome-report_2250",
+        "detail": "Funnel outcome report for ad_33."
+      },
+      {
+        "source_id": "outcome-report_2251",
+        "detail": "Funnel outcome report for ad_34."
+      },
+      {
+        "source_id": "outcome-report_2252",
+        "detail": "Outcome report for ad_34 confirming 13 retained eligible orders."
+      },
+      {
+        "source_id": "outcome-report_2254",
+        "detail": "Outcome report for ad_33 confirming 22 retained eligible orders."
+      },
+      {
+        "source_id": "secondary-report_1153",
+        "detail": "Secondary return rate report for ad_33 (7.41%)."
+      },
+      {
+        "source_id": "secondary-report_1154",
+        "detail": "Secondary return rate report for ad_34 (8.00%)."
+      }
+    ],
+    "rationale": "Yes, we can commit the remaining $150 budget today to ad_33 in scope_506, which delivered 22 confirmed retained eligible case orders at a superior cost per outcome of $6.16 and an eligible case return rate of 7.41% (well within the <=10% limit). Ad_34 also achieved 13 confirmed outcomes but is constrained by active cap ad-limit_105 and a higher cost per outcome of $10.43. All unproven ad variants remain unfunded as they lack the required 11 confirmed outcomes."
+  }
+}

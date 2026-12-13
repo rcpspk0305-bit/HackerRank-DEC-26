@@ -1,0 +1,466 @@
+{
+  "case_id": "case_347",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "retrieved_source_ids": [
+    "ab-test_347",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "case_347",
+    "delivery_570",
+    "delivery_571",
+    "delivery_572",
+    "outcome-report_1195",
+    "outcome-report_1196",
+    "outcome-report_1197",
+    "outcome-report_1198",
+    "outcome-report_1199",
+    "outcome-report_1200",
+    "scope_158",
+    "scope_159",
+    "secondary-report_661",
+    "secondary-report_662",
+    "secondary-report_663"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7962268590927124,
+    "ab_isolated_p": 0.6287493705749512,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2872866690158844,
+      "fund_and_test": 0.48604366183280945,
+      "test_only": 0.17586353421211243,
+      "hold_unallocated": 0.05080611631274223
+    },
+    "action_confidence": 0.48604366183280945,
+    "experiment_relevant_p": 0.713022768497467,
+    "holdback_p": 0.336787611246109,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7962268590927124
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.713022768497467
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.336787611246109
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3147248824437459,
+        "probabilities": {
+          "fund": 0.2872866690158844,
+          "fund_and_test": 0.48604366183280945,
+          "test_only": 0.17586353421211243,
+          "hold_unallocated": 0.05080611631274223
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.6287493705749512
+      }
+    },
+    "input_tokens": 1380
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=700 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.47
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3632 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 2.68
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3719 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.72
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_154",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image",
+      "visual_summary": "Two black smartphones are displayed side by side against a plain white background. The phone on the left shows the back panel with a raised camera module housing three lenses, a flash, and an Apple logo in the center. The phone on the right shows the front display with a dark wallpaper and a pill-shaped cutout at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check whether your Android model qualifies before starting an estimate.",
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "offers_and_claims": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone"
+      ],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_155",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image",
+      "visual_summary": "Two black smartphones are displayed side by side against a plain white background. The phone on the left shows the back panel with a raised camera module housing three lenses, a flash, and an Apple logo in the center. The phone on the right shows the front display with a dark wallpaper and a pill-shaped cutout at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check whether your Android model qualifies before starting an estimate.",
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "offers_and_claims": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone"
+      ],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_214",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image",
+      "visual_summary": "Two black smartphones are displayed side by side against a plain white background. The phone on the left shows the back panel with a raised camera module housing three lenses, a flash, and an Apple logo in the center. The phone on the right shows the front display with a dark wallpaper and a pill-shaped cutout at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check whether your Android model qualifies before starting an estimate.",
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "offers_and_claims": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone"
+      ],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_215",
+      "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+      "media_type": "image",
+      "visual_summary": "An image showcasing two sleek white smartphones side-by-side. The phone on the left displays the back panel with a prominent triple-camera module setup, flash, LiDAR sensor, and the Apple logo in the lower center. The phone on the right displays the front screen with a dynamic island and an abstract white patterned wallpaper.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_37",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image",
+      "visual_summary": "Two black smartphones are displayed side by side against a plain white background. The phone on the left shows the back panel with a raised camera module housing three lenses, a flash, and an Apple logo in the center. The phone on the right shows the front display with a dark wallpaper and a pill-shaped cutout at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check whether your Android model qualifies before starting an estimate.",
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "offers_and_claims": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone"
+      ],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_38",
+      "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+      "media_type": "image",
+      "visual_summary": "An image showcasing two sleek white smartphones side-by-side. The phone on the left displays the back panel with a prominent triple-camera module setup, flash, LiDAR sensor, and the Apple logo in the lower center. The phone on the right displays the front screen with a dynamic island and an abstract white patterned wallpaper.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_39",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image",
+      "visual_summary": "Two black smartphones are displayed side by side against a plain white background. The phone on the left shows the back panel with a raised camera module housing three lenses, a flash, and an Apple logo in the center. The phone on the right shows the front display with a dark wallpaper and a pill-shaped cutout at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check whether your Android model qualifies before starting an estimate.",
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "offers_and_claims": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone"
+      ],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_40",
+      "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+      "media_type": "image",
+      "visual_summary": "An image showcasing two sleek white smartphones side-by-side. The phone on the left displays the back panel with a prominent triple-camera module setup, flash, LiDAR sensor, and the Apple logo in the lower center. The phone on the right displays the front screen with a dynamic island and an abstract white patterned wallpaper.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Check trade-in value",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_CASE_CITATION",
+          "severity": "error",
+          "message": "evidence_refs must cite case_347"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.49"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_347",
+      "input_tokens": 1380,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 237.0,
+      "cost_usd": 6.494117647058824e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_347:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2990,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 471,
+      "thinking_level": "high",
+      "latency_ms": 2956.59,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_347:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9465,
+      "cached_input_tokens": 0,
+      "output_tokens": 1205,
+      "thinking_tokens": 2865,
+      "thinking_level": "high",
+      "latency_ms": 8730.78,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_347:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 13584,
+      "cached_input_tokens": 8138,
+      "output_tokens": 1234,
+      "thinking_tokens": 110,
+      "thinking_level": "high",
+      "latency_ms": 3235.48,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 27419,
+  "total_output_tokens": 5935,
+  "total_latency_ms": 16664.58,
+  "total_cost_usd": 6.494117647058824e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_347",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 515
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_38",
+        "element": "Ad copy and CTA",
+        "proposed_change": "Update ad copy to include pre-qualification language ('Check whether your current phone model qualifies...') and change CTA to 'Learn More'.",
+        "reference": "ad_155",
+        "reason": "Improved trade-in estimate conversion rate (reduced cost per outcome by ~56%) observed in ab-test_347.",
+        "source_id": "ad_155"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_347",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy (pre-qualification text)",
+          "CTA"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Placement",
+          "Date",
+          "Media Asset"
+        ],
+        "finding": "The edit (pre-qualification text and 'Learn More' CTA) reduced cost per outcome from 7.21 USD to 3.17 USD while maintaining a lower invalid estimate rate (6.8% vs 7.02%).",
+        "decision_rule": "Lowest cost per outcome.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_347",
+        "detail": "Campaign identification."
+      },
+      {
+        "source_id": "ab-test_347",
+        "detail": "Confirmed A/B test results showing creative edit superiority."
+      },
+      {
+        "source_id": "scope_158",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "delivery_571",
+        "detail": "Historical performance of winning ad variant."
+      },
+      {
+        "source_id": "delivery_570",
+        "detail": "Historical performance of control ad variant."
+      }
+    ],
+    "rationale": "The creative edit introduced in ad_155, which added pre-qualification language and updated the CTA to 'Learn More', successfully reduced the cost per first completed eligible trade-in estimate by approximately 56% compared to the control ad_37. Given this confirmed improvement, we have allocated the remaining 155.00 USD to ad_155 to maximize qualifying outcomes. We recommend repeating this successful creative and CTA structure on other similar iPhone-focused trade-in ads, such as ad_38 and ad_40, to drive further improvements."
+  }
+}
