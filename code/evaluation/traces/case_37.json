@@ -1,0 +1,362 @@
+{
+  "case_id": "case_37",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "retrieved_source_ids": [
+    "ad-limit_131",
+    "ad-limit_132",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_37",
+    "delivery_1314",
+    "delivery_1315",
+    "delivery_1316",
+    "outcome-report_2767",
+    "outcome-report_2768",
+    "outcome-report_2769",
+    "outcome-report_2770",
+    "outcome-report_2771",
+    "outcome-report_2772",
+    "outcome-report_2773",
+    "scope_655",
+    "scope_656",
+    "secondary-report_1383",
+    "secondary-report_1384",
+    "secondary-report_1385"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.10989668220281601,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.46514639258384705,
+      "fund_and_test": 0.34722164273262024,
+      "test_only": 0.09278136491775513,
+      "hold_unallocated": 0.09485053271055222
+    },
+    "action_confidence": 0.46514639258384705,
+    "experiment_relevant_p": 0.29521244764328003,
+    "holdback_p": 0.48658692836761475,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.10989668220281601
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.29521244764328003
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.48658692836761475
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.2868618567784627,
+        "probabilities": {
+          "fund": 0.46514639258384705,
+          "fund_and_test": 0.34722164273262024,
+          "test_only": 0.09278136491775513,
+          "hold_unallocated": 0.09485053271055222
+        }
+      }
+    },
+    "input_tokens": 1179
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=681 chars",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3452 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.7
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3328 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.4
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_CITATION",
+          "severity": "error",
+          "message": "Cited source_id effective_caps not in retrieved evidence for case_37"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.47"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_37",
+      "input_tokens": 1179,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 230.32,
+      "cost_usd": 5.548235294117647e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_37:or_high:t0",
+      "input_tokens": 1990,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 2278.79,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_37:or_high:t1",
+      "input_tokens": 2432,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 20,
+      "thinking_level": "high",
+      "latency_ms": 4852.95,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_37:or_high:t2",
+      "input_tokens": 5635,
+      "cached_input_tokens": 0,
+      "output_tokens": 1348,
+      "thinking_tokens": 973,
+      "thinking_level": "high",
+      "latency_ms": 85047.12,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_37:or_high:t3",
+      "input_tokens": 8022,
+      "cached_input_tokens": 4384,
+      "output_tokens": 1288,
+      "thinking_tokens": 35,
+      "thinking_level": "high",
+      "latency_ms": 38491.02,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 19258,
+  "total_output_tokens": 3717,
+  "total_latency_ms": 130905.67,
+  "total_cost_usd": 5.548235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_37",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1112
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "spend_usd": 1110.34,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_37",
+        "detail": "Campaign brief and budget parameters"
+      },
+      {
+        "source_id": "scope_655",
+        "detail": "Colorado iOS scope with $65 cap"
+      },
+      {
+        "source_id": "scope_656",
+        "detail": "Texas Android scope with $35 cap"
+      },
+      {
+        "source_id": "ad-limit_131",
+        "detail": "Active limit for ad_98@scope_655: $65 cap"
+      },
+      {
+        "source_id": "ad-limit_132",
+        "detail": "Active limit for ad_97@scope_655: $65 cap"
+      },
+      {
+        "source_id": "delivery_1314",
+        "detail": "ad_98 delivery in scope_655 with 154 fulfilled orders"
+      },
+      {
+        "source_id": "delivery_1315",
+        "detail": "ad_97 delivery in scope_655 with 88 fulfilled orders"
+      },
+      {
+        "source_id": "delivery_1316",
+        "detail": "ad_98 delivery in scope_656 with 55 fulfilled orders"
+      },
+      {
+        "source_id": "outcome-report_2768",
+        "detail": "ad_98@scope_655: 154 fulfilled first app orders"
+      },
+      {
+        "source_id": "outcome-report_2770",
+        "detail": "ad_97@scope_655: 88 fulfilled first app orders"
+      },
+      {
+        "source_id": "outcome-report_2772",
+        "detail": "ad_98@scope_656: 55 fulfilled first app orders"
+      },
+      {
+        "source_id": "secondary-report_1383",
+        "detail": "ad_98@scope_655 uninstall rate 7.91% (meets <=10% limit)"
+      },
+      {
+        "source_id": "secondary-report_1384",
+        "detail": "ad_97@scope_655 uninstall rate 5.88% (meets <=10% limit)"
+      },
+      {
+        "source_id": "secondary-report_1385",
+        "detail": "ad_98@scope_656 uninstall rate 6.25% (meets <=10% limit)"
+      }
+    ],
+    "rationale": "Fund ad_98 in both approved markets: it delivers the lowest cost per fulfilled first app order ($6.79 in Colorado, $20.19 in Texas) and meets the ≤10% uninstall rate in both. Allocate $65 to ad_98@scope_655 (Colorado iOS, scope cap binds) and $35 to ad_98@scope_656 (Texas Android, scope/ad cap binds). ad_97@scope_655 has higher CPO ($11.88) and is not funded. $30 remains unallocated as no other eligible pairs have remaining cap room."
+  }
+}
