@@ -1,0 +1,321 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "retrieved_source_ids": [
+    "ad-limit_332",
+    "ad-limit_333",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_419",
+    "delivery_1702",
+    "delivery_1703",
+    "delivery_1704",
+    "outcome-report_3576",
+    "outcome-report_3577",
+    "outcome-report_3578",
+    "outcome-report_3579",
+    "outcome-report_3580",
+    "outcome-report_3581",
+    "outcome-report_3582",
+    "scope_906",
+    "scope_907",
+    "secondary-report_1771",
+    "secondary-report_1772",
+    "secondary-report_1773"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.17200879752635956,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.2981257438659668,
+      "fund_and_test": 0.237717404961586,
+      "test_only": 0.16388997435569763,
+      "hold_unallocated": 0.30026689171791077
+    },
+    "action_confidence": 0.30026689171791077,
+    "experiment_relevant_p": 0.13425098359584808,
+    "holdback_p": 0.5259071588516235,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.17200879752635956
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.13425098359584808
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5259071588516235
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.06702252229054768,
+        "probabilities": {
+          "fund": 0.2981257438659668,
+          "fund_and_test": 0.237717404961586,
+          "test_only": 0.16388997435569763,
+          "hold_unallocated": 0.30026689171791077
+        }
+      }
+    },
+    "input_tokens": 1206
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4193 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.51
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_419",
+      "input_tokens": 1206,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 86.16,
+      "cost_usd": 5.675294117647058e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_419:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1859,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 142,
+      "thinking_level": "medium",
+      "latency_ms": 689.16,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_419:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5780,
+      "cached_input_tokens": 0,
+      "output_tokens": 1520,
+      "thinking_tokens": 2540,
+      "thinking_level": "medium",
+      "latency_ms": 8428.13,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8845,
+  "total_output_tokens": 4224,
+  "total_latency_ms": 9208.11,
+  "total_cost_usd": 5.675294117647058e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_419",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "spend_usd": 238.2,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_419",
+        "detail": "Case ID for IKEA free wall-anchoring kit campaign evaluation."
+      },
+      {
+        "source_id": "scope_906",
+        "detail": "Eligible scope for New York City."
+      },
+      {
+        "source_id": "scope_907",
+        "detail": "Eligible scope for Chicago."
+      },
+      {
+        "source_id": "ad-limit_332",
+        "detail": "Active ad limit for ad_01 at scope_906."
+      },
+      {
+        "source_id": "ad-limit_333",
+        "detail": "Active ad limit for ad_05 at scope_906."
+      },
+      {
+        "source_id": "delivery_1702",
+        "detail": "Delivery record for ad_01 at scope_906."
+      },
+      {
+        "source_id": "delivery_1703",
+        "detail": "Delivery record for ad_05 at scope_906."
+      },
+      {
+        "source_id": "delivery_1704",
+        "detail": "Delivery record for ad_05 at scope_907."
+      },
+      {
+        "source_id": "outcome-report_3577",
+        "detail": "Outcome report confirming eligible kit requests for delivery_1702."
+      },
+      {
+        "source_id": "secondary-report_1771",
+        "detail": "Secondary rejection rate report for delivery_1702."
+      },
+      {
+        "source_id": "outcome-report_3579",
+        "detail": "Outcome report confirming eligible kit requests for delivery_1703."
+      },
+      {
+        "source_id": "secondary-report_1772",
+        "detail": "Secondary rejection rate report for delivery_1703."
+      },
+      {
+        "source_id": "outcome-report_3581",
+        "detail": "Outcome report confirming eligible kit requests for delivery_1704."
+      },
+      {
+        "source_id": "secondary-report_1773",
+        "detail": "Secondary rejection rate report for delivery_1704."
+      }
+    ],
+    "rationale": "Funded ad_01 ($60.00) in scope_906 and ad_05 ($35.00) in scope_907 based on lowest confirmed cost per confirmed eligible kit request and successful kit eligibility rejection rates under the 12% limit. Remaining budget of $25.00 is left unallocated due to active ad caps and scope spending limits."
+  }
+}
