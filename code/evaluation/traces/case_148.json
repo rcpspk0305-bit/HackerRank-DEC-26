@@ -1,0 +1,285 @@
+{
+  "case_id": "case_148",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "retrieved_source_ids": [
+    "ad-limit_180",
+    "ad-limit_181",
+    "ad-limit_182",
+    "ad-limit_183",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_148",
+    "delivery_1412",
+    "delivery_1413",
+    "outcome-report_2972",
+    "outcome-report_2973",
+    "outcome-report_2974",
+    "outcome-report_2975",
+    "scope_721",
+    "scope_722",
+    "secondary-report_1481",
+    "secondary-report_1482"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03556637465953827,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.10830317437648773,
+      "fund_and_test": 0.21616773307323456,
+      "test_only": 0.46969977021217346,
+      "hold_unallocated": 0.20582930743694305
+    },
+    "action_confidence": 0.46969977021217346,
+    "experiment_relevant_p": 0.02747376263141632,
+    "holdback_p": 0.8507729768753052,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03556637465953827
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.02747376263141632
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8507729768753052
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.29293302694956463,
+        "probabilities": {
+          "fund": 0.10830317437648773,
+          "fund_and_test": 0.21616773307323456,
+          "test_only": 0.46969977021217346,
+          "hold_unallocated": 0.20582930743694305
+        }
+      }
+    },
+    "input_tokens": 1142
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3495 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.95
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.47"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_148",
+      "input_tokens": 1142,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 102.37,
+      "cost_usd": 5.3741176470588237e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_148:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2238,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 42,
+      "thinking_level": "high",
+      "latency_ms": 807.53,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_148:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5165,
+      "cached_input_tokens": 0,
+      "output_tokens": 1227,
+      "thinking_tokens": 2372,
+      "thinking_level": "high",
+      "latency_ms": 8184.14,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8545,
+  "total_output_tokens": 3663,
+  "total_latency_ms": 12748.86,
+  "total_cost_usd": 5.3741176470588237e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_148",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_721"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_148",
+        "detail": "Client case ID and budget parameters."
+      },
+      {
+        "source_id": "scope_721",
+        "detail": "Northeast mobile scope with zero active capacity."
+      },
+      {
+        "source_id": "scope_722",
+        "detail": "West Coast mobile scope with $60 approved local backup capacity."
+      },
+      {
+        "source_id": "ad-limit_181",
+        "detail": "Active limit setting scope_721 ad_46 spend capacity to $0."
+      },
+      {
+        "source_id": "ad-limit_183",
+        "detail": "Active limit setting scope_722 ad_47 max spend capacity to $60."
+      },
+      {
+        "source_id": "delivery_1412",
+        "detail": "Historical delivery report for ad_46 on scope_721."
+      },
+      {
+        "source_id": "delivery_1413",
+        "detail": "Historical delivery report for ad_47 on scope_722."
+      },
+      {
+        "source_id": "outcome-report_2972",
+        "detail": "Form submission outcome report for delivery_1412."
+      },
+      {
+        "source_id": "outcome-report_2973",
+        "detail": "Confirmed guide download outcome report for delivery_1412."
+      },
+      {
+        "source_id": "outcome-report_2974",
+        "detail": "Form submission outcome report for delivery_1413."
+      },
+      {
+        "source_id": "outcome-report_2975",
+        "detail": "Confirmed guide download outcome report for delivery_1413."
+      },
+      {
+        "source_id": "secondary-report_1481",
+        "detail": "Secondary failed guide delivery rate report for delivery_1412."
+      },
+      {
+        "source_id": "secondary-report_1482",
+        "detail": "Secondary failed guide delivery rate report for delivery_1413."
+      }
+    ],
+    "rationale": "We can utilize $60.00 of the $120.00 campaign budget for ad_47 in scope_722 under approved local backup capacity (ad-limit_183). Scope_721 is constrained by zero active response capacity (ad-limit_181), leaving the remaining $60.00 unallocated. Both scopes successfully meet the secondary failed delivery rate limit of <=8.0% with confirmed primary outcomes."
+  }
+}
