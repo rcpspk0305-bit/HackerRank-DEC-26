@@ -1,0 +1,301 @@
+{
+  "case_id": "case_217",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "retrieved_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_217",
+    "delivery_2086",
+    "delivery_2087",
+    "delivery_2088",
+    "delivery_2089",
+    "outcome-report_4382",
+    "outcome-report_4383",
+    "outcome-report_4384",
+    "outcome-report_4385",
+    "outcome-report_4386",
+    "outcome-report_4387",
+    "outcome-report_4388",
+    "outcome-report_4389",
+    "scope_1171",
+    "scope_1172",
+    "scope_1173",
+    "secondary-report_2137",
+    "secondary-report_2138",
+    "secondary-report_2139"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.061845872551202774,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2727961838245392,
+      "fund_and_test": 0.33705756068229675,
+      "test_only": 0.10388951748609543,
+      "hold_unallocated": 0.2862567901611328
+    },
+    "action_confidence": 0.33705756068229675,
+    "experiment_relevant_p": 0.6962278485298157,
+    "holdback_p": 0.43264666199684143,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.061845872551202774
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6962278485298157
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.43264666199684143
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.11607674757639568,
+        "probabilities": {
+          "fund": 0.2727961838245392,
+          "fund_and_test": 0.33705756068229675,
+          "test_only": 0.10388951748609543,
+          "hold_unallocated": 0.2862567901611328
+        }
+      }
+    },
+    "input_tokens": 970
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2751 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.71
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24.090374458s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '24s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_217",
+      "input_tokens": 970,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.69,
+      "cost_usd": 4.564705882352941e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_217:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_217:or_med:t0",
+      "input_tokens": 2810,
+      "cached_input_tokens": 116,
+      "output_tokens": 136,
+      "thinking_tokens": 3,
+      "thinking_level": "medium",
+      "latency_ms": 1993.15,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_217:or_med:t1",
+      "input_tokens": 5965,
+      "cached_input_tokens": 2804,
+      "output_tokens": 958,
+      "thinking_tokens": 577,
+      "thinking_level": "medium",
+      "latency_ms": 4575.74,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9745,
+  "total_output_tokens": 1674,
+  "total_latency_ms": 6839.64,
+  "total_cost_usd": 4.564705882352941e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_217",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 192
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 208
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_217",
+        "detail": "Case, budget USD 120, objective cost_per_outcome, as_of 2026-08-29"
+      },
+      {
+        "source_id": "scope_1172",
+        "detail": "Only eligible scope, Texas, max spend USD 120"
+      },
+      {
+        "source_id": "delivery_2086",
+        "detail": "ad_131 in eligible scope_1172, spend USD 516.88"
+      },
+      {
+        "source_id": "delivery_2087",
+        "detail": "ad_132 in eligible scope_1172, spend USD 516.88"
+      },
+      {
+        "source_id": "delivery_2089",
+        "detail": "Reference extract in ineligible scope_1171 with only outbound_click outcome, no verified published outcome"
+      },
+      {
+        "source_id": "outcome-report_4383",
+        "detail": "ad_131: 72 verified_first_sandbox_campaign_published"
+      },
+      {
+        "source_id": "outcome-report_4385",
+        "detail": "ad_132: 56 verified_first_sandbox_campaign_published"
+      },
+      {
+        "source_id": "outcome-report_4389",
+        "detail": "delivery_2089: 1012 outbound_click only, not qualifying published outcomes"
+      },
+      {
+        "source_id": "secondary-report_2137",
+        "detail": "ad_131 failure rate 16/192=8.33% <=10%"
+      },
+      {
+        "source_id": "secondary-report_2138",
+        "detail": "ad_132 failure rate 16/208=7.69% <=10%"
+      }
+    ],
+    "rationale": "delivery_2089 gives no usable benchmark: it is in ineligible scope_1171 and outcome-report_4389 reports only outbound clicks, with no verified_first_sandbox_campaign_published count to compute cost per qualifying outcome. In the only eligible scope_1172, both ads pass the secondary limit, but ad_131 is cheapest at USD 7.18 per outcome (72 outcomes, 8.33% failure) versus ad_132 at USD 9.23 (56 outcomes, 7.69% failure). Allocating by lowest cost_per_outcome therefore spends the full USD 120 budget/scope cap on ad_131, counting one verified first published campaign per eligible organization."
+  }
+}
