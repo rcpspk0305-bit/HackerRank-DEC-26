@@ -1,0 +1,804 @@
+{
+  "case_id": "case_268",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "retrieved_source_ids": [
+    "ab-test_268",
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_268",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "outcome-report_4456",
+    "outcome-report_4458",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172",
+    "video-segment_567",
+    "video-segment_568",
+    "video-segment_569",
+    "video-segment_570",
+    "video-segment_571",
+    "video-segment_572"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8213790655136108,
+    "ab_isolated_p": 0.6485984921455383,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.10608267039060593,
+      "fund_and_test": 0.15594732761383057,
+      "test_only": 0.5225756764411926,
+      "hold_unallocated": 0.21539437770843506
+    },
+    "action_confidence": 0.5225756764411926,
+    "experiment_relevant_p": 0.9708742499351501,
+    "holdback_p": 0.6129723191261292,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8213790655136108
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9708742499351501
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6129723191261292
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.3634342352549235,
+        "probabilities": {
+          "fund": 0.10608267039060593,
+          "fund_and_test": 0.15594732761383057,
+          "test_only": 0.5225756764411926,
+          "hold_unallocated": 0.21539437770843506
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.6485984921455383
+      }
+    },
+    "input_tokens": 1992
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 0.44
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=6",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4543 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.7
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4545 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.77
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4544 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.86
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_139",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "media_type": "video",
+      "visual_summary": "A video demonstrating the GitHub Copilot app interface, showing a user setting up an automation task called 'Changelog Draft', configuring triggers, prompts, and running the automation to generate release notes automatically.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat.",
+        "New automation",
+        "Changelog Draft",
+        "Weekly",
+        "10:00 AM",
+        "Friday",
+        "Run in the cloud",
+        "Prompt",
+        "Summarize key merged PRs this week into a release-note draft.",
+        "GitHub-copilot-gpt-5.6-50",
+        "Medium",
+        "Cancel",
+        "Create",
+        "Open as session",
+        "Run automation",
+        "Release notes draft - August 17-21, 2026"
+      ],
+      "offers_and_claims": [
+        "Put repetitive work on auto-repeat"
+      ],
+      "cta_details": "New automation",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Introduction of GitHub Copilot App with headline 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "range": "00:01–00:03",
+          "description": "Cursor clicks on 'New automation' button in the app interface."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Modal for creating a new automation appears."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "User fills in automation details: Changelog Draft, weekly schedule, and prompt."
+        },
+        {
+          "range": "00:05–00:06",
+          "description": "Created automation screen is displayed with run option."
+        },
+        {
+          "range": "00:08–00:09",
+          "description": "Automation runs and processes git log commands."
+        },
+        {
+          "range": "00:09–00:10",
+          "description": "Generated release notes draft is displayed with highlights."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "Final view of the completed release notes document."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_140",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "media_type": "video",
+      "visual_summary": "A screen recording showcasing the GitHub Copilot app interface, demonstrating how a single prompt creates changes across multiple repositories and stacks.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "A single change, scaled across the stack."
+      ],
+      "offers_and_claims": [
+        "A single change, scaled across the stack"
+      ],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.2",
+          "description": "Title card showing GitHub Copilot App and headline 'A single change, scaled across the stack.'"
+        },
+        {
+          "range": "00:01.2–00:04.2",
+          "description": "Demonstration of selecting repositories and entering a prompt into the GitHub Copilot interface."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_141",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "media_type": "video",
+      "visual_summary": "A screen recording showcasing the GitHub Copilot app interface, demonstrating how a single prompt creates changes across multiple repositories and stacks.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "A single change, scaled across the stack."
+      ],
+      "offers_and_claims": [
+        "A single change, scaled across the stack"
+      ],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.2",
+          "description": "Title card showing GitHub Copilot App and headline 'A single change, scaled across the stack.'"
+        },
+        {
+          "range": "00:01.2–00:04.2",
+          "description": "Demonstration of selecting repositories and entering a prompt into the GitHub Copilot interface."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_142",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "media_type": "video",
+      "visual_summary": "A video demonstrating the GitHub Copilot app interface, showing a user setting up an automation task called 'Changelog Draft', configuring triggers, prompts, and running the automation to generate release notes automatically.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat.",
+        "New automation",
+        "Changelog Draft",
+        "Weekly",
+        "10:00 AM",
+        "Friday",
+        "Run in the cloud",
+        "Prompt",
+        "Summarize key merged PRs this week into a release-note draft.",
+        "GitHub-copilot-gpt-5.6-50",
+        "Medium",
+        "Cancel",
+        "Create",
+        "Open as session",
+        "Run automation",
+        "Release notes draft - August 17-21, 2026"
+      ],
+      "offers_and_claims": [
+        "Put repetitive work on auto-repeat"
+      ],
+      "cta_details": "New automation",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Introduction of GitHub Copilot App with headline 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "range": "00:01–00:03",
+          "description": "Cursor clicks on 'New automation' button in the app interface."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Modal for creating a new automation appears."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "User fills in automation details: Changelog Draft, weekly schedule, and prompt."
+        },
+        {
+          "range": "00:05–00:06",
+          "description": "Created automation screen is displayed with run option."
+        },
+        {
+          "range": "00:08–00:09",
+          "description": "Automation runs and processes git log commands."
+        },
+        {
+          "range": "00:09–00:10",
+          "description": "Generated release notes draft is displayed with highlights."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "Final view of the completed release notes document."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_187",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "media_type": "video",
+      "visual_summary": "A video demonstrating the GitHub Copilot app interface, showing a user setting up an automation task called 'Changelog Draft', configuring triggers, prompts, and running the automation to generate release notes automatically.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat.",
+        "New automation",
+        "Changelog Draft",
+        "Weekly",
+        "10:00 AM",
+        "Friday",
+        "Run in the cloud",
+        "Prompt",
+        "Summarize key merged PRs this week into a release-note draft.",
+        "GitHub-copilot-gpt-5.6-50",
+        "Medium",
+        "Cancel",
+        "Create",
+        "Open as session",
+        "Run automation",
+        "Release notes draft - August 17-21, 2026"
+      ],
+      "offers_and_claims": [
+        "Put repetitive work on auto-repeat"
+      ],
+      "cta_details": "New automation",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Introduction of GitHub Copilot App with headline 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "range": "00:01–00:03",
+          "description": "Cursor clicks on 'New automation' button in the app interface."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Modal for creating a new automation appears."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "User fills in automation details: Changelog Draft, weekly schedule, and prompt."
+        },
+        {
+          "range": "00:05–00:06",
+          "description": "Created automation screen is displayed with run option."
+        },
+        {
+          "range": "00:08–00:09",
+          "description": "Automation runs and processes git log commands."
+        },
+        {
+          "range": "00:09–00:10",
+          "description": "Generated release notes draft is displayed with highlights."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "Final view of the completed release notes document."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_202",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "media_type": "video",
+      "visual_summary": "A video demonstrating the GitHub Copilot app interface, showing a user setting up an automation task called 'Changelog Draft', configuring triggers, prompts, and running the automation to generate release notes automatically.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat.",
+        "New automation",
+        "Changelog Draft",
+        "Weekly",
+        "10:00 AM",
+        "Friday",
+        "Run in the cloud",
+        "Prompt",
+        "Summarize key merged PRs this week into a release-note draft.",
+        "GitHub-copilot-gpt-5.6-50",
+        "Medium",
+        "Cancel",
+        "Create",
+        "Open as session",
+        "Run automation",
+        "Release notes draft - August 17-21, 2026"
+      ],
+      "offers_and_claims": [
+        "Put repetitive work on auto-repeat"
+      ],
+      "cta_details": "New automation",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Introduction of GitHub Copilot App with headline 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "range": "00:01–00:03",
+          "description": "Cursor clicks on 'New automation' button in the app interface."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Modal for creating a new automation appears."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "User fills in automation details: Changelog Draft, weekly schedule, and prompt."
+        },
+        {
+          "range": "00:05–00:06",
+          "description": "Created automation screen is displayed with run option."
+        },
+        {
+          "range": "00:08–00:09",
+          "description": "Automation runs and processes git log commands."
+        },
+        {
+          "range": "00:09–00:10",
+          "description": "Generated release notes draft is displayed with highlights."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "Final view of the completed release notes document."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_203",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "media_type": "video",
+      "visual_summary": "A video demonstrating the GitHub Copilot app interface, showing a user setting up an automation task called 'Changelog Draft', configuring triggers, prompts, and running the automation to generate release notes automatically.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat.",
+        "New automation",
+        "Changelog Draft",
+        "Weekly",
+        "10:00 AM",
+        "Friday",
+        "Run in the cloud",
+        "Prompt",
+        "Summarize key merged PRs this week into a release-note draft.",
+        "GitHub-copilot-gpt-5.6-50",
+        "Medium",
+        "Cancel",
+        "Create",
+        "Open as session",
+        "Run automation",
+        "Release notes draft - August 17-21, 2026"
+      ],
+      "offers_and_claims": [
+        "Put repetitive work on auto-repeat"
+      ],
+      "cta_details": "New automation",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Introduction of GitHub Copilot App with headline 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "range": "00:01–00:03",
+          "description": "Cursor clicks on 'New automation' button in the app interface."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Modal for creating a new automation appears."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "User fills in automation details: Changelog Draft, weekly schedule, and prompt."
+        },
+        {
+          "range": "00:05–00:06",
+          "description": "Created automation screen is displayed with run option."
+        },
+        {
+          "range": "00:08–00:09",
+          "description": "Automation runs and processes git log commands."
+        },
+        {
+          "range": "00:09–00:10",
+          "description": "Generated release notes draft is displayed with highlights."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "Final view of the completed release notes document."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=True inconsistent with available=0.0 vs est=260.0"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_AVAILABLE_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "available_for_test_usd=260.0 != unallocated_budget_usd=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_268",
+      "input_tokens": 1992,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 247.43,
+      "cost_usd": 9.374117647058823e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_268:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3073,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 479,
+      "thinking_level": "high",
+      "latency_ms": 5725.45,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_268:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 13752,
+      "cached_input_tokens": 0,
+      "output_tokens": 1587,
+      "thinking_tokens": 4019,
+      "thinking_level": "high",
+      "latency_ms": 14239.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_268:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 19422,
+      "cached_input_tokens": 12231,
+      "output_tokens": 1589,
+      "thinking_tokens": 183,
+      "thinking_level": "high",
+      "latency_ms": 5346.25,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_268:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 21261,
+      "cached_input_tokens": 18345,
+      "output_tokens": 1587,
+      "thinking_tokens": 701,
+      "thinking_level": "high",
+      "latency_ms": 6112.07,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 59500,
+  "total_output_tokens": 10195,
+  "total_latency_ms": 34843.53,
+  "total_cost_usd": 9.374117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_268",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "Video edit",
+        "proposed_change": "Focus edit on the automation setup dialog and trigger fields.",
+        "reference": "00:03–00:05",
+        "reason": "The current ad is performing well; this edit emphasizes the onboarding interaction required by the brief.",
+        "source_id": "ad_203"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_268",
+        "arms": [
+          "ad_203 (arm_01)",
+          "ad_202 (arm_02)"
+        ],
+        "varied": [
+          "Creative presentation"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "ad_203 performed better than ad_202, with a cost per outcome of $6.55 versus $8.92, while both met the secondary failure rate limit.",
+        "decision_rule": "Highest qualifying outcomes at lowest cost-per-outcome, secondary metric <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_203)",
+          "Treatment (New Edit)"
+        ],
+        "varied": [
+          "Creative focus on automation setup interaction"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Highest qualifying outcomes at lowest cost-per-outcome, secondary metric <= 12%.",
+        "estimated_cost_usd": 260.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_268",
+        "detail": "Case ID for context"
+      },
+      {
+        "source_id": "scope_1196",
+        "detail": "Eligible scope"
+      },
+      {
+        "source_id": "ad-limit_831",
+        "detail": "Ad limit for ad_202"
+      },
+      {
+        "source_id": "ad-limit_832",
+        "detail": "Ad limit for ad_203"
+      },
+      {
+        "source_id": "outcome-report_5238",
+        "detail": "Outcome report for ad_202"
+      },
+      {
+        "source_id": "outcome-report_5239",
+        "detail": "Outcome report for ad_203"
+      },
+      {
+        "source_id": "secondary-report_2170",
+        "detail": "Secondary report for ad_202"
+      },
+      {
+        "source_id": "secondary-report_2171",
+        "detail": "Secondary report for ad_203"
+      },
+      {
+        "source_id": "delivery_2122",
+        "detail": "Delivery for ad_202"
+      },
+      {
+        "source_id": "delivery_2123",
+        "detail": "Delivery for ad_203"
+      }
+    ],
+    "rationale": "Ad 203 is the winner of the completed comparison, achieving a cost per outcome of $6.55 versus $8.92 for ad 202. I have allocated the $130 budget to ad 203 to capitalize on its superior performance while meeting the verification rate limit. A follow-up test is proposed to further optimize the creative by isolating the automation setup dialog (00:03–00:05), ensuring the onboarding process remains clear and effective."
+  }
+}
