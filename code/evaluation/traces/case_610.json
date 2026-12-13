@@ -1,0 +1,412 @@
+{
+  "case_id": "case_610",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_610",
+    "delivery_2357",
+    "delivery_2358",
+    "delivery_2359",
+    "outcome-report_4949",
+    "outcome-report_4950",
+    "outcome-report_4951",
+    "outcome-report_4952",
+    "outcome-report_4953",
+    "outcome-report_4954",
+    "scope_1369",
+    "scope_1370",
+    "secondary-report_2368",
+    "secondary-report_2369",
+    "secondary-report_2370"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7766441702842712,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2357228845357895,
+      "fund_and_test": 0.4459671974182129,
+      "test_only": 0.15122880041599274,
+      "hold_unallocated": 0.16708114743232727
+    },
+    "action_confidence": 0.4459671974182129,
+    "experiment_relevant_p": 0.11591536551713943,
+    "holdback_p": 0.4774418771266937,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7766441702842712
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.11591536551713943
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4774418771266937
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.2612895965576172,
+        "probabilities": {
+          "fund": 0.2357228845357895,
+          "fund_and_test": 0.4459671974182129,
+          "test_only": 0.15122880041599274,
+          "hold_unallocated": 0.16708114743232727
+        }
+      }
+    },
+    "input_tokens": 1006
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.73
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3823 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.84
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_123",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_124",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring the Bose Coastal Limited-Edition Collection, showcasing light blue over-ear headphones and matching earbuds on a blue background. A young woman wearing a denim jacket and the light blue Bose headphones dances and poses, while text overlays highlight the product names.",
+      "audio_transcript": "Upbeat background music with rhythmic beats.",
+      "on_screen_text": [
+        "BOSE",
+        "COASTAL LIMITED-EDITION COLLECTION",
+        "Soak up",
+        "Soak up epic sound",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "offers_and_claims": [
+        "Limited-edition Coastal Collection",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "cta_details": "Check availability",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "Displays the Bose Coastal Limited-Edition Collection with headphones and earbuds stacked against a blue background."
+        },
+        {
+          "range": "00:01.7–00:05.5",
+          "description": "A woman wearing a denim jacket and light blue Bose headphones poses and dances against a blue background with text overlays."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_125",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_126",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring the Bose Coastal Limited-Edition Collection, showcasing light blue over-ear headphones and matching earbuds on a blue background. A young woman wearing a denim jacket and the light blue Bose headphones dances and poses, while text overlays highlight the product names.",
+      "audio_transcript": "Upbeat background music with rhythmic beats.",
+      "on_screen_text": [
+        "BOSE",
+        "COASTAL LIMITED-EDITION COLLECTION",
+        "Soak up",
+        "Soak up epic sound",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "offers_and_claims": [
+        "Limited-edition Coastal Collection",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "cta_details": "Check availability",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.7",
+          "description": "Displays the Bose Coastal Limited-Edition Collection with headphones and earbuds stacked against a blue background."
+        },
+        {
+          "range": "00:01.7–00:05.5",
+          "description": "A woman wearing a denim jacket and light blue Bose headphones poses and dances against a blue background with text overlays."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_182",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "media_type": "image",
+      "visual_summary": "A two-pane marketing image for Bose. The top pane shows a young man wearing a blue windbreaker over a green shirt, with a blue Bose earbud on his left ear. The bottom pane is a close-up of the earbud on the same ear. The background is a solid light blue.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "offers_and_claims": [
+        "Flex a cool hue",
+        "Sport Open Earbuds"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_610",
+      "input_tokens": 1006,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 159.22,
+      "cost_usd": 4.734117647058824e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_610:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2588,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 239,
+      "thinking_level": "high",
+      "latency_ms": 1122.46,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_610:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7313,
+      "cached_input_tokens": 0,
+      "output_tokens": 1272,
+      "thinking_tokens": 3625,
+      "thinking_level": "high",
+      "latency_ms": 10781.59,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10907,
+  "total_output_tokens": 5170,
+  "total_latency_ms": 39911.48,
+  "total_cost_usd": 4.734117647058824e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_610",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 248
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "ad_copy",
+        "proposed_change": "Prepend SKU availability messaging before the collection notice ('Check availability for the Coastal Collection open earbuds first.')",
+        "reference": "ad_182 ad_copy",
+        "reason": "Placing actual SKU availability first helps clarify stock status and can potentially improve purchase intent and reduce drop-off.",
+        "source_id": "ad_182"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_610",
+        "detail": "Case ID for campaign 26 allocation and review."
+      },
+      {
+        "source_id": "scope_1369",
+        "detail": "Eligible scope in New York, mobile, iOS, age 55+."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Existing campaign ad featuring Coastal Collection open-ear earbuds meeting placement requirements."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Campaign ad featuring over-ear headphones, which fails the open-ear earbud placement requirement."
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Campaign ad variation featuring SKU availability text prior to the collection message."
+      },
+      {
+        "source_id": "delivery_2357",
+        "detail": "Historical delivery record for ad_123."
+      },
+      {
+        "source_id": "delivery_2358",
+        "detail": "Historical delivery record for ad_124."
+      },
+      {
+        "source_id": "outcome-report_4950",
+        "detail": "Outcome report for ad_123 confirmed qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_4952",
+        "detail": "Outcome report for ad_124 confirmed qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_2368",
+        "detail": "Secondary return rate report for ad_123."
+      },
+      {
+        "source_id": "secondary-report_2369",
+        "detail": "Secondary return rate report for ad_124."
+      }
+    ],
+    "rationale": "We fund existing ad ad_123 for USD 155.0 on scope_1369 because it meets all performance thresholds (confirmed net value of $4,185.28 and return rate of 5.0% below the 8% limit) and satisfies the placement requirement to feature Coastal Collection open-ear earbuds rather than over-ear headphones (ad_124). Putting actual SKU availability before the collection message (as demonstrated in ad_182) can help clarify stock status and improve conversion efficiency."
+  }
+}

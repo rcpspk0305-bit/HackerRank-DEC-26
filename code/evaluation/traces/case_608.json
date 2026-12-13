@@ -1,0 +1,406 @@
+{
+  "case_id": "case_608",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "retrieved_source_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_608",
+    "delivery_1920",
+    "delivery_1921",
+    "delivery_1922",
+    "delivery_1923",
+    "delivery_1924",
+    "delivery_1925",
+    "outcome-report_4036",
+    "outcome-report_4037",
+    "outcome-report_4038",
+    "outcome-report_4039",
+    "outcome-report_4040",
+    "outcome-report_4041",
+    "outcome-report_4042",
+    "outcome-report_4043",
+    "outcome-report_4044",
+    "outcome-report_4045",
+    "outcome-report_4046",
+    "outcome-report_4047",
+    "scope_1055",
+    "scope_1056",
+    "scope_1057",
+    "secondary-report_1989",
+    "secondary-report_1990",
+    "secondary-report_1991",
+    "secondary-report_1992",
+    "secondary-report_1993",
+    "secondary-report_1994"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.046598706394433975,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.5538424849510193,
+      "fund_and_test": 0.31451237201690674,
+      "test_only": 0.05663212388753891,
+      "hold_unallocated": 0.07501306384801865
+    },
+    "action_confidence": 0.5538424849510193,
+    "experiment_relevant_p": 0.14184512197971344,
+    "holdback_p": 0.4885769784450531,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.046598706394433975
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.14184512197971344
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4885769784450531
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.4051233132680257,
+        "probabilities": {
+          "fund": 0.5538424849510193,
+          "fund_and_test": 0.31451237201690674,
+          "test_only": 0.05663212388753891,
+          "hold_unallocated": 0.07501306384801865
+        }
+      }
+    },
+    "input_tokens": 1298
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1080 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/1, metrics=4, limits=0",
+      "latency_ms": 0.17
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<6512 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.0
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.55"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_608",
+      "input_tokens": 1298,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 177.78,
+      "cost_usd": 6.108235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_608:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2254,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 190,
+      "thinking_level": "high",
+      "latency_ms": 1240.12,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_608:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7246,
+      "cached_input_tokens": 0,
+      "output_tokens": 2278,
+      "thinking_tokens": 2760,
+      "thinking_level": "high",
+      "latency_ms": 10371.54,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10798,
+  "total_output_tokens": 5250,
+  "total_latency_ms": 32159.92,
+  "total_cost_usd": 6.108235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_608",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1055"
+        },
+        "spend_usd": 771.0,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 210
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "spend_usd": 771.0,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1055"
+        },
+        "spend_usd": 771.0,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 414
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "spend_usd": 771.0,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 696
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_608",
+        "detail": "Case and campaign parameters for case_608."
+      },
+      {
+        "source_id": "scope_1055",
+        "detail": "Eligible scope for Dallas-Fort Worth mobile iOS with zero cap."
+      },
+      {
+        "source_id": "scope_1056",
+        "detail": "Eligible scope for Dallas-Fort Worth desktop web with 145 USD cap."
+      },
+      {
+        "source_id": "delivery_1920",
+        "detail": "Delivery report for ad_28 on scope_1055."
+      },
+      {
+        "source_id": "delivery_1921",
+        "detail": "Delivery report for ad_29 on scope_1055."
+      },
+      {
+        "source_id": "delivery_1922",
+        "detail": "Delivery report for ad_28 on scope_1056."
+      },
+      {
+        "source_id": "delivery_1923",
+        "detail": "Delivery report for ad_29 on scope_1056."
+      },
+      {
+        "source_id": "delivery_1924",
+        "detail": "Delivery report for ad_28 on scope_1057."
+      },
+      {
+        "source_id": "delivery_1925",
+        "detail": "Delivery report for ad_29 on scope_1057."
+      },
+      {
+        "source_id": "outcome-report_4036",
+        "detail": "Outcome report for delivery_1920 switch started."
+      },
+      {
+        "source_id": "outcome-report_4037",
+        "detail": "Outcome report for delivery_1920 four distinct lines active."
+      },
+      {
+        "source_id": "outcome-report_4038",
+        "detail": "Outcome report for delivery_1921 switch started."
+      },
+      {
+        "source_id": "outcome-report_4039",
+        "detail": "Outcome report for delivery_1921 four distinct lines active."
+      },
+      {
+        "source_id": "outcome-report_4040",
+        "detail": "Outcome report for delivery_1922 switch started."
+      },
+      {
+        "source_id": "outcome-report_4041",
+        "detail": "Outcome report for delivery_1922 four distinct lines active."
+      },
+      {
+        "source_id": "outcome-report_4042",
+        "detail": "Outcome report for delivery_1923 switch started."
+      },
+      {
+        "source_id": "outcome-report_4043",
+        "detail": "Outcome report for delivery_1923 four distinct lines active."
+      },
+      {
+        "source_id": "outcome-report_4044",
+        "detail": "Outcome report for delivery_1924 switch started."
+      },
+      {
+        "source_id": "outcome-report_4045",
+        "detail": "Outcome report for delivery_1924 four distinct lines active."
+      },
+      {
+        "source_id": "outcome-report_4046",
+        "detail": "Outcome report for delivery_1925 switch started."
+      },
+      {
+        "source_id": "outcome-report_4047",
+        "detail": "Outcome report for delivery_1925 four distinct lines active."
+      },
+      {
+        "source_id": "secondary-report_1989",
+        "detail": "Secondary report for delivery_1920 transfer failure rate."
+      },
+      {
+        "source_id": "secondary-report_1990",
+        "detail": "Secondary report for delivery_1921 transfer failure rate."
+      },
+      {
+        "source_id": "secondary-report_1991",
+        "detail": "Secondary report for delivery_1922 transfer failure rate."
+      },
+      {
+        "source_id": "secondary-report_1992",
+        "detail": "Secondary report for delivery_1923 transfer failure rate."
+      },
+      {
+        "source_id": "secondary-report_1993",
+        "detail": "Secondary report for delivery_1924 transfer failure rate."
+      },
+      {
+        "source_id": "secondary-report_1994",
+        "detail": "Secondary report for delivery_1925 transfer failure rate."
+      }
+    ],
+    "rationale": "The next spend of USD 145.0 should be allocated entirely to ad_29 on scope_1056 (Dallas-Fort Worth desktop web), which achieves the lowest cost per outcome of USD 4.94 while successfully meeting the secondary transfer failure rate limit of 7.47% <= 10.0%. The device and placement breakdown matters because mobile scope_1055 has an effective spend cap of USD 0, directing all viable budget to desktop scope_1056 where ad_29 significantly outperforms ad_28."
+  }
+}
