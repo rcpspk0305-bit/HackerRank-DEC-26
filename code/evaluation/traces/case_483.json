@@ -1,0 +1,264 @@
+{
+  "case_id": "case_483",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "retrieved_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_483",
+    "delivery_2279",
+    "delivery_2280",
+    "delivery_2281",
+    "delivery_2282",
+    "outcome-report_4786",
+    "outcome-report_4787",
+    "outcome-report_4788",
+    "outcome-report_4789",
+    "outcome-report_4790",
+    "outcome-report_4791",
+    "outcome-report_4792",
+    "outcome-report_4793",
+    "scope_1311",
+    "scope_1312",
+    "scope_1313",
+    "secondary-report_2302",
+    "secondary-report_2303",
+    "secondary-report_2304"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.06916306912899017,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.38958829641342163,
+      "fund_and_test": 0.3121141195297241,
+      "test_only": 0.08094724267721176,
+      "hold_unallocated": 0.2173503339290619
+    },
+    "action_confidence": 0.38958829641342163,
+    "experiment_relevant_p": 0.24179278314113617,
+    "holdback_p": 0.20564119517803192,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.06916306912899017
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.24179278314113617
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.20564119517803192
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.18611772855122885,
+        "probabilities": {
+          "fund": 0.38958829641342163,
+          "fund_and_test": 0.3121141195297241,
+          "test_only": 0.08094724267721176,
+          "hold_unallocated": 0.2173503339290619
+        }
+      }
+    },
+    "input_tokens": 1016
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2905 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.52
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_483",
+      "input_tokens": 1016,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 178.87,
+      "cost_usd": 4.781176470588235e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_483:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2257,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 61,
+      "thinking_level": "high",
+      "latency_ms": 832.83,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_483:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5584,
+      "cached_input_tokens": 0,
+      "output_tokens": 987,
+      "thinking_tokens": 2775,
+      "thinking_level": "high",
+      "latency_ms": 8402.71,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8857,
+  "total_output_tokens": 3845,
+  "total_latency_ms": 13031.64,
+  "total_cost_usd": 4.781176470588235e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_483",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "spend_usd": 999.8,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "spend_usd": 999.8,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_483",
+        "detail": "Client marketing request case parameters and decision cutoff."
+      },
+      {
+        "source_id": "scope_1312",
+        "detail": "Eligible target scope in Greater London for mobile iOS users."
+      },
+      {
+        "source_id": "delivery_2282",
+        "detail": "Reference extract showing outbound clicks without fulfillment data or usable benchmark metrics."
+      },
+      {
+        "source_id": "delivery_2279",
+        "detail": "Historical delivery for ad_67 in scope_1312 with confirmed cost per fulfilled multipack order."
+      },
+      {
+        "source_id": "delivery_2280",
+        "detail": "Historical delivery for ad_68 in scope_1312."
+      },
+      {
+        "source_id": "outcome-report_4787",
+        "detail": "Fulfilled featured multipack orders count for delivery_2279."
+      },
+      {
+        "source_id": "secondary-report_2302",
+        "detail": "Stock-related cancellation rate report for delivery_2279."
+      }
+    ],
+    "rationale": "Reference extract delivery_2282 does not provide a usable benchmark for fulfilled multipack orders because it only tracks outbound clicks without fulfillment outcomes or cancellation data. For this campaign, spend the full USD 145 budget on ad variant ad_67 in scope_1312, which achieved a superior confirmed cost per fulfilled order of USD 5.55 with a stock-related cancellation rate of 4.44% well within the 8% limit."
+  }
+}
