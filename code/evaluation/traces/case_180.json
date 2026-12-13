@@ -1,0 +1,260 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_180",
+    "delivery_940",
+    "delivery_941",
+    "delivery_942",
+    "outcome-report_1918",
+    "outcome-report_1919",
+    "outcome-report_1920",
+    "outcome-report_1921",
+    "outcome-report_1922",
+    "outcome-report_1923",
+    "scope_411",
+    "scope_412",
+    "secondary-report_1009",
+    "secondary-report_1010",
+    "secondary-report_1011"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04698800668120384,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.12968821823596954,
+      "fund_and_test": 0.21655896306037903,
+      "test_only": 0.5698912739753723,
+      "hold_unallocated": 0.08386150747537613
+    },
+    "action_confidence": 0.5698912739753723,
+    "experiment_relevant_p": 0.09267944097518921,
+    "holdback_p": 0.8674722909927368,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04698800668120384
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.09267944097518921
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8674722909927368
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.42652169863382977,
+        "probabilities": {
+          "fund": 0.12968821823596954,
+          "fund_and_test": 0.21655896306037903,
+          "test_only": 0.5698912739753723,
+          "hold_unallocated": 0.08386150747537613
+        }
+      }
+    },
+    "input_tokens": 1022
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2708 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.49
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.57"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_180",
+      "input_tokens": 1022,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 166.98,
+      "cost_usd": 4.809411764705882e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_180:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2251,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 44,
+      "thinking_level": "high",
+      "latency_ms": 798.64,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_180:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5180,
+      "cached_input_tokens": 0,
+      "output_tokens": 977,
+      "thinking_tokens": 1644,
+      "thinking_level": "high",
+      "latency_ms": 6161.83,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8453,
+  "total_output_tokens": 2687,
+  "total_latency_ms": 30941.72,
+  "total_cost_usd": 4.809411764705882e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_180",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1100
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_180",
+        "detail": "Client marketing request and constraints for case_180."
+      },
+      {
+        "source_id": "scope_411",
+        "detail": "Eligible scope in US Northeast on Instagram Feed for mobile iOS users."
+      },
+      {
+        "source_id": "delivery_940",
+        "detail": "Historical delivery record for ad_50 in scope_411 with spend USD 1048.08."
+      },
+      {
+        "source_id": "delivery_941",
+        "detail": "Historical delivery record for ad_51 in scope_411 with spend USD 1048.08."
+      },
+      {
+        "source_id": "outcome-report_1919",
+        "detail": "Confirmed retained eligible playset orders for ad_50."
+      },
+      {
+        "source_id": "secondary-report_1009",
+        "detail": "Confirmed late gift delivery rate for ad_50 at 8%."
+      },
+      {
+        "source_id": "secondary-report_1010",
+        "detail": "Confirmed late gift delivery rate for ad_51 at 6%."
+      }
+    ],
+    "rationale": "Ad ad_50 achieves the highest net contribution efficiency (net_value / spend_usd of 4.18) while fully satisfying the late gift delivery rate constraint of 8% or lower. Consequently, the entire $125 budget is allocated to ad_50 in scope_411. Ad_51 remains unallocated due to lower return efficiency."
+  }
+}

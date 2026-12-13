@@ -1,0 +1,347 @@
+{
+  "case_id": "case_183",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_183",
+    "delivery_1461",
+    "delivery_1462",
+    "delivery_1463",
+    "delivery_1464",
+    "delivery_1465",
+    "delivery_1466",
+    "outcome-report_3073",
+    "outcome-report_3074",
+    "outcome-report_3075",
+    "outcome-report_3076",
+    "outcome-report_3077",
+    "outcome-report_3078",
+    "outcome-report_3079",
+    "outcome-report_3080",
+    "outcome-report_3081",
+    "outcome-report_3082",
+    "outcome-report_3083",
+    "outcome-report_3084",
+    "scope_749",
+    "scope_750",
+    "scope_751",
+    "secondary-report_1530",
+    "secondary-report_1531",
+    "secondary-report_1532",
+    "secondary-report_1533",
+    "secondary-report_1534",
+    "secondary-report_1535"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04185396432876587,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.2589360177516937,
+      "fund_and_test": 0.26477837562561035,
+      "test_only": 0.16451694071292877,
+      "hold_unallocated": 0.31176865100860596
+    },
+    "action_confidence": 0.31176865100860596,
+    "experiment_relevant_p": 0.07085587829351425,
+    "holdback_p": 0.819430947303772,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04185396432876587
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.07085587829351425
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.819430947303772
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.08235820134480794,
+        "probabilities": {
+          "fund": 0.2589360177516937,
+          "fund_and_test": 0.26477837562561035,
+          "test_only": 0.16451694071292877,
+          "hold_unallocated": 0.31176865100860596
+        }
+      }
+    },
+    "input_tokens": 1234
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/1, metrics=4, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3285 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.46
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 38.735152395s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_183",
+      "input_tokens": 1234,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 112.44,
+      "cost_usd": 5.807058823529412e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_183:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_183:or_med:t0",
+      "input_tokens": 2410,
+      "cached_input_tokens": 0,
+      "output_tokens": 103,
+      "thinking_tokens": 27,
+      "thinking_level": "medium",
+      "latency_ms": 2218.84,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_183:or_med:t1",
+      "input_tokens": 6614,
+      "cached_input_tokens": 2292,
+      "output_tokens": 1201,
+      "thinking_tokens": 619,
+      "thinking_level": "medium",
+      "latency_ms": 18100.63,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10258,
+  "total_output_tokens": 1950,
+  "total_latency_ms": 20564.09,
+  "total_cost_usd": 5.807058823529412e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_183",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 2825.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_750"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "net_value",
+          "value": 1421.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 996
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 1577.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_750"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "net_value",
+          "value": 3449.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 396
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_183",
+        "detail": "Case, budget USD125, as_of 2026-12-19 cutoff"
+      },
+      {
+        "source_id": "scope_749",
+        "detail": "Allocated eligible Northeast mobile iOS scope with USD125 cap"
+      },
+      {
+        "source_id": "scope_750",
+        "detail": "Eligible desktop scope with USD0 cap, included in decision_metrics but unfundable"
+      },
+      {
+        "source_id": "delivery_1461",
+        "detail": "ad_50 in scope_749 delivery"
+      },
+      {
+        "source_id": "outcome-report_3074",
+        "detail": "132 retained eligible playset orders for ad_50 scope_749"
+      },
+      {
+        "source_id": "secondary-report_1530",
+        "detail": "12/336 late gift delivery, 3.57% <=8% for ad_50 scope_749"
+      },
+      {
+        "source_id": "delivery_1462",
+        "detail": "ad_51 in scope_749 delivery for comparison"
+      },
+      {
+        "source_id": "outcome-report_3076",
+        "detail": "84 retained eligible playset orders for ad_51 scope_749"
+      },
+      {
+        "source_id": "secondary-report_1531",
+        "detail": "18/306 late gift delivery, 5.88% <=8% for ad_51 scope_749"
+      }
+    ],
+    "rationale": "Fund ad_50 in eligible scope_749 with the full USD125: using only paid, fulfilled retained eligible playset orders (132, not placed orders), its net value is USD2825.58 on USD606.42 spend, the highest net_value per dollar among fundable qualified pairs, with late delivery 3.57% <=8%. The scope-by-ad breakdown matters because ad_51 looks best pooled in scope_750 (USD3449.58) but that scope has a USD0 cap, and ineligible scope_751 must be excluded; within fundable scope_749, ad_50 beats ad_51 (USD1577.58)."
+  }
+}
