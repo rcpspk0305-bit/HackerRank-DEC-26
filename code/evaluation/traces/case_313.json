@@ -1,0 +1,681 @@
+{
+  "case_id": "case_313",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "retrieved_source_ids": [
+    "ad-limit_529",
+    "ad-limit_530",
+    "ad-limit_531",
+    "ad-limit_532",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_313",
+    "delivery_2404",
+    "delivery_2405",
+    "delivery_2406",
+    "outcome-report_5043",
+    "outcome-report_5044",
+    "outcome-report_5045",
+    "outcome-report_5046",
+    "outcome-report_5047",
+    "outcome-report_5048",
+    "scope_1403",
+    "scope_1404",
+    "secondary-report_2415",
+    "secondary-report_2416",
+    "secondary-report_2417"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.4731494188308716,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.11113467067480087,
+      "fund_and_test": 0.7129396200180054,
+      "test_only": 0.09854252636432648,
+      "hold_unallocated": 0.07738322019577026
+    },
+    "action_confidence": 0.7129396200180054,
+    "experiment_relevant_p": 0.8571433424949646,
+    "holdback_p": 0.2834419310092926,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.4731494188308716
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8571433424949646
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2834419310092926
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.6172528266906738,
+        "probabilities": {
+          "fund": 0.11113467067480087,
+          "fund_and_test": 0.7129396200180054,
+          "test_only": 0.09854252636432648,
+          "hold_unallocated": 0.07738322019577026
+        }
+      }
+    },
+    "input_tokens": 1281
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=636 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 1.09
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5569 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.93
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_170",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of her house toward Amazon Grocery bags on her porch, holds up a phone showing the Amazon app, and then interacts with children eating food at a table. A final shot shows a filled Amazon Grocery bag with branding.",
+      "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No Coca-Cola? Uh, no. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "amazon",
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out her front door past Amazon Grocery delivery bags."
+        },
+        {
+          "range": "00:02.7–00:05.3",
+          "description": "A hand holds a smartphone displaying the Amazon grocery interface."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman stands by a table filled with food surrounded by children."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "Children take food from the table while the woman speaks."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "Dialogue between the woman and a child about Coca-Cola."
+        },
+        {
+          "range": "00:10.5–00:14.3",
+          "description": "An Amazon grocery bag filled with produce sits on a table with 'Spend less. Smile more.' text."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_220",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of a house with Amazon Grocery bags delivered on her doorstep, then holds up a phone showing the Amazon Grocery app. Later, she leans on a kitchen counter drinking from a white mug while her husband drinks a green juice. An Amazon Grocery paper bag filled with fresh produce sits on a table.",
+      "audio_transcript": "With Amazon Grocery you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not going to cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less.",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out of a house toward Amazon Grocery delivery bags on the doorstep."
+        },
+        {
+          "range": "00:02.7–00:04.8",
+          "description": "A hand holds a smartphone displaying the Amazon app with the text 'Low prices, every day.' and an Amazon Grocery bag."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman leans on a kitchen counter, holding a white mug and talking about her husband's health kick."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "The husband stands in the kitchen drinking a green juice and makes a joke about a colon cleanse."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "The woman reacts with disgust while drinking from her mug, followed by an Amazon Grocery paper bag filled with produce and branding."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_221",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of her house toward Amazon Grocery bags on her porch, holds up a phone showing the Amazon app, and then interacts with children eating food at a table. A final shot shows a filled Amazon Grocery bag with branding.",
+      "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No Coca-Cola? Uh, no. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "amazon",
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out her front door past Amazon Grocery delivery bags."
+        },
+        {
+          "range": "00:02.7–00:05.3",
+          "description": "A hand holds a smartphone displaying the Amazon grocery interface."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman stands by a table filled with food surrounded by children."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "Children take food from the table while the woman speaks."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "Dialogue between the woman and a child about Coca-Cola."
+        },
+        {
+          "range": "00:10.5–00:14.3",
+          "description": "An Amazon grocery bag filled with produce sits on a table with 'Spend less. Smile more.' text."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_81",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of her house toward Amazon Grocery bags on her porch, holds up a phone showing the Amazon app, and then interacts with children eating food at a table. A final shot shows a filled Amazon Grocery bag with branding.",
+      "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No Coca-Cola? Uh, no. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "amazon",
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out her front door past Amazon Grocery delivery bags."
+        },
+        {
+          "range": "00:02.7–00:05.3",
+          "description": "A hand holds a smartphone displaying the Amazon grocery interface."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman stands by a table filled with food surrounded by children."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "Children take food from the table while the woman speaks."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "Dialogue between the woman and a child about Coca-Cola."
+        },
+        {
+          "range": "00:10.5–00:14.3",
+          "description": "An Amazon grocery bag filled with produce sits on a table with 'Spend less. Smile more.' text."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_82",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of a house with Amazon Grocery bags delivered on her doorstep, then holds up a phone showing the Amazon Grocery app. Later, she leans on a kitchen counter drinking from a white mug while her husband drinks a green juice. An Amazon Grocery paper bag filled with fresh produce sits on a table.",
+      "audio_transcript": "With Amazon Grocery you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not going to cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less.",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out of a house toward Amazon Grocery delivery bags on the doorstep."
+        },
+        {
+          "range": "00:02.7–00:04.8",
+          "description": "A hand holds a smartphone displaying the Amazon app with the text 'Low prices, every day.' and an Amazon Grocery bag."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman leans on a kitchen counter, holding a white mug and talking about her husband's health kick."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "The husband stands in the kitchen drinking a green juice and makes a joke about a colon cleanse."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "The woman reacts with disgust while drinking from her mug, followed by an Amazon Grocery paper bag filled with produce and branding."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_83",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of her house toward Amazon Grocery bags on her porch, holds up a phone showing the Amazon app, and then interacts with children eating food at a table. A final shot shows a filled Amazon Grocery bag with branding.",
+      "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No Coca-Cola? Uh, no. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "amazon",
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out her front door past Amazon Grocery delivery bags."
+        },
+        {
+          "range": "00:02.7–00:05.3",
+          "description": "A hand holds a smartphone displaying the Amazon grocery interface."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman stands by a table filled with food surrounded by children."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "Children take food from the table while the woman speaks."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "Dialogue between the woman and a child about Coca-Cola."
+        },
+        {
+          "range": "00:10.5–00:14.3",
+          "description": "An Amazon grocery bag filled with produce sits on a table with 'Spend less. Smile more.' text."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_84",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "media_type": "video",
+      "visual_summary": "A woman walks out of a house with Amazon Grocery bags delivered on her doorstep, then holds up a phone showing the Amazon Grocery app. Later, she leans on a kitchen counter drinking from a white mug while her husband drinks a green juice. An Amazon Grocery paper bag filled with fresh produce sits on a table.",
+      "audio_transcript": "With Amazon Grocery you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not going to cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+      "on_screen_text": [
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less.",
+        "Spend less. Smile more."
+      ],
+      "offers_and_claims": [
+        "Low prices, every day.",
+        "Spend less on your groceries with Amazon."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "A woman walks out of a house toward Amazon Grocery delivery bags on the doorstep."
+        },
+        {
+          "range": "00:02.7–00:04.8",
+          "description": "A hand holds a smartphone displaying the Amazon app with the text 'Low prices, every day.' and an Amazon Grocery bag."
+        },
+        {
+          "range": "00:04.9–00:06.7",
+          "description": "The woman leans on a kitchen counter, holding a white mug and talking about her husband's health kick."
+        },
+        {
+          "range": "00:06.7–00:08.9",
+          "description": "The husband stands in the kitchen drinking a green juice and makes a joke about a colon cleanse."
+        },
+        {
+          "range": "00:08.9–00:10.5",
+          "description": "The woman reacts with disgust while drinking from her mug, followed by an Amazon Grocery paper bag filled with produce and branding."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.71"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_313",
+      "input_tokens": 1281,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 187.33,
+      "cost_usd": 6.028235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_313:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3006,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 63,
+      "thinking_level": "high",
+      "latency_ms": 847.55,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_313:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10913,
+      "cached_input_tokens": 0,
+      "output_tokens": 1907,
+      "thinking_tokens": 4215,
+      "thinking_level": "high",
+      "latency_ms": 13130.81,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 15200,
+  "total_output_tokens": 6235,
+  "total_latency_ms": 17777.46,
+  "total_cost_usd": 6.028235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_313",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "allocation_usd": 95.0
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 322,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 630
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 950
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 434,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 14.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 192,
+          "denominator": 1284
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "ad copy sequence",
+        "proposed_change": "Test placing the ZIP availability check before the basket example (comparing ad_81 basket-first copy with ad_221 ZIP-first copy).",
+        "reference": "ad_81 vs ad_221 copy structure",
+        "reason": "Directly addresses whether leading with ZIP availability check improves performance compared to leading with the basket example.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_81",
+          "ad_221"
+        ],
+        "varied": [
+          "ZIP availability check position (before vs after basket example)"
+        ],
+        "held_fixed": [
+          "media asset",
+          "audience",
+          "channel",
+          "geography"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the creative arm that achieves lower cost per fulfilled first grocery order while keeping substitution rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_313",
+        "detail": "Campaign request parameters for case_313."
+      },
+      {
+        "source_id": "scope_1403",
+        "detail": "Eligible scope for Atlanta mobile iOS."
+      },
+      {
+        "source_id": "scope_1404",
+        "detail": "Eligible scope for Chicago tablet Android."
+      },
+      {
+        "source_id": "ad-limit_530",
+        "detail": "Active ad limit for ad_81 on scope_1403 ($95 max spend)."
+      },
+      {
+        "source_id": "ad-limit_531",
+        "detail": "Active ad limit for ad_82 on scope_1404 ($90 max spend)."
+      },
+      {
+        "source_id": "delivery_2404",
+        "detail": "Delivery report for ad_81 on scope_1403."
+      },
+      {
+        "source_id": "delivery_2405",
+        "detail": "Delivery report for ad_82 on scope_1404."
+      },
+      {
+        "source_id": "delivery_2406",
+        "detail": "Delivery report for ad_84 on scope_1403."
+      },
+      {
+        "source_id": "outcome-report_5044",
+        "detail": "Fulfilled first grocery order outcomes for delivery_2404."
+      },
+      {
+        "source_id": "outcome-report_5046",
+        "detail": "Fulfilled first grocery order outcomes for delivery_2405."
+      },
+      {
+        "source_id": "outcome-report_5048",
+        "detail": "Fulfilled first grocery order outcomes for delivery_2406."
+      },
+      {
+        "source_id": "secondary-report_2415",
+        "detail": "Substitution rate report for delivery_2404."
+      },
+      {
+        "source_id": "secondary-report_2416",
+        "detail": "Substitution rate report for delivery_2405."
+      },
+      {
+        "source_id": "secondary-report_2417",
+        "detail": "Substitution rate report for delivery_2406."
+      }
+    ],
+    "rationale": "We allocate the $160 budget across approved markets by funding passing rollout ads within their active spending limits: $95 to ad_81 in Atlanta (scope_1403) and $65 to ad_82 in Chicago (scope_1404), while excluding ad_84 due to a failing substitution rate (14.95% vs 10% limit). The proposed creative comparison testing whether the ZIP availability check should appear before the basket example (ad_81 vs ad_221) is currently awaiting approval and should not affect today's spend allocation. We recommend pursuing this test once approved as it directly evaluates the message structure question."
+  }
+}

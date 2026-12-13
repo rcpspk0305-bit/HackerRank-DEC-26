@@ -1,0 +1,275 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "retrieved_source_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_308",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.027442386373877525,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.3881719708442688,
+      "fund_and_test": 0.5253700017929077,
+      "test_only": 0.017700759693980217,
+      "hold_unallocated": 0.0687573105096817
+    },
+    "action_confidence": 0.5253700017929077,
+    "experiment_relevant_p": 0.02512403205037117,
+    "holdback_p": 0.1765379160642624,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.027442386373877525
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.02512403205037117
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.1765379160642624
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.36716000239054364,
+        "probabilities": {
+          "fund": 0.3881719708442688,
+          "fund_and_test": 0.5253700017929077,
+          "test_only": 0.017700759693980217,
+          "hold_unallocated": 0.0687573105096817
+        }
+      }
+    },
+    "input_tokens": 1216
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3105 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.53
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.53"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_308",
+      "input_tokens": 1216,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 110.82,
+      "cost_usd": 5.72235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_308:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2313,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 248,
+      "thinking_level": "high",
+      "latency_ms": 1201.87,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_308:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5724,
+      "cached_input_tokens": 0,
+      "output_tokens": 1109,
+      "thinking_tokens": 1949,
+      "thinking_level": "high",
+      "latency_ms": 6435.06,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9253,
+  "total_output_tokens": 3328,
+  "total_latency_ms": 12513.49,
+  "total_cost_usd": 5.72235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_308",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 112.0
+      }
+    ],
+    "unallocated_budget_usd": 8.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 70,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_308",
+        "detail": "Case ID for Texas sandbox enrollment decision."
+      },
+      {
+        "source_id": "scope_482",
+        "detail": "Eligible scope for Texas region."
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "Active ad limit for ad_131 ($112 signed booking)."
+      },
+      {
+        "source_id": "ad-limit_736",
+        "detail": "Active ad limit for ad_132 ($55 signed booking)."
+      },
+      {
+        "source_id": "delivery_1048",
+        "detail": "Historical delivery and spend for ad_131 on scope_482."
+      },
+      {
+        "source_id": "delivery_1049",
+        "detail": "Historical delivery and spend for ad_132 on scope_482."
+      },
+      {
+        "source_id": "outcome-report_2171",
+        "detail": "Confirmed outcome report for ad_131."
+      },
+      {
+        "source_id": "outcome-report_2170",
+        "detail": "Confirmed outcome report for ad_132."
+      },
+      {
+        "source_id": "secondary-report_1117",
+        "detail": "Confirmed secondary report for ad_131 failure rate."
+      },
+      {
+        "source_id": "secondary-report_1118",
+        "detail": "Confirmed secondary report for ad_132 failure rate."
+      }
+    ],
+    "rationale": "For the Texas sandbox enrollment, ad_131 and ad_132 both met the 10% first sandbox publish failure ceiling. Projecting whole outcomes by scaling historical performance to the block budget yields 12 projected outcomes for ad_131 ($112 block) and 8 for ad_132 ($55 block). Allocating the full $112 block to ad_131 maximizes verified first publications within the $120 budget, leaving $8.0 unallocated."
+  }
+}

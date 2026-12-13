@@ -1,0 +1,272 @@
+{
+  "case_id": "case_311",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "retrieved_source_ids": [
+    "ad-limit_102",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_311",
+    "delivery_1054",
+    "delivery_1055",
+    "outcome-report_2180",
+    "outcome-report_2181",
+    "outcome-report_2182",
+    "outcome-report_2183",
+    "scope_486",
+    "secondary-report_1123",
+    "secondary-report_1124"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.14340311288833618,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.043821852654218674,
+      "fund_and_test": 0.14555931091308594,
+      "test_only": 0.2604365348815918,
+      "hold_unallocated": 0.5501823425292969
+    },
+    "action_confidence": 0.5501823425292969,
+    "experiment_relevant_p": 0.3065919280052185,
+    "holdback_p": 0.8112581372261047,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.14340311288833618
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.3065919280052185
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8112581372261047
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.4002431233723958,
+        "probabilities": {
+          "fund": 0.043821852654218674,
+          "fund_and_test": 0.14555931091308594,
+          "test_only": 0.2604365348815918,
+          "hold_unallocated": 0.5501823425292969
+        }
+      }
+    },
+    "input_tokens": 988
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3353 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.3
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.55"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_311",
+      "input_tokens": 988,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 142.3,
+      "cost_usd": 4.649411764705882e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_311:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2260,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 85,
+      "thinking_level": "high",
+      "latency_ms": 851.12,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_311:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 4762,
+      "cached_input_tokens": 0,
+      "output_tokens": 1172,
+      "thinking_tokens": 2298,
+      "thinking_level": "high",
+      "latency_ms": 6918.33,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8010,
+  "total_output_tokens": 3577,
+  "total_latency_ms": 11524.99,
+  "total_cost_usd": 4.649411764705882e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_311",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 151
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 86
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_311",
+        "detail": "Client marketing request case ID for Texas/New York LinkedIn campaign."
+      },
+      {
+        "source_id": "scope_486",
+        "detail": "Eligible scope for Texas desktop audience."
+      },
+      {
+        "source_id": "ad-limit_102",
+        "detail": "Active ad limit restricting ad_132 spend to USD 60."
+      },
+      {
+        "source_id": "delivery_1054",
+        "detail": "Delivery record for ad_131 with USD 104.7 spend."
+      },
+      {
+        "source_id": "delivery_1055",
+        "detail": "Delivery record for ad_132 with USD 104.7 spend."
+      },
+      {
+        "source_id": "outcome-report_2180",
+        "detail": "Funnel report for delivery_1054 showing draft creations."
+      },
+      {
+        "source_id": "outcome-report_2181",
+        "detail": "Funnel report for delivery_1055 showing draft creations."
+      },
+      {
+        "source_id": "outcome-report_2182",
+        "detail": "Outcome report for delivery_1055 confirming 10 published campaigns."
+      },
+      {
+        "source_id": "outcome-report_2183",
+        "detail": "Outcome report for delivery_1054 showing pending qualification review."
+      },
+      {
+        "source_id": "secondary-report_1123",
+        "detail": "Secondary failure rate report for delivery_1054 (7.28%)."
+      },
+      {
+        "source_id": "secondary-report_1124",
+        "detail": "Secondary failure rate report for delivery_1055 (8.14%)."
+      }
+    ],
+    "rationale": "We cannot commit the full $120 today because ad_132 is capped at $60 by active ad limit ad-limit_102, while ad_131 remains pending and unproven with settlement after the decision deadline. Ad_132 successfully meets the requirement with 10 confirmed outcomes and an 8.14% failure rate, receiving the maximum allowable $60 allocation. The remaining $60 is left unallocated due to ad-limit and pending status constraints."
+  }
+}

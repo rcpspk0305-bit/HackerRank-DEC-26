@@ -1,0 +1,355 @@
+{
+  "case_id": "case_309",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "retrieved_source_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "case_309",
+    "delivery_1051",
+    "delivery_1052",
+    "delivery_1053",
+    "outcome-report_2174",
+    "outcome-report_2175",
+    "outcome-report_2176",
+    "outcome-report_2177",
+    "outcome-report_2178",
+    "outcome-report_2179",
+    "scope_484",
+    "scope_485",
+    "secondary-report_1120",
+    "secondary-report_1121",
+    "secondary-report_1122"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.065811388194561,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.3067919611930847,
+      "fund_and_test": 0.37382733821868896,
+      "test_only": 0.028518902137875557,
+      "hold_unallocated": 0.29086175560951233
+    },
+    "action_confidence": 0.37382733821868896,
+    "experiment_relevant_p": 0.09882421046495438,
+    "holdback_p": 0.13395772874355316,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.065811388194561
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.09882421046495438
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.13395772874355316
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.1651031176249186,
+        "probabilities": {
+          "fund": 0.3067919611930847,
+          "fund_and_test": 0.37382733821868896,
+          "test_only": 0.028518902137875557,
+          "hold_unallocated": 0.29086175560951233
+        }
+      }
+    },
+    "input_tokens": 980
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=700 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3437 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.42
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3421 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 1.26
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3422 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.48
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, proposed comparisons require comparison_id=None and non-empty decision_rule [type=value_error, input_value={'status': 'proposed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=True inconsistent with available=0.0 vs est=155.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.37"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_309",
+      "input_tokens": 980,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 160.57,
+      "cost_usd": 4.611764705882353e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_309:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2248,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 373,
+      "thinking_level": "high",
+      "latency_ms": 6686.13,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_309:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5715,
+      "cached_input_tokens": 0,
+      "output_tokens": 1211,
+      "thinking_tokens": 1309,
+      "thinking_level": "high",
+      "latency_ms": 7717.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_309:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 8362,
+      "cached_input_tokens": 4063,
+      "output_tokens": 1200,
+      "thinking_tokens": 286,
+      "thinking_level": "high",
+      "latency_ms": 5362.65,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_309:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 9912,
+      "cached_input_tokens": 0,
+      "output_tokens": 1200,
+      "thinking_tokens": 326,
+      "thinking_level": "high",
+      "latency_ms": 5245.45,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 27217,
+  "total_output_tokens": 5927,
+  "total_latency_ms": 40976.54,
+  "total_cost_usd": 4.611764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_309",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 126,
+          "denominator": 1400
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1400
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_37",
+        "element": "copy",
+        "proposed_change": "Refine the Android-specific language to better filter for eligible devices to reduce the invalid estimate rate, currently at 9%.",
+        "reference": "secondary-report_1120",
+        "reason": "The current rate of 9% exceeds the 8% campaign limit.",
+        "source_id": "ad_37"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_37",
+          "ad_38"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_484"
+        ],
+        "finding": "ad_38 performs within the invalid estimate rate limit (6%), whereas ad_37 fails the limit (9%).",
+        "decision_rule": "Allocate to ad_38 because it is the only creative compliant with the invalid estimate rate limit.",
+        "estimated_cost_usd": 155.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_309",
+        "detail": "Case ID for the request."
+      },
+      {
+        "source_id": "scope_484",
+        "detail": "Targeted scope for Apple iOS mobile users in California."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Compliant creative variant."
+      },
+      {
+        "source_id": "delivery_1051",
+        "detail": "Delivery for ad_37."
+      },
+      {
+        "source_id": "delivery_1052",
+        "detail": "Delivery for ad_38."
+      },
+      {
+        "source_id": "secondary-report_1120",
+        "detail": "Secondary metrics report showing 9% invalid rate for ad_37."
+      },
+      {
+        "source_id": "secondary-report_1121",
+        "detail": "Secondary metrics report showing 6% invalid rate for ad_38."
+      }
+    ],
+    "rationale": "Ad_38 is the only eligible creative meeting the invalid estimate rate cap of 8% (6% actual) on scope_484. Therefore, I am allocating the entire $155 to ad_38 to ensure compliance while optimizing for trade-in estimates."
+  }
+}

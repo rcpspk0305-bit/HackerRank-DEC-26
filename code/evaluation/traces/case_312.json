@@ -1,0 +1,284 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "retrieved_source_ids": [
+    "ad-limit_268",
+    "ad-limit_269",
+    "ad-limit_270",
+    "ad-limit_271",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_312",
+    "delivery_1602",
+    "delivery_1603",
+    "outcome-report_3368",
+    "outcome-report_3369",
+    "outcome-report_3370",
+    "outcome-report_3371",
+    "scope_838",
+    "scope_839",
+    "secondary-report_1671",
+    "secondary-report_1672"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.02708325907588005,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.24949881434440613,
+      "fund_and_test": 0.3206281065940857,
+      "test_only": 0.19153249263763428,
+      "hold_unallocated": 0.2383405715227127
+    },
+    "action_confidence": 0.3206281065940857,
+    "experiment_relevant_p": 0.03304499387741089,
+    "holdback_p": 0.13614653050899506,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.02708325907588005
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03304499387741089
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.13614653050899506
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.09417080879211426,
+        "probabilities": {
+          "fund": 0.24949881434440613,
+          "fund_and_test": 0.3206281065940857,
+          "test_only": 0.19153249263763428,
+          "hold_unallocated": 0.2383405715227127
+        }
+      }
+    },
+    "input_tokens": 1121
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2639 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.36
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 45.419235467s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '45s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_312",
+      "input_tokens": 1121,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 83.39,
+      "cost_usd": 5.2752941176470587e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_312:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_312:or_med:t0",
+      "input_tokens": 2400,
+      "cached_input_tokens": 0,
+      "output_tokens": 103,
+      "thinking_tokens": 29,
+      "thinking_level": "medium",
+      "latency_ms": 4603.23,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_312:or_med:t1",
+      "input_tokens": 5070,
+      "cached_input_tokens": 2292,
+      "output_tokens": 915,
+      "thinking_tokens": 353,
+      "thinking_level": "medium",
+      "latency_ms": 11130.27,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8591,
+  "total_output_tokens": 1400,
+  "total_latency_ms": 16028.22,
+  "total_cost_usd": 5.2752941176470587e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_312",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_312",
+        "detail": "Case case_312 as of 2026-12-17 with budget USD 145 for fulfilled featured multipack orders."
+      },
+      {
+        "source_id": "scope_838",
+        "detail": "Allocated eligible scope_838 Greater London."
+      },
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Binding active ad limit for ad_67 in scope_838 capped at USD 145 effective 2026-12-16."
+      },
+      {
+        "source_id": "outcome-report_3369",
+        "detail": "198 fulfilled featured multipack orders for delivery_1602 reported 2026-11-19."
+      },
+      {
+        "source_id": "secondary-report_1671",
+        "detail": "44/792 = 5.56% stock-related cancellation rate for ad_67 scope_838, confirmed and within 8% limit."
+      },
+      {
+        "source_id": "delivery_1602",
+        "detail": "Delivery for ad_67 in scope_838 with spend USD 941.05."
+      },
+      {
+        "source_id": "outcome-report_3371",
+        "detail": "132 fulfilled featured multipack orders for delivery_1603 supporting ad_68 decision metric."
+      },
+      {
+        "source_id": "secondary-report_1672",
+        "detail": "44/693 = 6.35% stock-related cancellation rate for ad_68 scope_839."
+      },
+      {
+        "source_id": "delivery_1603",
+        "detail": "Delivery for ad_68 in scope_839 with spend USD 941.05."
+      }
+    ],
+    "rationale": "Allocate the full USD 145 to ad_67 in scope_838, the lowest confirmed cost per fulfilled featured multipack order at USD 4.75 versus USD 7.13 for ad_68. Ad_67 passes the stock-related cancellation limit at 5.56% (<=8%) and its active USD 145 cap in scope_838 exactly binds the available budget, leaving USD 0 unallocated. Ad_68 also qualifies but ranks second and receives no funds because the budget is exhausted by the cheaper qualifying allocation."
+  }
+}
