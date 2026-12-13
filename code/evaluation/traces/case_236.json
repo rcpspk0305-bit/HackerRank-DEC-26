@@ -1,0 +1,716 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "retrieved_source_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_236",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1179",
+    "scope_1180",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8707433342933655,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.14444749057292938,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.1660955548286438,
+      "fund_and_test": 0.5998308062553406,
+      "test_only": 0.11566490679979324,
+      "hold_unallocated": 0.11840873211622238
+    },
+    "action_confidence": 0.5998308062553406,
+    "experiment_relevant_p": 0.27400216460227966,
+    "holdback_p": 0.3045068085193634,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8707433342933655
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.27400216460227966
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.3045068085193634
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.4664410750071208,
+        "probabilities": {
+          "fund": 0.1660955548286438,
+          "fund_and_test": 0.5998308062553406,
+          "test_only": 0.11566490679979324,
+          "hold_unallocated": 0.11840873211622238
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.14444749057292938
+      }
+    },
+    "input_tokens": 1968
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1079 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=9, media_calls=0",
+      "latency_ms": 0.59
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=4",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4700 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.95
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_12",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Install Now",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_13",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical 9-second Starbucks Rewards video ad featuring three main visual scenes with white serif and sans-serif text overlays and a persistent 'STARBUCKS' REWARDS' header. First, a smiling woman with green nail polish and a green knit sweater sits inside a car holding up one clear iced green matcha beverage cup. Next, a close-up shows hands with matching green nails in a denim jacket holding a smartphone and car keys outdoors against a clear sky. Finally, a close-up background of swirling brown espresso crema displays an interactive-style Starbucks app pickup-time selector UI, transitioning to a final end card over the coffee foam.",
+      "audio_transcript": "[FUNKY MUSIC] (upbeat instrumental music throughout; no spoken voiceover)",
+      "on_screen_text": [
+        "STARBUCKS' REWARDS",
+        "[FUNKY MUSIC]",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+        "Download the app and join"
+      ],
+      "offers_and_claims": [
+        "Order ahead in the Starbucks app",
+        "Choose pickup time: ASAP in 3-6 mins or schedule a specific time window (e.g., 11:10-11:15, 11:15-11:20)",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details."
+      ],
+      "cta_details": "End card: 'Download the app and join' (ad button CTA: 'Install Now')",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman in a car holds a clear Starbucks cup with an iced green beverage; text reads 'Coffee break? We've got you.' under 'STARBUCKS' REWARDS'."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Close-up of hands holding a smartphone and car keys outdoors; text reads 'Order ahead in the app'."
+        },
+        {
+          "range": "00:04–00:06",
+          "description": "Close-up of coffee crema background; text reads 'Pick the time that works for you' with a UI overlay showing 'Pickup time: 3–6 mins or schedule' and selectable options 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'."
+        },
+        {
+          "range": "00:07–00:09",
+          "description": "Over the coffee crema background, fine print appears at the bottom followed by the end-card text 'Download the app and join'."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_14",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media_type": "video",
+      "visual_summary": "A 9-second vertical Starbucks Rewards promotional video on a cream background accented with gold star graphics. It transitions across three scenes: first, a smartphone displaying the Starbucks mobile order review screen; second, three holiday Starbucks beverages (one red hot cup with whipped cream, one blended drink with whipped cream and chocolate sprinkles, and one iced beverage with cinnamon-dusted foam) on a reflective surface; third, a silver tray holding two iced holiday beverages and a frosted snowman-shaped cookie.",
+      "audio_transcript": "[HAPPY MUSIC] (Upbeat instrumental background music; no spoken voiceover.)",
+      "on_screen_text": [
+        "STARBUCKS REWARDS",
+        "[HAPPY MUSIC]",
+        "Order in the app",
+        "Order in the app & pay your way",
+        "Review order (2)",
+        "Circle C Ecarpment",
+        "In store",
+        "5–8 mins or reschedule",
+        "Iced Gingerbread Chai Latte",
+        "$5.45",
+        "Iced Caffè Latte",
+        "$5.25",
+        "Pay with cash, card or the app",
+        "Whatever you use, earn Rewards",
+        "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+      ],
+      "offers_and_claims": [
+        "Earn Starbucks Rewards whether paying with cash, card, or the Starbucks app.",
+        "Iced Gingerbread Chai Latte (Grande 16 fl oz, 310 calories, 200★ item) shown at $5.45 in the app.",
+        "Iced Caffè Latte (Grande 16 fl oz, 350 calories) shown at $5.25 in the app.",
+        "Must be a Starbucks Rewards member to earn benefits; at participating stores; restrictions apply."
+      ],
+      "cta_details": "Install Now (campaign CTA button); end-card directs viewers to earn Rewards and visit Starbucks.com/rewards/terms for program details.",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02",
+          "description": "A smartphone shows the Starbucks app 'Review order (2)' screen with Iced Gingerbread Chai Latte and Iced Caffè Latte as 'Order in the app' expands to 'Order in the app & pay your way' above it."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "Three holiday Starbucks drinks (a red hot cup, a whipped-cream blended drink, and an iced drink) appear on a reflective surface under the text 'Pay with cash, card or the app'."
+        },
+        {
+          "range": "00:06–00:09",
+          "description": "Two iced holiday drinks and a snowman cookie sit on a silver tray beneath 'Whatever you use, earn Rewards' and the Rewards terms fine print."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_146",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical 9-second Starbucks Rewards video ad featuring three main visual scenes with white serif and sans-serif text overlays and a persistent 'STARBUCKS' REWARDS' header. First, a smiling woman with green nail polish and a green knit sweater sits inside a car holding up one clear iced green matcha beverage cup. Next, a close-up shows hands with matching green nails in a denim jacket holding a smartphone and car keys outdoors against a clear sky. Finally, a close-up background of swirling brown espresso crema displays an interactive-style Starbucks app pickup-time selector UI, transitioning to a final end card over the coffee foam.",
+      "audio_transcript": "[FUNKY MUSIC] (upbeat instrumental music throughout; no spoken voiceover)",
+      "on_screen_text": [
+        "STARBUCKS' REWARDS",
+        "[FUNKY MUSIC]",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+        "Download the app and join"
+      ],
+      "offers_and_claims": [
+        "Order ahead in the Starbucks app",
+        "Choose pickup time: ASAP in 3-6 mins or schedule a specific time window (e.g., 11:10-11:15, 11:15-11:20)",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details."
+      ],
+      "cta_details": "End card: 'Download the app and join' (ad button CTA: 'Install Now')",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman in a car holds a clear Starbucks cup with an iced green beverage; text reads 'Coffee break? We've got you.' under 'STARBUCKS' REWARDS'."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Close-up of hands holding a smartphone and car keys outdoors; text reads 'Order ahead in the app'."
+        },
+        {
+          "range": "00:04–00:06",
+          "description": "Close-up of coffee crema background; text reads 'Pick the time that works for you' with a UI overlay showing 'Pickup time: 3–6 mins or schedule' and selectable options 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'."
+        },
+        {
+          "range": "00:07–00:09",
+          "description": "Over the coffee crema background, fine print appears at the bottom followed by the end-card text 'Download the app and join'."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_15",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical 9-second Starbucks Rewards video ad featuring three main visual scenes with white serif and sans-serif text overlays and a persistent 'STARBUCKS' REWARDS' header. First, a smiling woman with green nail polish and a green knit sweater sits inside a car holding up one clear iced green matcha beverage cup. Next, a close-up shows hands with matching green nails in a denim jacket holding a smartphone and car keys outdoors against a clear sky. Finally, a close-up background of swirling brown espresso crema displays an interactive-style Starbucks app pickup-time selector UI, transitioning to a final end card over the coffee foam.",
+      "audio_transcript": "[FUNKY MUSIC] (upbeat instrumental music throughout; no spoken voiceover)",
+      "on_screen_text": [
+        "STARBUCKS' REWARDS",
+        "[FUNKY MUSIC]",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+        "Download the app and join"
+      ],
+      "offers_and_claims": [
+        "Order ahead in the Starbucks app",
+        "Choose pickup time: ASAP in 3-6 mins or schedule a specific time window (e.g., 11:10-11:15, 11:15-11:20)",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details."
+      ],
+      "cta_details": "End card: 'Download the app and join' (ad button CTA: 'Install Now')",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman in a car holds a clear Starbucks cup with an iced green beverage; text reads 'Coffee break? We've got you.' under 'STARBUCKS' REWARDS'."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Close-up of hands holding a smartphone and car keys outdoors; text reads 'Order ahead in the app'."
+        },
+        {
+          "range": "00:04–00:06",
+          "description": "Close-up of coffee crema background; text reads 'Pick the time that works for you' with a UI overlay showing 'Pickup time: 3–6 mins or schedule' and selectable options 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'."
+        },
+        {
+          "range": "00:07–00:09",
+          "description": "Over the coffee crema background, fine print appears at the bottom followed by the end-card text 'Download the app and join'."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_16",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media_type": "video",
+      "visual_summary": "A 9-second vertical Starbucks Rewards promotional video on a cream background accented with gold star graphics. It transitions across three scenes: first, a smartphone displaying the Starbucks mobile order review screen; second, three holiday Starbucks beverages (one red hot cup with whipped cream, one blended drink with whipped cream and chocolate sprinkles, and one iced beverage with cinnamon-dusted foam) on a reflective surface; third, a silver tray holding two iced holiday beverages and a frosted snowman-shaped cookie.",
+      "audio_transcript": "[HAPPY MUSIC] (Upbeat instrumental background music; no spoken voiceover.)",
+      "on_screen_text": [
+        "STARBUCKS REWARDS",
+        "[HAPPY MUSIC]",
+        "Order in the app",
+        "Order in the app & pay your way",
+        "Review order (2)",
+        "Circle C Ecarpment",
+        "In store",
+        "5–8 mins or reschedule",
+        "Iced Gingerbread Chai Latte",
+        "$5.45",
+        "Iced Caffè Latte",
+        "$5.25",
+        "Pay with cash, card or the app",
+        "Whatever you use, earn Rewards",
+        "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+      ],
+      "offers_and_claims": [
+        "Earn Starbucks Rewards whether paying with cash, card, or the Starbucks app.",
+        "Iced Gingerbread Chai Latte (Grande 16 fl oz, 310 calories, 200★ item) shown at $5.45 in the app.",
+        "Iced Caffè Latte (Grande 16 fl oz, 350 calories) shown at $5.25 in the app.",
+        "Must be a Starbucks Rewards member to earn benefits; at participating stores; restrictions apply."
+      ],
+      "cta_details": "Install Now (campaign CTA button); end-card directs viewers to earn Rewards and visit Starbucks.com/rewards/terms for program details.",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02",
+          "description": "A smartphone shows the Starbucks app 'Review order (2)' screen with Iced Gingerbread Chai Latte and Iced Caffè Latte as 'Order in the app' expands to 'Order in the app & pay your way' above it."
+        },
+        {
+          "range": "00:03–00:05",
+          "description": "Three holiday Starbucks drinks (a red hot cup, a whipped-cream blended drink, and an iced drink) appear on a reflective surface under the text 'Pay with cash, card or the app'."
+        },
+        {
+          "range": "00:06–00:09",
+          "description": "Two iced holiday drinks and a snowman cookie sit on a silver tray beneath 'Whatever you use, earn Rewards' and the Rewards terms fine print."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_17",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "media_type": "image",
+      "visual_summary": "Close-up of a young man with dark hair and a beard, wearing a blue t-shirt and a silver cross necklace, standing outdoors in front of cream-colored paneled doors. He looks down at a Dunkin' breakfast croissant sandwich with egg in a white branded paper wrapper held in his right hand, while holding a clear plastic cup of Dunkin' iced coffee with an orange straw in his left hand.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "trying Dunkin’s $6 Meal Deal"
+      ],
+      "offers_and_claims": [
+        "$6 Meal Deal"
+      ],
+      "cta_details": null,
+      "timestamped_events": [],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_192",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical 9-second Starbucks Rewards video ad featuring three main visual scenes with white serif and sans-serif text overlays and a persistent 'STARBUCKS' REWARDS' header. First, a smiling woman with green nail polish and a green knit sweater sits inside a car holding up one clear iced green matcha beverage cup. Next, a close-up shows hands with matching green nails in a denim jacket holding a smartphone and car keys outdoors against a clear sky. Finally, a close-up background of swirling brown espresso crema displays an interactive-style Starbucks app pickup-time selector UI, transitioning to a final end card over the coffee foam.",
+      "audio_transcript": "[FUNKY MUSIC] (upbeat instrumental music throughout; no spoken voiceover)",
+      "on_screen_text": [
+        "STARBUCKS' REWARDS",
+        "[FUNKY MUSIC]",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+        "Download the app and join"
+      ],
+      "offers_and_claims": [
+        "Order ahead in the Starbucks app",
+        "Choose pickup time: ASAP in 3-6 mins or schedule a specific time window (e.g., 11:10-11:15, 11:15-11:20)",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details."
+      ],
+      "cta_details": "End card: 'Download the app and join' (ad button CTA: 'Install Now')",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman in a car holds a clear Starbucks cup with an iced green beverage; text reads 'Coffee break? We've got you.' under 'STARBUCKS' REWARDS'."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Close-up of hands holding a smartphone and car keys outdoors; text reads 'Order ahead in the app'."
+        },
+        {
+          "range": "00:04–00:06",
+          "description": "Close-up of coffee crema background; text reads 'Pick the time that works for you' with a UI overlay showing 'Pickup time: 3–6 mins or schedule' and selectable options 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'."
+        },
+        {
+          "range": "00:07–00:09",
+          "description": "Over the coffee crema background, fine print appears at the bottom followed by the end-card text 'Download the app and join'."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_193",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical 9-second Starbucks Rewards video ad featuring three main visual scenes with white serif and sans-serif text overlays and a persistent 'STARBUCKS' REWARDS' header. First, a smiling woman with green nail polish and a green knit sweater sits inside a car holding up one clear iced green matcha beverage cup. Next, a close-up shows hands with matching green nails in a denim jacket holding a smartphone and car keys outdoors against a clear sky. Finally, a close-up background of swirling brown espresso crema displays an interactive-style Starbucks app pickup-time selector UI, transitioning to a final end card over the coffee foam.",
+      "audio_transcript": "[FUNKY MUSIC] (upbeat instrumental music throughout; no spoken voiceover)",
+      "on_screen_text": [
+        "STARBUCKS' REWARDS",
+        "[FUNKY MUSIC]",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+        "Download the app and join"
+      ],
+      "offers_and_claims": [
+        "Order ahead in the Starbucks app",
+        "Choose pickup time: ASAP in 3-6 mins or schedule a specific time window (e.g., 11:10-11:15, 11:15-11:20)",
+        "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details."
+      ],
+      "cta_details": "End card: 'Download the app and join' (ad button CTA: 'Install Now')",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A woman in a car holds a clear Starbucks cup with an iced green beverage; text reads 'Coffee break? We've got you.' under 'STARBUCKS' REWARDS'."
+        },
+        {
+          "range": "00:02–00:03",
+          "description": "Close-up of hands holding a smartphone and car keys outdoors; text reads 'Order ahead in the app'."
+        },
+        {
+          "range": "00:04–00:06",
+          "description": "Close-up of coffee crema background; text reads 'Pick the time that works for you' with a UI overlay showing 'Pickup time: 3–6 mins or schedule' and selectable options 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'."
+        },
+        {
+          "range": "00:07–00:09",
+          "description": "Over the coffee crema background, fine print appears at the bottom followed by the end-card text 'Download the app and join'."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.60"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_236",
+      "input_tokens": 1968,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 224.82,
+      "cost_usd": 9.261176470588236e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_236:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3005,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 144,
+      "thinking_level": "high",
+      "latency_ms": 1063.87,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_236:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 16481,
+      "cached_input_tokens": 0,
+      "output_tokens": 1667,
+      "thinking_tokens": 5068,
+      "thinking_level": "high",
+      "latency_ms": 13609.16,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 21454,
+  "total_output_tokens": 6929,
+  "total_latency_ms": 18286.93,
+  "total_cost_usd": 9.261176470588236e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_236",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 105.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 408
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "opening scene",
+        "proposed_change": "Move the interactive pickup-time selection UI and coffee crema background from timestamp 00:04–00:07.8 to the beginning of the video (00:00).",
+        "reference": "00:04–00:07.8",
+        "reason": "Video segment report shows this segment achieved the highest engagement with 3.6 CTA clicks per 100 starts (244 clicks), significantly outperforming the initial car scene (0.9 CTA clicks per 100 starts).",
+        "source_id": "video-segment_451"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_236",
+        "detail": "Campaign case ID and request parameters."
+      },
+      {
+        "source_id": "scope_1179",
+        "detail": "Seattle eligible mobile scope."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Allocated video ad variant with working pickup-time choice."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Eligible text-only ad variant in Seattle."
+      },
+      {
+        "source_id": "ad-limit_626",
+        "detail": "Active spending limit and placement clearance for ad_13 in Seattle ($105 max spend)."
+      },
+      {
+        "source_id": "ad-limit_629",
+        "detail": "Active spending limit and placement clearance for ad_12 in Seattle ($130 max spend)."
+      },
+      {
+        "source_id": "delivery_2097",
+        "detail": "Delivery and spend record for ad_13."
+      },
+      {
+        "source_id": "delivery_2098",
+        "detail": "Delivery and spend record for ad_12."
+      },
+      {
+        "source_id": "outcome-report_4405",
+        "detail": "Funnel outcome report for ad_13."
+      },
+      {
+        "source_id": "outcome-report_4406",
+        "detail": "Success outcome report for ad_13."
+      },
+      {
+        "source_id": "outcome-report_4407",
+        "detail": "Funnel outcome report for ad_12."
+      },
+      {
+        "source_id": "outcome-report_4408",
+        "detail": "Success outcome report for ad_12."
+      },
+      {
+        "source_id": "secondary-report_2146",
+        "detail": "Secondary uninstall rate report for ad_13."
+      },
+      {
+        "source_id": "secondary-report_2147",
+        "detail": "Secondary uninstall rate report for ad_12."
+      },
+      {
+        "source_id": "video-segment_449",
+        "detail": "Video segment report for ad_13 (00:00-00:03)."
+      },
+      {
+        "source_id": "video-segment_450",
+        "detail": "Video segment report for ad_13 (00:03-00:04)."
+      },
+      {
+        "source_id": "video-segment_451",
+        "detail": "Video segment report for ad_13 (00:04-00:07.8) showing peak engagement."
+      },
+      {
+        "source_id": "video-segment_475",
+        "detail": "Video segment report for ad_13 (00:07.8-00:10.0)."
+      }
+    ],
+    "rationale": "Under the latest Seattle mobile video clearance placement approval, we book video ad ad_13 for USD 105.00, keeping its order-ahead message, caption, destination, and working pickup-time choice intact. The remaining USD 25.00 of the USD 130.00 budget is left unallocated. Analysis of ad_13's video segments reveals that the interactive pickup-time selection UI scene (00:04–00:07.8, video-segment_451) generated the highest engagement with 3.6 CTA clicks per 100 starts, making it the ideal element to bring into the opening of a later test."
+  }
+}
