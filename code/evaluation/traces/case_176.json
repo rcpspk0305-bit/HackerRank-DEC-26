@@ -1,0 +1,316 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "retrieved_source_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_176",
+    "delivery_2061",
+    "delivery_2062",
+    "delivery_2063",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4330",
+    "outcome-report_4331",
+    "outcome-report_4332",
+    "outcome-report_4333",
+    "outcome-report_4334",
+    "outcome-report_4335",
+    "outcome-report_4336",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1154",
+    "scope_1155",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_2116",
+    "secondary-report_2117",
+    "secondary-report_2118",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.5364343523979187,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.6017489433288574,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.03197931498289108,
+      "fund_and_test": 0.05781259387731552,
+      "test_only": 0.6219186782836914,
+      "hold_unallocated": 0.2882893681526184
+    },
+    "action_confidence": 0.6219186782836914,
+    "experiment_relevant_p": 0.852414071559906,
+    "holdback_p": 0.8343974351882935,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.5364343523979187
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.852414071559906
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8343974351882935
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.4958915710449219,
+        "probabilities": {
+          "fund": 0.03197931498289108,
+          "fund_and_test": 0.05781259387731552,
+          "test_only": 0.6219186782836914,
+          "hold_unallocated": 0.2882893681526184
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.6017489433288574
+      }
+    },
+    "input_tokens": 1438
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3444 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.93
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.62"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_176",
+      "input_tokens": 1438,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 162.75,
+      "cost_usd": 6.767058823529411e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_176:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3027,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 752,
+      "thinking_level": "high",
+      "latency_ms": 3755.88,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_176:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9312,
+      "cached_input_tokens": 0,
+      "output_tokens": 1146,
+      "thinking_tokens": 1191,
+      "thinking_level": "high",
+      "latency_ms": 6531.77,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13777,
+  "total_output_tokens": 3127,
+  "total_latency_ms": 11156.04,
+  "total_cost_usd": 6.767058823529411e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_176",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "Messaging Feature Focus",
+        "proposed_change": "Create a new creative highlighting the seamless transfer of group chat history, inspired by the messaging feature focus seen in Google Pixel ads.",
+        "reference": "ad_44",
+        "reason": "Peer ad ad_44 successfully highlights a feature-specific enhancement for messaging (HiLight in Google Messages) to drive engagement; a similar focus on group chat migration could enhance relevance.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current Copy",
+          "New messaging-focused copy"
+        ],
+        "varied": [
+          "Ad Copy"
+        ],
+        "held_fixed": [
+          "Scope",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: lowest cost per retained Fold8 switcher order. Secondary: eligible_fold8_return_rate <= 10%.",
+        "estimated_cost_usd": 160.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_176",
+        "detail": "Campaign context for Galaxy Fold8 switcher orders."
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Eligible scope for CA mobile iOS users."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Google Pixel ad reference for engagement interaction."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Efficient ad for Fold8 switcher orders."
+      }
+    ],
+    "rationale": "Ad 41 provides the most efficient cost per outcome (6.18 USD) and meets the return rate limit (7.69%), making it the priority for the 160 USD budget. Google Pixel's ad 44 shows ~1.93% completion rate from engagement, providing a valid engagement benchmark. A new creative should focus on the seamless transfer of group chats, mirroring ad 44's specific messaging feature highlight to drive engagement."
+  }
+}

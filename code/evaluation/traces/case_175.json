@@ -1,0 +1,279 @@
+{
+  "case_id": "case_175",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "retrieved_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_175",
+    "delivery_1446",
+    "delivery_1447",
+    "delivery_1448",
+    "delivery_1449",
+    "delivery_1450",
+    "delivery_1451",
+    "outcome-report_3042",
+    "outcome-report_3043",
+    "outcome-report_3044",
+    "outcome-report_3045",
+    "outcome-report_3046",
+    "outcome-report_3047",
+    "outcome-report_3048",
+    "outcome-report_3049",
+    "outcome-report_3050",
+    "outcome-report_3051",
+    "outcome-report_3052",
+    "outcome-report_3053",
+    "scope_741",
+    "scope_742",
+    "scope_743",
+    "secondary-report_1515",
+    "secondary-report_1516",
+    "secondary-report_1517",
+    "secondary-report_1518",
+    "secondary-report_1519",
+    "secondary-report_1520"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04844392463564873,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.5571219325065613,
+      "fund_and_test": 0.22461211681365967,
+      "test_only": 0.07634524255990982,
+      "hold_unallocated": 0.14192070066928864
+    },
+    "action_confidence": 0.5571219325065613,
+    "experiment_relevant_p": 0.10337323695421219,
+    "holdback_p": 0.3417815566062927,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04844392463564873
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.10337323695421219
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.3417815566062927
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.40949591000874835,
+        "probabilities": {
+          "fund": 0.5571219325065613,
+          "fund_and_test": 0.22461211681365967,
+          "test_only": 0.07634524255990982,
+          "hold_unallocated": 0.14192070066928864
+        }
+      }
+    },
+    "input_tokens": 1025
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3062 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.68
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.56"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_175",
+      "input_tokens": 1025,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 85.72,
+      "cost_usd": 4.823529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_175:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2243,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 43,
+      "thinking_level": "high",
+      "latency_ms": 799.33,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_175:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6582,
+      "cached_input_tokens": 0,
+      "output_tokens": 1054,
+      "thinking_tokens": 2231,
+      "thinking_level": "high",
+      "latency_ms": 7920.76,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9850,
+  "total_output_tokens": 3350,
+  "total_latency_ms": 26570.45,
+  "total_cost_usd": 4.823529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_175",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 516
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 560
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_175",
+        "detail": "Case parameters and budget of $130.00."
+      },
+      {
+        "source_id": "scope_742",
+        "detail": "Eligible scope for Android mobile users in the Northeast."
+      },
+      {
+        "source_id": "delivery_1448",
+        "detail": "Historical delivery and spend for ad_139 in scope_742."
+      },
+      {
+        "source_id": "delivery_1449",
+        "detail": "Historical delivery and spend for ad_140 in scope_742."
+      },
+      {
+        "source_id": "outcome-report_3047",
+        "detail": "Qualifying outcomes for ad_139 in scope_742."
+      },
+      {
+        "source_id": "outcome-report_3049",
+        "detail": "Qualifying outcomes for ad_140 in scope_742."
+      },
+      {
+        "source_id": "secondary-report_1517",
+        "detail": "Secondary workflow verification failure rate for ad_139 in scope_742."
+      },
+      {
+        "source_id": "secondary-report_1518",
+        "detail": "Secondary workflow verification failure rate for ad_140 in scope_742."
+      }
+    ],
+    "rationale": "The next spend should be allocated entirely to ad_140 in scope_742 (Android mobile users in the Northeast), which achieved the most efficient qualified delivery at $3.32 per first verified assigned workflow while meeting the 12% failure rate limit. Ad_139 delivered at $6.64 per outcome in the same scope, whereas iOS and West Coast segments were ineligible. Breaking down performance by OS, region, and ad variant is critical because conversion efficiency and eligibility vary significantly across platform targets and messaging."
+  }
+}
