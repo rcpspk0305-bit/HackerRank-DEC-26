@@ -1,0 +1,296 @@
+{
+  "case_id": "case_287",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_287",
+    "delivery_2148",
+    "delivery_2149",
+    "delivery_2150",
+    "delivery_2151",
+    "outcome-report_4510",
+    "outcome-report_4511",
+    "outcome-report_4512",
+    "outcome-report_4513",
+    "outcome-report_4514",
+    "outcome-report_4515",
+    "outcome-report_4516",
+    "outcome-report_4517",
+    "outcome-report_4518",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218",
+    "secondary-report_2191",
+    "secondary-report_2192",
+    "secondary-report_2193"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.09550686925649643,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.228209987282753,
+      "fund_and_test": 0.4307170510292053,
+      "test_only": 0.07287465035915375,
+      "hold_unallocated": 0.2681983709335327
+    },
+    "action_confidence": 0.4307170510292053,
+    "experiment_relevant_p": 0.588595449924469,
+    "holdback_p": 0.6534552574157715,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.09550686925649643
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.588595449924469
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6534552574157715
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.24095606803894043,
+        "probabilities": {
+          "fund": 0.228209987282753,
+          "fund_and_test": 0.4307170510292053,
+          "test_only": 0.07287465035915375,
+          "hold_unallocated": 0.2681983709335327
+        }
+      }
+    },
+    "input_tokens": 1089
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/2, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3414 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.7
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_287",
+      "input_tokens": 1089,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 136.08,
+      "cost_usd": 5.1247058823529414e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_287:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2670,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 61,
+      "thinking_level": "high",
+      "latency_ms": 938.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_287:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6403,
+      "cached_input_tokens": 0,
+      "output_tokens": 1169,
+      "thinking_tokens": 3478,
+      "thinking_level": "high",
+      "latency_ms": 10354.64,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10162,
+  "total_output_tokens": 4746,
+  "total_latency_ms": 17756.64,
+  "total_cost_usd": 5.1247058823529414e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_287",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1217"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 247
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 160
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_287",
+        "detail": "Client marketing request and constraints."
+      },
+      {
+        "source_id": "scope_1216",
+        "detail": "Eligible scope in Parbhani allocated USD 150.0."
+      },
+      {
+        "source_id": "scope_1217",
+        "detail": "Eligible scope in Nashik evaluated."
+      },
+      {
+        "source_id": "delivery_2148",
+        "detail": "Historical delivery for ad_72 in scope_1216."
+      },
+      {
+        "source_id": "delivery_2149",
+        "detail": "Historical delivery for ad_71 in scope_1217."
+      },
+      {
+        "source_id": "delivery_2151",
+        "detail": "Reference extract evaluating ineligible scope_1215 with partial window session metrics."
+      },
+      {
+        "source_id": "outcome-report_4511",
+        "detail": "Confirmed verified eligible in-store purchase outcomes for ad_72."
+      },
+      {
+        "source_id": "outcome-report_4513",
+        "detail": "Confirmed verified eligible in-store purchase outcomes for ad_71."
+      },
+      {
+        "source_id": "outcome-report_4517",
+        "detail": "Reference engaged session report with partial export window."
+      },
+      {
+        "source_id": "outcome-report_4518",
+        "detail": "Reference session denominator report with incomplete final day."
+      },
+      {
+        "source_id": "secondary-report_2191",
+        "detail": "Confirmed invalid campaign code rate for ad_72."
+      },
+      {
+        "source_id": "secondary-report_2192",
+        "detail": "Confirmed invalid campaign code rate for ad_71."
+      }
+    ],
+    "rationale": "Reference extract delivery_2151 does not provide a usable benchmark because it evaluates an ineligible scope measuring incomplete landing session metrics rather than receipt-verified in-store purchases. For this campaign, allocate the entire USD 150.0 budget to ad_72 in scope_1216 (Parbhani), which achieves the lowest cost per verified outcome at USD 5.52 with an invalid campaign code rate of 7.5%."
+  }
+}

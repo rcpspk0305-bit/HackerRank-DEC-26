@@ -1,0 +1,320 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "retrieved_source_ids": [
+    "ad-limit_252",
+    "ad-limit_253",
+    "ad-limit_254",
+    "ad-limit_255",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_290",
+    "delivery_1582",
+    "delivery_1583",
+    "outcome-report_3328",
+    "outcome-report_3329",
+    "outcome-report_3330",
+    "outcome-report_3331",
+    "scope_824",
+    "scope_825",
+    "secondary-report_1651",
+    "secondary-report_1652"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03376404568552971,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.18375372886657715,
+      "fund_and_test": 0.3080044090747833,
+      "test_only": 0.31982460618019104,
+      "hold_unallocated": 0.1884172558784485
+    },
+    "action_confidence": 0.31982460618019104,
+    "experiment_relevant_p": 0.03147238865494728,
+    "holdback_p": 0.8905466198921204,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03376404568552971
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03147238865494728
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8905466198921204
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.09309947490692139,
+        "probabilities": {
+          "fund": 0.18375372886657715,
+          "fund_and_test": 0.3080044090747833,
+          "test_only": 0.31982460618019104,
+          "hold_unallocated": 0.1884172558784485
+        }
+      }
+    },
+    "input_tokens": 1148
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2760 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.43
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 53.390127719s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '53s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_290",
+      "input_tokens": 1148,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 106.0,
+      "cost_usd": 5.4023529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_290:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1841,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 111,
+      "thinking_level": "medium",
+      "latency_ms": 844.77,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_290:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_290:or_med:t0",
+      "input_tokens": 2409,
+      "cached_input_tokens": 0,
+      "output_tokens": 95,
+      "thinking_tokens": 39,
+      "thinking_level": "medium",
+      "latency_ms": 8211.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_290:or_med:t1",
+      "input_tokens": 5337,
+      "cached_input_tokens": 2292,
+      "output_tokens": 965,
+      "thinking_tokens": 631,
+      "thinking_level": "medium",
+      "latency_ms": 11409.48,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10735,
+  "total_output_tokens": 1863,
+  "total_latency_ms": 20704.79,
+  "total_cost_usd": 5.4023529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_290",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_824"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 423
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1160
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_290",
+        "detail": "Case case_290 as of 2026-05-06 with USD 160 budget and cost-per-outcome objective."
+      },
+      {
+        "source_id": "scope_825",
+        "detail": "Allocated scope scope_825 for ad_128."
+      },
+      {
+        "source_id": "scope_824",
+        "detail": "Eligible scope scope_824 considered but subject to zero active cap for ad_127."
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Active limit capping ad_128 in scope_825 at USD 80, effective 2026-05-05."
+      },
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Active limit capping ad_127 in scope_824 at USD 0, effective 2026-05-05."
+      },
+      {
+        "source_id": "delivery_1583",
+        "detail": "Delivery for ad_128 in scope_825 supporting spend and outcomes."
+      },
+      {
+        "source_id": "outcome-report_3331",
+        "detail": "162 retained orders with featured Creme Bar for ad_128."
+      },
+      {
+        "source_id": "secondary-report_1652",
+        "detail": "Featured bar substitution rate 88/1160 for ad_128."
+      },
+      {
+        "source_id": "delivery_1582",
+        "detail": "Delivery for ad_127 in scope_824 supporting spend and outcomes."
+      },
+      {
+        "source_id": "outcome-report_3329",
+        "detail": "216 retained orders with featured Creme Bar for ad_127."
+      },
+      {
+        "source_id": "secondary-report_1651",
+        "detail": "Featured bar substitution rate 27/423 for ad_127."
+      }
+    ],
+    "rationale": "Only USD 80 of the USD 160 can be used before the cutoff: ad_128 in scope_825 is confirmed, meets the 10% substitution limit at 7.59%, and is capped at USD 80 by active ad-limit_255. Although ad_127 in scope_824 is cheaper at USD 5.41 per retained featured-Creme-Bar order and also passes the secondary limit, active ad-limit_253 caps it at USD 0, and its USD 160 upcoming limit is not effective until 2026-05-11. The remaining USD 80 is therefore left unallocated."
+  }
+}
