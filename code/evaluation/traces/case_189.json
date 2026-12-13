@@ -1,0 +1,292 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "retrieved_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_189",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "outcome-report_1930",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_2516",
+    "secondary-report_2517"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03284277021884918,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.228103369474411,
+      "fund_and_test": 0.31194448471069336,
+      "test_only": 0.08608756959438324,
+      "hold_unallocated": 0.3738645911216736
+    },
+    "action_confidence": 0.3738645911216736,
+    "experiment_relevant_p": 0.0359155535697937,
+    "holdback_p": 0.9544680714607239,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03284277021884918
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.0359155535697937
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9544680714607239
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.16515278816223145,
+        "probabilities": {
+          "fund": 0.228103369474411,
+          "fund_and_test": 0.31194448471069336,
+          "test_only": 0.08608756959438324,
+          "hold_unallocated": 0.3738645911216736
+        }
+      }
+    },
+    "input_tokens": 1062
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2415 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.33
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2494 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.5
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ndecision_metrics.1.secondary.value\n  Field required [type=missing, input_value={'name': 'correct_practic....0, 'meets_limit': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.37"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_189",
+      "input_tokens": 1062,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 133.07,
+      "cost_usd": 4.9976470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_189:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2323,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 346,
+      "thinking_level": "high",
+      "latency_ms": 1927.12,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_189:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5750,
+      "cached_input_tokens": 0,
+      "output_tokens": 897,
+      "thinking_tokens": 975,
+      "thinking_level": "high",
+      "latency_ms": 16204.47,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_189:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 7736,
+      "cached_input_tokens": 0,
+      "output_tokens": 918,
+      "thinking_tokens": 169,
+      "thinking_level": "high",
+      "latency_ms": 7903.22,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 16871,
+  "total_output_tokens": 3327,
+  "total_latency_ms": 34156.15,
+  "total_cost_usd": 4.9976470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_189",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_189",
+        "detail": "Campaign case ID"
+      },
+      {
+        "source_id": "scope_415",
+        "detail": "Eligible scope (US Northeast)"
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Allocated ad"
+      },
+      {
+        "source_id": "delivery_946",
+        "detail": "Historical delivery for ad_139 in scope_415"
+      },
+      {
+        "source_id": "delivery_947",
+        "detail": "Historical delivery for ad_140 in scope_415"
+      },
+      {
+        "source_id": "outcome-report_1934",
+        "detail": "Outcomes for ad_139"
+      },
+      {
+        "source_id": "secondary-report_2516",
+        "detail": "Secondary metric for ad_139"
+      }
+    ],
+    "rationale": "Ad 140 is deferred because its practice-organization audit is pending, as per instructions. Ad 139 is the only settled, eligible alternative in the Northeast scope (scope_415) that meets the 82% audit requirement. Consequently, the entire budget is allocated to ad 139."
+  }
+}
