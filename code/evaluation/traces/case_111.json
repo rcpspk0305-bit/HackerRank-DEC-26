@@ -1,0 +1,254 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "retrieved_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_111",
+    "delivery_877",
+    "delivery_878",
+    "delivery_879",
+    "outcome-report_1773",
+    "outcome-report_1774",
+    "outcome-report_1775",
+    "outcome-report_1776",
+    "outcome-report_1777",
+    "outcome-report_1778",
+    "scope_370",
+    "scope_371",
+    "secondary-report_946",
+    "secondary-report_947",
+    "secondary-report_948"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.09389781951904297,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.22995293140411377,
+      "fund_and_test": 0.5686788558959961,
+      "test_only": 0.09688948839902878,
+      "hold_unallocated": 0.10447876155376434
+    },
+    "action_confidence": 0.5686788558959961,
+    "experiment_relevant_p": 0.07167948782444,
+    "holdback_p": 0.9159817099571228,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.09389781951904297
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.07167948782444
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9159817099571228
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.42490514119466144,
+        "probabilities": {
+          "fund": 0.22995293140411377,
+          "fund_and_test": 0.5686788558959961,
+          "test_only": 0.09688948839902878,
+          "hold_unallocated": 0.10447876155376434
+        }
+      }
+    },
+    "input_tokens": 955
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2588 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.29
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.57"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_111",
+      "input_tokens": 955,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 86.9,
+      "cost_usd": 4.494117647058823e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_111:gem_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1849,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 292,
+      "thinking_level": "high",
+      "latency_ms": 1342.47,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_111:gem_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5182,
+      "cached_input_tokens": 0,
+      "output_tokens": 926,
+      "thinking_tokens": 2190,
+      "thinking_level": "high",
+      "latency_ms": 7073.38,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7986,
+  "total_output_tokens": 3430,
+  "total_latency_ms": 8505.94,
+  "total_cost_usd": 4.494117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_111",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "spend_usd": 440.05,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 13.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 39,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "spend_usd": 440.05,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 420
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_111",
+        "detail": "Case context for campaign_30 budget allocation."
+      },
+      {
+        "source_id": "scope_370",
+        "detail": "Eligible scope in US Northeast for New Copilot app users."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant meeting secondary verification failure rate limit of 12% with 10% failure rate."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant failing secondary limit with 13% workflow verification failure rate."
+      },
+      {
+        "source_id": "delivery_878",
+        "detail": "Delivery record for ad_140 on scope_370."
+      },
+      {
+        "source_id": "secondary-report_947",
+        "detail": "Secondary metric report confirming 10% workflow verification failure rate for ad_140."
+      }
+    ],
+    "rationale": "Ad variant ad_140 earns the next $130 as it meets the secondary limit with a 10% workflow verification failure rate, whereas ad_139 exceeds the 12% limit at 13%. All $130 of the available budget is allocated to ad_140 within scope_370."
+  }
+}
