@@ -1,0 +1,310 @@
+{
+  "case_id": "case_520",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "retrieved_source_ids": [
+    "ad-limit_722",
+    "ad-limit_723",
+    "ad-limit_724",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_520",
+    "delivery_1221",
+    "delivery_1222",
+    "delivery_1223",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_2554",
+    "outcome-report_2556",
+    "outcome-report_2557",
+    "outcome-report_2558",
+    "outcome-report_2559",
+    "outcome-report_2560",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "scope_596",
+    "scope_597",
+    "secondary-report_1290",
+    "secondary-report_1291",
+    "secondary-report_1292",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.10855165123939514,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.3309980630874634,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.49928760528564453,
+      "fund_and_test": 0.3326289653778076,
+      "test_only": 0.016676442697644234,
+      "hold_unallocated": 0.15140700340270996
+    },
+    "action_confidence": 0.49928760528564453,
+    "experiment_relevant_p": 0.04486261308193207,
+    "holdback_p": 0.6831090450286865,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.10855165123939514
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04486261308193207
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6831090450286865
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.3323834737141927,
+        "probabilities": {
+          "fund": 0.49928760528564453,
+          "fund_and_test": 0.3326289653778076,
+          "test_only": 0.016676442697644234,
+          "hold_unallocated": 0.15140700340270996
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.3309980630874634
+      }
+    },
+    "input_tokens": 1734
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1079 chars",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.2
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3125 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.61
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.50"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_520",
+      "input_tokens": 1734,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 186.27,
+      "cost_usd": 8.159999999999999e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_520:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2734,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 129,
+      "thinking_level": "high",
+      "latency_ms": 1021.17,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_520:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8990,
+      "cached_input_tokens": 0,
+      "output_tokens": 1109,
+      "thinking_tokens": 4541,
+      "thinking_level": "high",
+      "latency_ms": 11856.92,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13458,
+  "total_output_tokens": 5817,
+  "total_latency_ms": 22085.35,
+  "total_cost_usd": 8.159999999999999e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_520",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "allocation_usd": 123.0
+      }
+    ],
+    "unallocated_budget_usd": 7.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 119,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 490
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 798
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_520",
+        "detail": "Case ID for Starbucks Seattle campaign evaluation."
+      },
+      {
+        "source_id": "scope_596",
+        "detail": "Eligible scope in Seattle for mobile iOS new iPhone customers."
+      },
+      {
+        "source_id": "ad-limit_724",
+        "detail": "Signed indivisible booking for ad_13 in scope_596 with $123 budget."
+      },
+      {
+        "source_id": "ad-limit_722",
+        "detail": "Signed indivisible booking for ad_12 in scope_596 with $60 budget."
+      },
+      {
+        "source_id": "delivery_1221",
+        "detail": "Historical delivery record for ad_13."
+      },
+      {
+        "source_id": "delivery_1222",
+        "detail": "Historical delivery record for ad_12."
+      },
+      {
+        "source_id": "outcome-report_2558",
+        "detail": "Confirmed first fulfilled attributed app orders for ad_13."
+      },
+      {
+        "source_id": "outcome-report_2557",
+        "detail": "Confirmed first fulfilled attributed app orders for ad_12."
+      },
+      {
+        "source_id": "secondary-report_1290",
+        "detail": "Seven-day uninstall rate report for ad_13 delivery."
+      },
+      {
+        "source_id": "secondary-report_1291",
+        "detail": "Seven-day uninstall rate report for ad_12 delivery."
+      }
+    ],
+    "rationale": "Under the max_confirmed_outcomes objective, ad_13 in scope_596 is selected because its signed indivisible block of $123 projects 13 whole outcomes (exceeding ad_12's 8 outcomes for $60), fitting within the $130 total budget. Both ads meet the secondary seven-day uninstall rate limit of 10% (7.89% and 7.14% respectively). The remaining $7.0 is left unallocated."
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "retrieved_source_ids": [
+    "ad-limit_601",
+    "ad-limit_602",
+    "ad-limit_603",
+    "ad-limit_604",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_523",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_2447",
+    "delivery_2448",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "outcome-report_5129",
+    "outcome-report_5130",
+    "outcome-report_5131",
+    "outcome-report_5132",
+    "scope_1096",
+    "scope_1242",
+    "scope_1439",
+    "scope_1440",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_2458",
+    "secondary-report_2459",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6848208904266357,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.4906569719314575,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.05947820097208023,
+      "fund_and_test": 0.37427401542663574,
+      "test_only": 0.3946702778339386,
+      "hold_unallocated": 0.1715775430202484
+    },
+    "action_confidence": 0.3946702778339386,
+    "experiment_relevant_p": 0.947674572467804,
+    "holdback_p": 0.6776257157325745,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6848208904266357
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.947674572467804
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6776257157325745
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.1928937037785848,
+        "probabilities": {
+          "fund": 0.05947820097208023,
+          "fund_and_test": 0.37427401542663574,
+          "test_only": 0.3946702778339386,
+          "hold_unallocated": 0.1715775430202484
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.4906569719314575
+      }
+    },
+    "input_tokens": 1928
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {
+        "ad_ids": [
+          "ad_85",
+          "ad_86"
+        ]
+      },
+      "ok": true,
+      "summary": "assets=2, media_calls=0",
+      "latency_ms": 0.17
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3535 chars>"
+      },
+      "ok": false,
+      "summary": "failed (2 issues)",
+      "latency_ms": 0.79
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_85",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_86",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media_type": "image",
+      "visual_summary": "A red circular plastic waist twisting disc sits on a white base. The surface of the disc is covered in small textured bumps and features two outlined foot-shaped patterns. Within these patterns, several small, round, grey magnetic points are embedded for acupressure.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "First-order offer available in the Flipkart app"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a red acupressure waist twisting disc against a white background."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_1440 is not cited in evidence_refs"
+        },
+        {
+          "code": "MISSING_LIMIT_CITATION",
+          "severity": "error",
+          "message": "Active binding limit ad-limit_603 for (ad_86, scope_1440) not cited"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_523",
+      "input_tokens": 1928,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 187.47,
+      "cost_usd": 9.072941176470589e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_523:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3107,
+      "cached_input_tokens": 0,
+      "output_tokens": 68,
+      "thinking_tokens": 359,
+      "thinking_level": "high",
+      "latency_ms": 1743.84,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_523:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 11637,
+      "cached_input_tokens": 0,
+      "output_tokens": 1194,
+      "thinking_tokens": 3086,
+      "thinking_level": "high",
+      "latency_ms": 12349.03,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_523:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 16022,
+      "cached_input_tokens": 0,
+      "output_tokens": 1275,
+      "thinking_tokens": 448,
+      "thinking_level": "high",
+      "latency_ms": 5530.12,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 32694,
+  "total_output_tokens": 6430,
+  "total_latency_ms": 29961.72,
+  "total_cost_usd": 9.072941176470589e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_523",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 140,
+          "denominator": 1757
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 770
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "Ad Copy",
+        "proposed_change": "Include specific PIN-code eligibility clarity to reduce mismatched clicks.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "Hypothesis: Stating PIN-code eligibility directly in the ad copy reduces mismatched clicks and lowers the first_order_delivery_failure_rate.",
+        "source_id": "ad_85"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original Copy",
+          "PIN-Code Specific Copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "audience"
+        ],
+        "finding": null,
+        "decision_rule": "Compare Cost Per Outcome and First Order Delivery Failure Rate between arms; proceed if PIN-Code Specific Copy shows <= 10% failure rate and improved cost-per-outcome.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 15.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_523",
+        "detail": "Campaign identification"
+      },
+      {
+        "source_id": "ad-limit_602",
+        "detail": "Binding limit for ad_85"
+      },
+      {
+        "source_id": "ad-limit_603",
+        "detail": "Binding limit for ad_86"
+      },
+      {
+        "source_id": "scope_1439",
+        "detail": "Allocated scope for ad_85"
+      },
+      {
+        "source_id": "scope_1440",
+        "detail": "Allocated scope for ad_86"
+      },
+      {
+        "source_id": "delivery_2447",
+        "detail": "Performance for ad_85"
+      },
+      {
+        "source_id": "delivery_2448",
+        "detail": "Performance for ad_86"
+      }
+    ],
+    "rationale": "Ad_85 is more efficient than ad_86, thus receiving the maximum individual spend limit of $70, with the remaining $35 of the $105 shared cap allocated to ad_86, leaving $15 for next week. We recommend testing a new ad copy that explicitly states PIN-code eligibility to evaluate if it reduces mismatched clicks and lowers the delivery failure rate."
+  }
+}
