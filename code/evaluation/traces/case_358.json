@@ -1,0 +1,341 @@
+{
+  "case_id": "case_358",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "retrieved_source_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_358",
+    "delivery_1089",
+    "delivery_1090",
+    "delivery_1091",
+    "outcome-report_2262",
+    "outcome-report_2263",
+    "outcome-report_2264",
+    "outcome-report_2265",
+    "outcome-report_2267",
+    "outcome-report_2268",
+    "scope_509",
+    "scope_510",
+    "secondary-report_2520",
+    "secondary-report_2521"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.1307685673236847,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.37177011370658875,
+      "fund_and_test": 0.4432834982872009,
+      "test_only": 0.06103643402457237,
+      "hold_unallocated": 0.12390994280576706
+    },
+    "action_confidence": 0.4432834982872009,
+    "experiment_relevant_p": 0.08300112187862396,
+    "holdback_p": 0.544135332107544,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.1307685673236847
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.08300112187862396
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.544135332107544
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.25771133104960126,
+        "probabilities": {
+          "fund": 0.37177011370658875,
+          "fund_and_test": 0.4432834982872009,
+          "test_only": 0.06103643402457237,
+          "hold_unallocated": 0.12390994280576706
+        }
+      }
+    },
+    "input_tokens": 1025
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=751 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2512 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.8
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2508 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.45
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2456 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.65
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_1 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.44"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_358",
+      "input_tokens": 1025,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.4,
+      "cost_usd": 4.823529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_358:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2284,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 407,
+      "thinking_level": "high",
+      "latency_ms": 1816.23,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_358:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5718,
+      "cached_input_tokens": 0,
+      "output_tokens": 943,
+      "thinking_tokens": 2465,
+      "thinking_level": "high",
+      "latency_ms": 7984.79,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_358:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9173,
+      "cached_input_tokens": 4066,
+      "output_tokens": 940,
+      "thinking_tokens": 145,
+      "thinking_level": "high",
+      "latency_ms": 3687.52,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_358:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 10382,
+      "cached_input_tokens": 8132,
+      "output_tokens": 922,
+      "thinking_tokens": 314,
+      "thinking_level": "high",
+      "latency_ms": 6173.42,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 28582,
+  "total_output_tokens": 6158,
+  "total_latency_ms": 27181.9,
+  "total_cost_usd": 4.823529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_358",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 78.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": false,
+          "numerator": 68,
+          "denominator": 87
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 84.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 76,
+          "denominator": 90
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "copy",
+        "proposed_change": "Extend for Northeast developer audience.",
+        "reference": "ad_140",
+        "reason": "Meets the practice workspace quality floor of 82% (actual: 84.44%).",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139",
+          "ad_140"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_id"
+        ],
+        "finding": null,
+        "decision_rule": "Practice workspace quality floor >= 82%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_358",
+        "detail": "Case ID for context."
+      },
+      {
+        "source_id": "scope_509",
+        "detail": "Northeast scope."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Qualifying ad creative."
+      },
+      {
+        "source_id": "secondary-report_2521",
+        "detail": "Secondary metric report for ad_140."
+      }
+    ],
+    "rationale": "Only creative ad_140 meets the minimum practice workspace quality floor of 82% (achieving 84.44%), whereas ad_139 falls short at 78.16%. Therefore, we extend ad_140 for the Northeast developers within the allocated budget."
+  }
+}
