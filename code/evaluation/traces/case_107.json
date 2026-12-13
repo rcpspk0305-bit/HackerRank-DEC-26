@@ -1,0 +1,335 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "retrieved_source_ids": [
+    "ab-test_107",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_107",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1201",
+    "outcome-report_1202",
+    "outcome-report_1203",
+    "outcome-report_1204",
+    "outcome-report_1205",
+    "outcome-report_1206",
+    "outcome-report_1207",
+    "outcome-report_1208",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_160",
+    "scope_161",
+    "scope_265",
+    "scope_266",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_664",
+    "secondary-report_665",
+    "secondary-report_666",
+    "secondary-report_667"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.3285563886165619,
+    "ab_isolated_p": 0.9624010324478149,
+    "peer_comparable_p": 0.43259701132774353,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.29673314094543457,
+      "fund_and_test": 0.24287118017673492,
+      "test_only": 0.29253754019737244,
+      "hold_unallocated": 0.16785821318626404
+    },
+    "action_confidence": 0.29673314094543457,
+    "experiment_relevant_p": 0.9203036427497864,
+    "holdback_p": 0.796496570110321,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.3285563886165619
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9203036427497864
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.796496570110321
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.06231085459391276,
+        "probabilities": {
+          "fund": 0.29673314094543457,
+          "fund_and_test": 0.24287118017673492,
+          "test_only": 0.29253754019737244,
+          "hold_unallocated": 0.16785821318626404
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9624010324478149
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.43259701132774353
+      }
+    },
+    "input_tokens": 1660
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4351 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.39
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_107",
+      "input_tokens": 1660,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 133.18,
+      "cost_usd": 7.811764705882353e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_107:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2300,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 148,
+      "thinking_level": "medium",
+      "latency_ms": 1196.76,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_107:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8756,
+      "cached_input_tokens": 0,
+      "output_tokens": 1467,
+      "thinking_tokens": 2861,
+      "thinking_level": "medium",
+      "latency_ms": 9428.52,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12716,
+  "total_output_tokens": 4514,
+  "total_latency_ms": 10764.61,
+  "total_cost_usd": 7.811764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_107",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 936
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_156",
+        "element": "caption",
+        "proposed_change": "Retain the winning group chat caption ('See what happens to your group chats when you switch to the Fold8.') for future California bookings.",
+        "reference": "ad_156",
+        "reason": "Achieved significantly lower cost per outcome ($3.47 vs $7.28) and higher qualifying outcomes (168 vs 80) while maintaining return rate well within the 10% limit.",
+        "source_id": "ab-test_107"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_107",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'See what happens to your group chats when you switch to the Fold8.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm arm_02 (ad_156) achieved cost_per_outcome of $3.47 with 168 qualifying outcomes and return rate of 8.55%, outperforming arm_01 (ad_41, cost_per_outcome $7.28, 80 outcomes, return rate 8.7%). Both met secondary return rate limits <= 10%.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_107",
+        "detail": "Case ID for campaign optimization."
+      },
+      {
+        "source_id": "scope_160",
+        "detail": "Eligible California mobile iOS scope for budget allocation."
+      },
+      {
+        "source_id": "ad_156",
+        "detail": "Winning ad variant ad_156 with group chat caption."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Control ad variant ad_41."
+      },
+      {
+        "source_id": "ab-test_107",
+        "detail": "Completed A/B test comparing ad_41 and ad_156."
+      },
+      {
+        "source_id": "delivery_573",
+        "detail": "Delivery data for control arm."
+      },
+      {
+        "source_id": "delivery_574",
+        "detail": "Delivery data for treatment arm."
+      },
+      {
+        "source_id": "outcome-report_1201",
+        "detail": "Outcome report for featured Fold8 orders."
+      },
+      {
+        "source_id": "secondary-report_664",
+        "detail": "Secondary return rate report."
+      }
+    ],
+    "rationale": "Ad variant ad_156 earned the next California booking by achieving a superior cost per outcome ($3.47 vs $7.28) and higher qualifying outcomes (168 vs 80) in the completed A/B test. The group-chat caption gain can be carried forward as the primary creative driver, as both arms successfully maintained return rates below the 10% limit. With no rerun required given the decisive outcome, the entire $160 budget is allocated to ad_156 in scope_160."
+  }
+}
