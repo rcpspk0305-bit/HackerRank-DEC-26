@@ -1,0 +1,308 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "retrieved_source_ids": [
+    "ad-limit_282",
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_335",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.05029527470469475,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.066525399684906,
+      "fund_and_test": 0.149422287940979,
+      "test_only": 0.4857218563556671,
+      "hold_unallocated": 0.2983304560184479
+    },
+    "action_confidence": 0.4857218563556671,
+    "experiment_relevant_p": 0.04108760878443718,
+    "holdback_p": 0.930629312992096,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.05029527470469475
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04108760878443718
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.930629312992096
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.31429580847422284,
+        "probabilities": {
+          "fund": 0.066525399684906,
+          "fund_and_test": 0.149422287940979,
+          "test_only": 0.4857218563556671,
+          "hold_unallocated": 0.2983304560184479
+        }
+      }
+    },
+    "input_tokens": 1434
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3445 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.35
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3458 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.89
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "Expecting ':' delimiter: line 109 column 30 (char 2954)"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.49"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_335",
+      "input_tokens": 1434,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 168.09,
+      "cost_usd": 6.748235294117648e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_335:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2237,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 124,
+      "thinking_level": "high",
+      "latency_ms": 993.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_335:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6000,
+      "cached_input_tokens": 0,
+      "output_tokens": 1217,
+      "thinking_tokens": 2862,
+      "thinking_level": "high",
+      "latency_ms": 9052.3,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_335:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 10137,
+      "cached_input_tokens": 4065,
+      "output_tokens": 1222,
+      "thinking_tokens": 143,
+      "thinking_level": "high",
+      "latency_ms": 3085.79,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 19808,
+  "total_output_tokens": 5590,
+  "total_latency_ms": 36355.8,
+  "total_cost_usd": 6.748235294117648e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_335",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_852"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 245
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_335",
+        "detail": "Client case and budget parameters for campaign_07."
+      },
+      {
+        "source_id": "scope_852",
+        "detail": "Mumbai service scope with zero available spend under active operations approval limit ad-limit_283."
+      },
+      {
+        "source_id": "scope_853",
+        "detail": "Delhi NCR service scope with USD 75.0 available backup capacity under active limit ad-limit_285."
+      },
+      {
+        "source_id": "ad-limit_283",
+        "detail": "Active ad limit setting max spend to USD 0 for ad_33 in scope_852."
+      },
+      {
+        "source_id": "ad-limit_285",
+        "detail": "Active ad limit setting max spend to USD 75 for ad_34 in scope_853."
+      },
+      {
+        "source_id": "delivery_1619",
+        "detail": "Historical delivery for ad_33 in scope_852 with spend USD 530.74."
+      },
+      {
+        "source_id": "delivery_1620",
+        "detail": "Historical delivery for ad_34 in scope_853 with spend USD 530.74."
+      },
+      {
+        "source_id": "outcome-report_3406",
+        "detail": "Confirmed qualifying outcomes (retained eligible stack case orders) for delivery_1619."
+      },
+      {
+        "source_id": "outcome-report_3408",
+        "detail": "Confirmed qualifying outcomes (retained eligible stack case orders) for delivery_1620."
+      },
+      {
+        "source_id": "secondary-report_1688",
+        "detail": "Confirmed secondary metric return rate for delivery_1619."
+      },
+      {
+        "source_id": "secondary-report_1689",
+        "detail": "Confirmed secondary metric return rate for delivery_1620."
+      }
+    ],
+    "rationale": "Out of the USD 150.0 total budget, USD 75.0 can be utilized in Delhi NCR (scope_853) via ad_34 under active capacity limit ad-limit_285. Mumbai (scope_852) has USD 0 available capacity due to active operations approval limit ad-limit_283. The remaining USD 75.0 remains unallocated as local capacity is constrained. Both active scopes meet the secondary return rate limit of <=10.0%."
+  }
+}
