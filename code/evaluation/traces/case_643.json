@@ -1,0 +1,524 @@
+{
+  "case_id": "case_643",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "retrieved_source_ids": [
+    "ab-test_643",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_643",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_2485",
+    "delivery_2486",
+    "delivery_2487",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "outcome-report_5205",
+    "outcome-report_5206",
+    "outcome-report_5207",
+    "outcome-report_5208",
+    "outcome-report_5209",
+    "outcome-report_5210",
+    "scope_1148",
+    "scope_1222",
+    "scope_1464",
+    "scope_1465",
+    "scope_279",
+    "scope_280",
+    "scope_281",
+    "scope_282",
+    "secondary-report_2496",
+    "secondary-report_2497",
+    "secondary-report_2498",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0282385665923357,
+    "ab_isolated_p": 0.9451891183853149,
+    "peer_comparable_p": 0.10325450450181961,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.32787635922431946,
+      "fund_and_test": 0.5023088455200195,
+      "test_only": 0.043396126478910446,
+      "hold_unallocated": 0.12641869485378265
+    },
+    "action_confidence": 0.5023088455200195,
+    "experiment_relevant_p": 0.04219119995832443,
+    "holdback_p": 0.24509912729263306,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0282385665923357
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04219119995832443
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.24509912729263306
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3364117940266927,
+        "probabilities": {
+          "fund": 0.32787635922431946,
+          "fund_and_test": 0.5023088455200195,
+          "test_only": 0.043396126478910446,
+          "hold_unallocated": 0.12641869485378265
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9451891183853149
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.10325450450181961
+      }
+    },
+    "input_tokens": 2078
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=691 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=691 chars",
+      "latency_ms": 0.18
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.64
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=691 chars",
+      "latency_ms": 0.2
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.2
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5053 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.04
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-31b, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 7.401896742s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemma-4-31b', 'location': 'global'}, 'quotaValue': '16000'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '7s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h13m22.413747343s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11602s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash-preview is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.50",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_643",
+      "input_tokens": 2078,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 307.2,
+      "cost_usd": 9.778823529411764e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_643:free_high:gemma-4-26b-a4b-it:t0",
+      "input_tokens": 2833,
+      "cached_input_tokens": 2027,
+      "output_tokens": 38,
+      "thinking_tokens": 619,
+      "thinking_level": null,
+      "latency_ms": 15063.15,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_643:free_high:gemma-4-26b-a4b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_643:free_esc:gemma-4-31b-it:t0",
+      "input_tokens": 2921,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 461,
+      "thinking_level": null,
+      "latency_ms": 27930.35,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_643:free_esc:gemma-4-31b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_643:gem_or_fallback:gemini-3.5-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.6-flash",
+      "purpose": "agent:case_643:gem_or_fallback:gemini-3.6-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3-flash-preview",
+      "purpose": "agent:case_643:gem_or_fallback:gemini-3-flash-preview:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-4-hydrogen",
+      "purpose": "agent:case_643:gem_or_fallback:gemini-4-hydrogen:t0",
+      "input_tokens": 3309,
+      "cached_input_tokens": 0,
+      "output_tokens": 45,
+      "thinking_tokens": 42,
+      "thinking_level": "high",
+      "latency_ms": 11771.47,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-4-hydrogen",
+      "purpose": "agent:case_643:gem_or_fallback:gemini-4-hydrogen:t1",
+      "input_tokens": 10865,
+      "cached_input_tokens": 0,
+      "output_tokens": 1861,
+      "thinking_tokens": 2754,
+      "thinking_level": "high",
+      "latency_ms": 19194.95,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 22006,
+  "total_output_tokens": 5858,
+  "total_latency_ms": 658920.58,
+  "total_cost_usd": 9.778823529411764e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_643",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 101
+        }
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_643",
+        "arms": [
+          "arm_01 (ad_107)",
+          "arm_02 (ad_191)"
+        ],
+        "varied": [
+          "Primary ad copy language (English vs Spanish)"
+        ],
+        "held_fixed": [
+          "Audience eligibility (US Eastern small merchants preferring Spanish)",
+          "Facebook feed placement",
+          "Delivery date (2026-10-13)",
+          "Video asset",
+          "Offer and destination",
+          "CTA label (Sign Up)",
+          "Total arm spend ($112.70 each)"
+        ],
+        "finding": "Single-variable isolated test: Spanish arm ad_191 achieved $4.03 cost per outcome (28 outcomes on $112.70) vs English arm ad_107 at $8.05 (14 outcomes on $112.70). However, ad_107 has a confirmed 0.99% (1/101) live_mode_misrouting_rate passing <= 2.0%, whereas ad_191's routing audit (secondary-report_2497, 100-checkout cohort, settles 2026-10-26) is pending with 1 misroute in 98 adjudicated and 2 unresolved (1.0% best-case, 3.0% worst-case).",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_643",
+        "detail": "Case budget $140.00 as of 2026-10-24 (decision deadline 2026-10-27), objective cost_per_outcome with live_mode_misrouting_rate <= 2.0%."
+      },
+      {
+        "source_id": "scope_1464",
+        "detail": "Eligible US Eastern Facebook feed desktop/web es-US small merchants scope with $140.00 max_spend_usd."
+      },
+      {
+        "source_id": "delivery_2485",
+        "detail": "English ad_107 delivery in scope_1464 with $112.70 historical spend."
+      },
+      {
+        "source_id": "outcome-report_5206",
+        "detail": "ad_107 recorded 14 qualifying first_completed_assigned_test_mode_checkout outcomes ($8.05 cost per outcome)."
+      },
+      {
+        "source_id": "secondary-report_2496",
+        "detail": "ad_107 confirmed live_mode_misrouting_rate of 0.99% (1/101), passing the <= 2.0% limit."
+      },
+      {
+        "source_id": "delivery_2486",
+        "detail": "Spanish ad_191 delivery in scope_1464 with $112.70 historical spend."
+      },
+      {
+        "source_id": "outcome-report_5208",
+        "detail": "ad_191 recorded 28 qualifying first_completed_assigned_test_mode_checkout outcomes ($4.03 cost per outcome)."
+      },
+      {
+        "source_id": "secondary-report_2497",
+        "detail": "ad_191 routing audit covering 100-checkout cohort is pending as of 2026-10-24 (settles 2026-10-26); 1 misroute in 98 adjudicated plus 2 unresolved yields 1.0% best-case and 3.0% worst-case."
+      },
+      {
+        "source_id": "ab-test_643",
+        "detail": "Isolated English (ad_107) vs Spanish (ad_191) copy comparison using the same video in US Eastern."
+      }
+    ],
+    "rationale": "Allocate all $140.00 to ad_107 in scope_1464 ($8.05 cost per outcome, confirmed 0.99% live_mode_misrouting_rate <= 2.0% limit) because ad_191's routing audit (secondary-report_2497, fixed 100-checkout cohort settling 2026-10-26) is pending and fails the worst-case <= 2.0% requirement today. With 1 misroute in 98 adjudicated checkouts and 2 unresolved checkouts (each adding at most 1 misroute), ad_191's best-case rate is 1.0% (1/100) and worst-case rate is 3.0% (3/100). Ad_191 can tolerate at most 1 additional misroute (total <= 2/100) to stay at or below 2.0%. Settled reconciliation of secondary-report_2497 showing <= 1 misroute among the 2 unresolved checkouts (<= 2.0% confirmed rate) would reverse today's hold and favor ad_191 at $4.03 cost per outcome."
+  }
+}

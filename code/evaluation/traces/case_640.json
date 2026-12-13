@@ -1,0 +1,459 @@
+{
+  "case_id": "case_640",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "retrieved_source_ids": [
+    "ab-test_640",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_640",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_2476",
+    "delivery_2477",
+    "delivery_2478",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "outcome-report_5187",
+    "outcome-report_5188",
+    "outcome-report_5189",
+    "outcome-report_5190",
+    "outcome-report_5191",
+    "outcome-report_5192",
+    "scope_1096",
+    "scope_1242",
+    "scope_1458",
+    "scope_1459",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_2487",
+    "secondary-report_2488",
+    "secondary-report_2489",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.33807373046875,
+    "ab_isolated_p": 0.9772953987121582,
+    "peer_comparable_p": 0.2711822986602783,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.21080070734024048,
+      "fund_and_test": 0.6378227472305298,
+      "test_only": 0.08437406271696091,
+      "hold_unallocated": 0.06700251251459122
+    },
+    "action_confidence": 0.6378227472305298,
+    "experiment_relevant_p": 0.9199066162109375,
+    "holdback_p": 0.5439867973327637,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.33807373046875
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9199066162109375
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5439867973327637
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.517096996307373,
+        "probabilities": {
+          "fund": 0.21080070734024048,
+          "fund_and_test": 0.6378227472305298,
+          "test_only": 0.08437406271696091,
+          "hold_unallocated": 0.06700251251459122
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9772953987121582
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.2711822986602783
+      }
+    },
+    "input_tokens": 2040
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.18
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3404 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.59
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h25m38.788119717s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12338s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.64",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_640",
+      "input_tokens": 2040,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 297.16,
+      "cost_usd": 9.6e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_640:free_high:gemma-4-26b-a4b-it:t0",
+      "input_tokens": 2700,
+      "cached_input_tokens": 0,
+      "output_tokens": 10,
+      "thinking_tokens": 175,
+      "thinking_level": null,
+      "latency_ms": 4785.98,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_640:free_high:gemma-4-26b-a4b-it:t1",
+      "input_tokens": 3416,
+      "cached_input_tokens": 2132,
+      "output_tokens": 12,
+      "thinking_tokens": 45,
+      "thinking_level": null,
+      "latency_ms": 2054.01,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_640:free_high:gemma-4-26b-a4b-it:t2",
+      "input_tokens": 7091,
+      "cached_input_tokens": 2098,
+      "output_tokens": 16,
+      "thinking_tokens": 468,
+      "thinking_level": null,
+      "latency_ms": 11514.3,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_640:free_high:gemma-4-26b-a4b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_640:free_esc:gemini-3.8-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_640:gem_or_fallback:gemini-3.5-flash:t0",
+      "input_tokens": 3151,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 55,
+      "thinking_level": "high",
+      "latency_ms": 1314.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_640:gem_or_fallback:gemini-3.5-flash:t1",
+      "input_tokens": 11108,
+      "cached_input_tokens": 0,
+      "output_tokens": 1080,
+      "thinking_tokens": 3657,
+      "thinking_level": "high",
+      "latency_ms": 18546.83,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 29506,
+  "total_output_tokens": 5556,
+  "total_latency_ms": 236873.72,
+  "total_cost_usd": 9.6e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_640",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 847
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_189",
+        "element": "ad_copy_language",
+        "proposed_change": "Use localized Telugu ad copy for Flipkart's Hyderabad campaigns targeting Telugu-preferred shoppers.",
+        "reference": "ad_85",
+        "reason": "Translating caption into Telugu doubled qualifying first app orders from 98 to 196 while cutting cost per outcome from $7.21 to $3.61.",
+        "source_id": "ab-test_640"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_640",
+        "arms": [
+          "ad_85",
+          "ad_189"
+        ],
+        "varied": [
+          "ad_copy_language"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "cta"
+        ],
+        "finding": "The Telugu treatment (ad_189) achieved 196 qualifying first app orders at $3.61 per outcome compared to 98 outcomes at $7.21 for the English control (ad_85), with both maintaining a 9.09% delivery failure rate below the 10% limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_640",
+        "detail": "Campaign brief and budget of USD 120."
+      },
+      {
+        "source_id": "scope_1458",
+        "detail": "Target scope in Hyderabad on Instagram feed for Telugu-preferred mobile iOS users."
+      },
+      {
+        "source_id": "ab-test_640",
+        "detail": "Completed A/B test isolating Telugu language copy vs English control."
+      },
+      {
+        "source_id": "delivery_2477",
+        "detail": "Delivery record for ad_189 in scope_1458 with $706.79 spend."
+      },
+      {
+        "source_id": "delivery_2476",
+        "detail": "Delivery record for ad_85 in scope_1458 with $706.79 spend."
+      },
+      {
+        "source_id": "outcome-report_5190",
+        "detail": "Confirmed 196 qualifying outcomes for ad_189."
+      },
+      {
+        "source_id": "outcome-report_5188",
+        "detail": "Confirmed 98 qualifying outcomes for ad_85."
+      },
+      {
+        "source_id": "secondary-report_2488",
+        "detail": "Secondary metric report for ad_189 showing 77/847 (9.09%) delivery failure rate."
+      },
+      {
+        "source_id": "secondary-report_2487",
+        "detail": "Secondary metric report for ad_85 showing 60/660 (9.09%) delivery failure rate."
+      }
+    ],
+    "rationale": "The Telugu ad translation (ad_189) significantly outperformed the English control (ad_85) in Hyderabad, generating 196 qualifying first app orders at $3.61 per outcome compared to 98 orders at $7.21 per outcome for ad_85, while both met the secondary delivery failure rate cap of 9.09% (<=10%). Because language was the only variable changed in isolated test ab-test_640, the team can credit the 50% reduction in cost per outcome directly to the Telugu translation. The entire $120 budget is allocated to ad_189 in scope_1458."
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "retrieved_source_ids": [
+    "ab-test_639",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_639",
+    "delivery_2472",
+    "delivery_2473",
+    "delivery_2474",
+    "delivery_2475",
+    "outcome-report_5179",
+    "outcome-report_5180",
+    "outcome-report_5181",
+    "outcome-report_5182",
+    "outcome-report_5183",
+    "outcome-report_5184",
+    "outcome-report_5185",
+    "outcome-report_5186",
+    "scope_1455",
+    "scope_1456",
+    "scope_1457",
+    "secondary-report_2483",
+    "secondary-report_2484",
+    "secondary-report_2485",
+    "secondary-report_2486"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8045943379402161,
+    "ab_isolated_p": 0.9733009934425354,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.16189615428447723,
+      "fund_and_test": 0.517408013343811,
+      "test_only": 0.25965648889541626,
+      "hold_unallocated": 0.06103930249810219
+    },
+    "action_confidence": 0.517408013343811,
+    "experiment_relevant_p": 0.611099123954773,
+    "holdback_p": 0.42143088579177856,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8045943379402161
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.611099123954773
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.42143088579177856
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.35654401779174805,
+        "probabilities": {
+          "fund": 0.16189615428447723,
+          "fund_and_test": 0.517408013343811,
+          "test_only": 0.25965648889541626,
+          "hold_unallocated": 0.06103930249810219
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9733009934425354
+      }
+    },
+    "input_tokens": 1492
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.36
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.45
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 1.57
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4206 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 2.73
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_167",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_188",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_72",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "media_type": "image",
+      "visual_summary": "An advertisement for an Amul Parlour featuring a red storefront kiosk with the Amul logo at the top and the Amul girl mascot standing on the roof. Two staff members in red shirts are visible inside the store behind a counter. Shelves stocked with Amul products are visible in the background. Above the kiosk, the text 'ALL OF AMUL. ALL IN ONE PLACE.' is displayed against a light blue background with clouds. Below the kiosk, a location pin icon sits above text announcing the new parlour opening location, followed by a red-dotted pattern at the bottom.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ALL OF AMUL.",
+        "ALL IN ONE PLACE.",
+        "Amul",
+        "Amul Milk",
+        "Amul Milk",
+        "AMUL PARLOUR NOW OPEN AT",
+        "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+      ],
+      "offers_and_claims": [
+        "ALL OF AMUL. ALL IN ONE PLACE."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_73",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "media_type": "image",
+      "visual_summary": "An advertisement for an Amul Parlour featuring a red storefront kiosk with the Amul logo at the top and the Amul girl mascot standing on the roof. Two staff members in red shirts are visible inside the store behind a counter. Shelves stocked with Amul products are visible in the background. Above the kiosk, the text 'ALL OF AMUL. ALL IN ONE PLACE.' is displayed against a light blue background with clouds. Below the kiosk, a location pin icon sits above text announcing the new parlour opening location, followed by a red-dotted pattern at the bottom.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ALL OF AMUL.",
+        "ALL IN ONE PLACE.",
+        "Amul",
+        "Amul Milk",
+        "Amul Milk",
+        "AMUL PARLOUR NOW OPEN AT",
+        "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+      ],
+      "offers_and_claims": [
+        "ALL OF AMUL. ALL IN ONE PLACE."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_74",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image",
+      "visual_summary": "An Amul ice cream parlour advertisement featuring the exterior shopfront with interior seating visible through large glass windows. The branding includes the Amul logo in English and Hindi, along with promotional text and an address at the bottom against a blue background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Amul",
+        "Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk, Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "offers_and_claims": [
+        "Real Milk. Real Ice Cream."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-26b, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 21.143990574s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemma-4-26b', 'location': 'global'}, 'quotaValue': '16000'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_639",
+      "input_tokens": 1492,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 185.19,
+      "cost_usd": 7.021176470588234e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_639:free_high:gemma-4-26b-a4b-it:t0",
+      "input_tokens": 3071,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 366,
+      "thinking_level": null,
+      "latency_ms": 9755.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-26b-a4b-it",
+      "purpose": "agent:case_639:free_high:gemma-4-26b-a4b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_639:free_esc:gemma-4-31b-it:t0",
+      "input_tokens": 3530,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 588,
+      "thinking_level": null,
+      "latency_ms": 45096.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemma-4-31b-it",
+      "purpose": "agent:case_639:free_esc:gemma-4-31b-it:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_639:gem_or_fallback:gemini-3.5-flash:t0",
+      "input_tokens": 3166,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 23,
+      "thinking_level": "high",
+      "latency_ms": 6290.55,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_639:gem_or_fallback:gemini-3.5-flash:t1",
+      "input_tokens": 9667,
+      "cached_input_tokens": 7635,
+      "output_tokens": 1410,
+      "thinking_tokens": 3562,
+      "thinking_level": "high",
+      "latency_ms": 86730.29,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 20926,
+  "total_output_tokens": 6071,
+  "total_latency_ms": 656210.53,
+  "total_cost_usd": 7.021176470588234e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_639",
+    "allocations": [],
+    "unallocated_budget_usd": 150.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "visual_text",
+        "proposed_change": "Update the storefront image on-screen address to display the Panchvati, Nashik location or remove the conflicting address.",
+        "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136",
+        "reason": "The storefront image displays an incorrect Sambhajinagar address, violating the account production rule that rollout creatives must show the correct location or no other store address.",
+        "source_id": "ad_188"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "ad_71",
+          "ad_188"
+        ],
+        "varied": [
+          "primary_ad_copy_language"
+        ],
+        "held_fixed": [
+          "media_asset",
+          "audience_eligibility",
+          "platform_and_placement",
+          "delivery_dates",
+          "cta_label"
+        ],
+        "finding": "Historical test ab-test_639 isolated primary ad copy language (English vs Marathi). Marathi copy (ad_188) achieved $4.28 cost per verified purchase vs $7.23 for English copy (ad_71), with both arms meeting the <=10% invalid campaign code rate limit.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_639",
+        "detail": "Campaign request budget of $150.0 for Panchvati, Nashik parlour rollout decision."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible scope for Nashik shoppers on Facebook feed."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "Marathi ad variant with confirmed $4.28 cost_per_outcome but using asset media/amul/nashik-scooping-parlour-1931441694681199.jpg which displays a Sambhajinagar address."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "English ad variant with confirmed $7.23 cost_per_outcome using asset displaying Sambhajinagar address."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "Analyzed A/B test isolating primary ad copy language between ad_71 and ad_188."
+      }
+    ],
+    "rationale": "No ads can go live because the storefront image (media/amul/nashik-scooping-parlour-1931441694681199.jpg) displays a Sambhajinagar address ('PLOT NO.-29... SAMBHAJINAGAR'), violating the account production rule that requires rollout ads for Panchvati, Nashik to display either the correct location or no other store address. Since production is locked and no alternate artwork, cropping, or text-only version is approved before the deadline, all $150.0 remains unallocated. Historical test ab-test_639 isolated primary ad copy language (English ad_71 vs Marathi ad_188), where Marathi achieved a lower cost per verified purchase ($4.28 vs $7.23)."
+  }
+}
