@@ -1,0 +1,259 @@
+{
+  "case_id": "case_408",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "retrieved_source_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "case_408",
+    "delivery_1130",
+    "delivery_1131",
+    "delivery_1132",
+    "outcome-report_2355",
+    "outcome-report_2356",
+    "outcome-report_2357",
+    "outcome-report_2358",
+    "outcome-report_2359",
+    "outcome-report_2360",
+    "scope_536",
+    "scope_537",
+    "secondary-report_1199",
+    "secondary-report_1200",
+    "secondary-report_1201"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.08514004200696945,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.33251988887786865,
+      "fund_and_test": 0.6122886538505554,
+      "test_only": 0.02374209463596344,
+      "hold_unallocated": 0.0314493253827095
+    },
+    "action_confidence": 0.6122886538505554,
+    "experiment_relevant_p": 0.19061453640460968,
+    "holdback_p": 0.18458257615566254,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.08514004200696945
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.19061453640460968
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.18458257615566254
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.4830515384674072,
+        "probabilities": {
+          "fund": 0.33251988887786865,
+          "fund_and_test": 0.6122886538505554,
+          "test_only": 0.02374209463596344,
+          "hold_unallocated": 0.0314493253827095
+        }
+      }
+    },
+    "input_tokens": 975
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=659 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<1767 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.5
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.61"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_408",
+      "input_tokens": 975,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.7,
+      "cost_usd": 4.588235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_408:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2255,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 148,
+      "thinking_level": "high",
+      "latency_ms": 3940.13,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_408:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5463,
+      "cached_input_tokens": 0,
+      "output_tokens": 648,
+      "thinking_tokens": 2445,
+      "thinking_level": "high",
+      "latency_ms": 6148.23,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8693,
+  "total_output_tokens": 3263,
+  "total_latency_ms": 25407.65,
+  "total_cost_usd": 4.588235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_408",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "spend_usd": 518.4,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 66,
+          "denominator": 600
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "spend_usd": 518.4,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_408",
+        "detail": "Campaign case ID"
+      },
+      {
+        "source_id": "scope_536",
+        "detail": "Eligible scope for Northeast US"
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Qualified creative ad_114"
+      },
+      {
+        "source_id": "delivery_1131",
+        "detail": "Historical delivery for ad_114"
+      },
+      {
+        "source_id": "secondary-report_1200",
+        "detail": "Secondary metric report for ad_114"
+      },
+      {
+        "source_id": "outcome-report_2358",
+        "detail": "Outcome report for ad_114"
+      }
+    ],
+    "rationale": "Ad 114 is the only option that meets the post-publish verification failure rate limit of 10%, with a verified rate of 8%. Ad 113 exceeds this limit with an 11% failure rate. Therefore, the entire $145 budget is allocated to Ad 114."
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "case_id": "case_406",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "retrieved_source_ids": [
+    "ad-limit_108",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "case_406",
+    "delivery_1127",
+    "delivery_1128",
+    "delivery_1129",
+    "outcome-report_2347",
+    "outcome-report_2348",
+    "outcome-report_2349",
+    "outcome-report_2350",
+    "outcome-report_2352",
+    "outcome-report_2353",
+    "outcome-report_2354",
+    "scope_534",
+    "scope_535",
+    "secondary-report_1196",
+    "secondary-report_1197",
+    "secondary-report_1198"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.2054269015789032,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.05927090719342232,
+      "fund_and_test": 0.1639871746301651,
+      "test_only": 0.4487217366695404,
+      "hold_unallocated": 0.3280201852321625
+    },
+    "action_confidence": 0.4487217366695404,
+    "experiment_relevant_p": 0.7951713800430298,
+    "holdback_p": 0.8749404549598694,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.2054269015789032
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7951713800430298
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8749404549598694
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.2649623155593872,
+        "probabilities": {
+          "fund": 0.05927090719342232,
+          "fund_and_test": 0.1639871746301651,
+          "test_only": 0.4487217366695404,
+          "hold_unallocated": 0.3280201852321625
+        }
+      }
+    },
+    "input_tokens": 1061
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=659 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2467 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.74
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2016 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.49
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "PENDING_TEST_CONDITION_NOT_MET",
+          "severity": "error",
+          "message": "ad_113 has primary.status='pending' (unsettled), not a settled count of zero; do not recommend a follow-up creative test."
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_406",
+      "input_tokens": 1061,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 141.52,
+      "cost_usd": 4.9929411764705885e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_406:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2684,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 28500.52,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_406:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6142,
+      "cached_input_tokens": 0,
+      "output_tokens": 869,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 2456.25,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_406:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 7088,
+      "cached_input_tokens": 4051,
+      "output_tokens": 718,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 2100.03,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 16975,
+  "total_output_tokens": 1625,
+  "total_latency_ms": 55526.27,
+  "total_cost_usd": 4.9929411764705885e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_406",
+    "allocations": [],
+    "unallocated_budget_usd": 145.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 352.45,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 459
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 418.5,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 321
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_406",
+        "detail": "Case ID for the request"
+      },
+      {
+        "source_id": "scope_534",
+        "detail": "Eligible scope in Northeast US on mobile"
+      },
+      {
+        "source_id": "ad-limit_108",
+        "detail": "Active spending limit on ad_114"
+      },
+      {
+        "source_id": "outcome-report_2350",
+        "detail": "Status pending for ad_113 outcomes"
+      },
+      {
+        "source_id": "secondary-report_1196",
+        "detail": "Confirmed secondary metric for ad_113"
+      },
+      {
+        "source_id": "outcome-report_2349",
+        "detail": "Confirmed outcomes for ad_114"
+      },
+      {
+        "source_id": "secondary-report_1197",
+        "detail": "Confirmed secondary metric for ad_114"
+      }
+    ],
+    "rationale": "Ad 113 outcomes are currently unsettled (pending), so we cannot determine performance and should not recommend a follow-up test per account notes. Ad 114 is performing within limits, but no additional budget is allocated due to pending status for the primary ad in this scope."
+  }
+}
