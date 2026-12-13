@@ -1,0 +1,544 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "retrieved_source_ids": [
+    "ab-test_337",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_337",
+    "delivery_549",
+    "delivery_550",
+    "delivery_551",
+    "outcome-report_1153",
+    "outcome-report_1154",
+    "outcome-report_1155",
+    "outcome-report_1156",
+    "outcome-report_1157",
+    "outcome-report_1158",
+    "scope_144",
+    "scope_145",
+    "secondary-report_639",
+    "secondary-report_640",
+    "secondary-report_641"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8259289264678955,
+    "ab_isolated_p": 0.8762004971504211,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.22189779579639435,
+      "fund_and_test": 0.4862935245037079,
+      "test_only": 0.1288859248161316,
+      "hold_unallocated": 0.1629227250814438
+    },
+    "action_confidence": 0.4862935245037079,
+    "experiment_relevant_p": 0.8688320517539978,
+    "holdback_p": 0.8315196633338928,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8259289264678955
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8688320517539978
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8315196633338928
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.31505803267161053,
+        "probabilities": {
+          "fund": 0.22189779579639435,
+          "fund_and_test": 0.4862935245037079,
+          "test_only": 0.1288859248161316,
+          "hold_unallocated": 0.1629227250814438
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.8762004971504211
+      }
+    },
+    "input_tokens": 1404
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1004 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.73
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4416 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.48
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_149",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image",
+      "visual_summary": "Static promotional graphic with a white-to-peach gradient background and no people. Top-left Postman logo with an orange circle icon beside POSTMAN text. Large bold headline on the upper left, supporting text below it, and an orange button at the lower left. On the right side, one ebook/guide cover mockup showing a small Postman logo, title text, and illustrations including a bank building icon, an orange hexagon with a blue checkmark, a dollar coin, a bar chart, and a central Postman icon on a platform with tools.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint."
+      ],
+      "cta_details": "Orange button with text 'Read the guide' at lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Postman branding, headline 'A faster way to tame API sprawl.', supporting text, 'Read the guide' button, and a guide cover mockup titled 'API Platform Engineering: From API Sprawl to Governed by Default' with related illustrations on a peach gradient background."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_150",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image",
+      "visual_summary": "Static promotional graphic with a white-to-peach gradient background and no people. Top-left Postman logo with an orange circle icon beside POSTMAN text. Large bold headline on the upper left, supporting text below it, and an orange button at the lower left. On the right side, one ebook/guide cover mockup showing a small Postman logo, title text, and illustrations including a bank building icon, an orange hexagon with a blue checkmark, a dollar coin, a bar chart, and a central Postman icon on a platform with tools.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint."
+      ],
+      "cta_details": "Orange button with text 'Read the guide' at lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Postman branding, headline 'A faster way to tame API sprawl.', supporting text, 'Read the guide' button, and a guide cover mockup titled 'API Platform Engineering: From API Sprawl to Governed by Default' with related illustrations on a peach gradient background."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_210",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a white-to-peach/pink gradient background with no people. Top-left shows the orange Postman logo and POSTMAN wordmark. Large bold black headline occupies the upper left, smaller black subtext below it on the left, and an orange rectangular button beneath that. On the right is a single guide/document mockup with a thin black border and peach gradient, containing the Postman logo, orange and black title text, and illustrations of two browser windows (a bank building on the left and an orange hexagon with a blue checkmark on the right), a gold dollar coin, a yellow bar chart icon, and a central orange Postman icon connected by lines.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "Platform Engineering for Financial Services:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl"
+      ],
+      "cta_details": "Orange button labeled \"Read the guide\" in the lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displayed throughout: Postman branding, headline \"A faster way to tame API sprawl.\", subtext about platform engineering tips, \"Read the guide\" button, and guide cover illustration on the right; no movement or audio"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_211",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image",
+      "visual_summary": "Static promotional graphic with a white-to-peach gradient background and no people. Top-left Postman logo with an orange circle icon beside POSTMAN text. Large bold headline on the upper left, supporting text below it, and an orange button at the lower left. On the right side, one ebook/guide cover mockup showing a small Postman logo, title text, and illustrations including a bank building icon, an orange hexagon with a blue checkmark, a dollar coin, a bar chart, and a central Postman icon on a platform with tools.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint."
+      ],
+      "cta_details": "Orange button with text 'Read the guide' at lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Postman branding, headline 'A faster way to tame API sprawl.', supporting text, 'Read the guide' button, and a guide cover mockup titled 'API Platform Engineering: From API Sprawl to Governed by Default' with related illustrations on a peach gradient background."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_24",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image",
+      "visual_summary": "Static promotional graphic with a white-to-peach gradient background and no people. Top-left Postman logo with an orange circle icon beside POSTMAN text. Large bold headline on the upper left, supporting text below it, and an orange button at the lower left. On the right side, one ebook/guide cover mockup showing a small Postman logo, title text, and illustrations including a bank building icon, an orange hexagon with a blue checkmark, a dollar coin, a bar chart, and a central Postman icon on a platform with tools.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint."
+      ],
+      "cta_details": "Orange button with text 'Read the guide' at lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Postman branding, headline 'A faster way to tame API sprawl.', supporting text, 'Read the guide' button, and a guide cover mockup titled 'API Platform Engineering: From API Sprawl to Governed by Default' with related illustrations on a peach gradient background."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_25",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a white-to-peach/pink gradient background with no people. Top-left shows the orange Postman logo and POSTMAN wordmark. Large bold black headline occupies the upper left, smaller black subtext below it on the left, and an orange rectangular button beneath that. On the right is a single guide/document mockup with a thin black border and peach gradient, containing the Postman logo, orange and black title text, and illustrations of two browser windows (a bank building on the left and an orange hexagon with a blue checkmark on the right), a gold dollar coin, a yellow bar chart icon, and a central orange Postman icon connected by lines.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "Platform Engineering for Financial Services:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl"
+      ],
+      "cta_details": "Orange button labeled \"Read the guide\" in the lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displayed throughout: Postman branding, headline \"A faster way to tame API sprawl.\", subtext about platform engineering tips, \"Read the guide\" button, and guide cover illustration on the right; no movement or audio"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_26",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a white-to-peach/pink gradient background with no people. Top-left shows the orange Postman logo and POSTMAN wordmark. Large bold black headline occupies the upper left, smaller black subtext below it on the left, and an orange rectangular button beneath that. On the right is a single guide/document mockup with a thin black border and peach gradient, containing the Postman logo, orange and black title text, and illustrations of two browser windows (a bank building on the left and an orange hexagon with a blue checkmark on the right), a gold dollar coin, a yellow bar chart icon, and a central orange Postman icon connected by lines.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "Platform Engineering for Financial Services:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl"
+      ],
+      "cta_details": "Orange button labeled \"Read the guide\" in the lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displayed throughout: Postman branding, headline \"A faster way to tame API sprawl.\", subtext about platform engineering tips, \"Read the guide\" button, and guide cover illustration on the right; no movement or audio"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_27",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image",
+      "visual_summary": "Static promotional graphic with a white-to-peach gradient background and no people. Top-left Postman logo with an orange circle icon beside POSTMAN text. Large bold headline on the upper left, supporting text below it, and an orange button at the lower left. On the right side, one ebook/guide cover mockup showing a small Postman logo, title text, and illustrations including a bank building icon, an orange hexagon with a blue checkmark, a dollar coin, a bar chart, and a central Postman icon on a platform with tools.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering:",
+        "From API Sprawl to Governed by Default"
+      ],
+      "offers_and_claims": [
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint."
+      ],
+      "cta_details": "Orange button with text 'Read the guide' at lower left",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Postman branding, headline 'A faster way to tame API sprawl.', supporting text, 'Read the guide' button, and a guide cover mockup titled 'API Platform Engineering: From API Sprawl to Governed by Default' with related illustrations on a peach gradient background."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.49"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_337",
+      "input_tokens": 1404,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 147.17,
+      "cost_usd": 6.607058823529412e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_337:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2990,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 106,
+      "thinking_level": "high",
+      "latency_ms": 974.64,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_337:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10649,
+      "cached_input_tokens": 0,
+      "output_tokens": 1458,
+      "thinking_tokens": 3016,
+      "thinking_level": "high",
+      "latency_ms": 9776.77,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 15043,
+  "total_output_tokens": 4630,
+  "total_latency_ms": 22811.32,
+  "total_cost_usd": 6.607058823529412e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_337",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 620
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line: added 'Find out who owns each API before your next platform review.'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_149) with the added opening line achieved a lower cost per unique confirmed guide download ($3.37 vs $7.30) with 156 qualifying outcomes and a compliant failed guide delivery rate of 7.26%, compared to Arm A (ad_24) with 72 qualifying outcomes and 7.45% failed delivery rate.",
+        "decision_rule": "lowest cost per unique confirmed guide download while meeting failed guide delivery rate <= 8.0%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_337",
+        "detail": "Case ID for campaign_05 evaluation."
+      },
+      {
+        "source_id": "scope_144",
+        "detail": "Eligible US mobile LinkedIn feed scope for platform engineering leads."
+      },
+      {
+        "source_id": "ab-test_337",
+        "detail": "Completed A/B comparison isolating the creative edit between ad_24 and ad_149."
+      },
+      {
+        "source_id": "ad_149",
+        "detail": "Winning creative variant with added opening line."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Control creative variant."
+      },
+      {
+        "source_id": "delivery_550",
+        "detail": "Historical delivery report for ad_149 in scope_144."
+      },
+      {
+        "source_id": "delivery_549",
+        "detail": "Historical delivery report for ad_24 in scope_144."
+      },
+      {
+        "source_id": "outcome-report_1156",
+        "detail": "Confirmed outcomes report for ad_149."
+      },
+      {
+        "source_id": "outcome-report_1154",
+        "detail": "Confirmed outcomes report for ad_24."
+      },
+      {
+        "source_id": "secondary-report_640",
+        "detail": "Failed guide delivery rate report for ad_149."
+      },
+      {
+        "source_id": "secondary-report_639",
+        "detail": "Failed guide delivery rate report for ad_24."
+      }
+    ],
+    "rationale": "We can claim that adding the opening line 'Find out who owns each API before your next platform review.' to ad_149 reduced the cost per unique confirmed guide download to $3.37 (156 qualifying outcomes) compared to $7.30 for control ad_24, while maintaining a compliant failed guide delivery rate of 7.26%. We allocate today's entire $140 budget to winning variant ad_149 on mobile devices in the US (scope_144). This creative edit can be repeated across similar platform engineering audiences and placements sharing the same US iOS mobile LinkedIn feed targeting."
+  }
+}
