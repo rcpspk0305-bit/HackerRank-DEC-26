@@ -1,0 +1,454 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "retrieved_source_ids": [
+    "ab-test_438",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_438",
+    "delivery_602",
+    "delivery_603",
+    "delivery_604",
+    "outcome-report_1259",
+    "outcome-report_1260",
+    "outcome-report_1261",
+    "outcome-report_1262",
+    "outcome-report_1263",
+    "outcome-report_1264",
+    "scope_179",
+    "scope_180",
+    "secondary-report_694",
+    "secondary-report_695",
+    "secondary-report_696"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8898074626922607,
+    "ab_isolated_p": 0.4976330101490021,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.12001869082450867,
+      "fund_and_test": 0.2031719982624054,
+      "test_only": 0.45577970147132874,
+      "hold_unallocated": 0.2210296094417572
+    },
+    "action_confidence": 0.45577970147132874,
+    "experiment_relevant_p": 0.9344092011451721,
+    "holdback_p": 0.5729654431343079,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8898074626922607
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9344092011451721
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5729654431343079
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.274372935295105,
+        "probabilities": {
+          "fund": 0.12001869082450867,
+          "fund_and_test": 0.2031719982624054,
+          "test_only": 0.45577970147132874,
+          "hold_unallocated": 0.2210296094417572
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.4976330101490021
+      }
+    },
+    "input_tokens": 1326
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 0.21
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5359 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.83
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_162",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_163",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_58",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_59",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_60",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_61",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    },
+    {
+      "ad_id": "ad_62",
+      "media_path": "",
+      "media_type": "text_only",
+      "visual_summary": "Text-only ad (no attached image or video).",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Schedule a test post",
+      "timestamped_events": [],
+      "model": "none"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.46"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_438",
+      "input_tokens": 1326,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 172.46,
+      "cost_usd": 6.24e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_438:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2996,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 205,
+      "thinking_level": "high",
+      "latency_ms": 1346.52,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_438:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7741,
+      "cached_input_tokens": 0,
+      "output_tokens": 1773,
+      "thinking_tokens": 5327,
+      "thinking_level": "high",
+      "latency_ms": 16482.45,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12063,
+  "total_output_tokens": 7355,
+  "total_latency_ms": 33940.67,
+  "total_cost_usd": 6.24e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_438",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_163",
+        "element": "Opening copy line and CTA button",
+        "proposed_change": "Isolate the two changes: test opening copy line ('Open the preview...') separately from CTA ('Learn More') to determine true performance driver.",
+        "reference": "ad_163 vs ad_58 in ab-test_438",
+        "reason": "Past test varied both opening copy and CTA simultaneously, confounding the attribution of a single creative edit.",
+        "source_id": "ab-test_438"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening copy line",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_163) achieved a lower cost per outcome ($3.83 vs $8.30) and lower failure rate (10.81% vs 11.24%) than Arm A (ad_58). However, because two elements varied simultaneously, we cannot claim a single creative edit drove the improvement.",
+        "decision_rule": "Choose ad variant with lower cost per outcome meeting secondary failure rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_control",
+          "arm_copy_only",
+          "arm_cta_only"
+        ],
+        "varied": [
+          "Opening copy line",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy"
+        ],
+        "finding": null,
+        "decision_rule": "Select the variant with lowest cost per outcome meeting two-channel publication failure rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_438",
+        "detail": "Case parameters and objective"
+      },
+      {
+        "source_id": "scope_179",
+        "detail": "Eligible US Eastern desktop scope"
+      },
+      {
+        "source_id": "scope_180",
+        "detail": "Ineligible US Pacific desktop scope"
+      },
+      {
+        "source_id": "ad_163",
+        "detail": "Top performing ad variant allocated full budget"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Control ad variant"
+      },
+      {
+        "source_id": "ab-test_438",
+        "detail": "Completed A/B test comparing ad_58 and ad_163"
+      },
+      {
+        "source_id": "delivery_602",
+        "detail": "Delivery report for ad_58"
+      },
+      {
+        "source_id": "delivery_603",
+        "detail": "Delivery report for ad_163"
+      },
+      {
+        "source_id": "outcome-report_1260",
+        "detail": "Qualifying outcomes for ad_58"
+      },
+      {
+        "source_id": "outcome-report_1262",
+        "detail": "Qualifying outcomes for ad_163"
+      },
+      {
+        "source_id": "secondary-report_694",
+        "detail": "Secondary metric report for ad_58"
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "Secondary metric report for ad_163"
+      }
+    ],
+    "rationale": "We can claim that updating ad copy and CTA (ad_163) substantially improved performance, lowering cost per outcome from $8.30 to $3.83 while keeping failure rate at 10.81%. However, we cannot claim a single creative edit drove the improvement because the A/B test varied both the opening copy line and CTA simultaneously. We can repeat this allocation in eligible US Eastern desktop workspaces (scope_179), but cannot repeat it in US Pacific (scope_180) due to lack of eligibility."
+  }
+}
