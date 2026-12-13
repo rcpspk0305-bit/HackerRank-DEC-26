@@ -1,0 +1,600 @@
+{
+  "case_id": "case_366",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "retrieved_source_ids": [
+    "ad-limit_106",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_366",
+    "delivery_1101",
+    "delivery_1102",
+    "delivery_1103",
+    "outcome-report_2288",
+    "outcome-report_2289",
+    "outcome-report_2290",
+    "outcome-report_2291",
+    "outcome-report_2293",
+    "outcome-report_2294",
+    "outcome-report_2295",
+    "scope_517",
+    "scope_518",
+    "secondary-report_1170",
+    "secondary-report_1171",
+    "secondary-report_1172"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.35043179988861084,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.0313129685819149,
+      "fund_and_test": 0.07030369341373444,
+      "test_only": 0.30703237652778625,
+      "hold_unallocated": 0.5913509726524353
+    },
+    "action_confidence": 0.5913509726524353,
+    "experiment_relevant_p": 0.7280510067939758,
+    "holdback_p": 0.9414618611335754,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.35043179988861084
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7280510067939758
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9414618611335754
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.45513463020324707,
+        "probabilities": {
+          "fund": 0.0313129685819149,
+          "fund_and_test": 0.07030369341373444,
+          "test_only": 0.30703237652778625,
+          "hold_unallocated": 0.5913509726524353
+        }
+      }
+    },
+    "input_tokens": 1135
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1080 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.9
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3392 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.04
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_151",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media_type": "image",
+      "visual_summary": "A vertical blue promotional banner for AT&T featuring four people holding colorful smartphones (yellow, white, orange, and turquoise). At the top is the AT&T logo and text promoting an unlimited plan starting at $25 per month per line for four lines, with legal disclaimer text below.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_152",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media_type": "image",
+      "visual_summary": "A vertical blue promotional banner for AT&T featuring four people holding colorful smartphones (yellow, white, orange, and turquoise). At the top is the AT&T logo and text promoting an unlimited plan starting at $25 per month per line for four lines, with legal disclaimer text below.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_196",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "media_type": "video",
+      "visual_summary": "A blue AT&T branded promotional video displaying colorful smartphones held by various hands, transitioning to text overlays detailing plan pricing and terms.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Same phones. New plan.",
+        "Learn how to get AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+        "Terms & rest's apply"
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.3",
+          "description": "AT&T globe logo on blue background."
+        },
+        {
+          "range": "00:01.3–00:04.1",
+          "description": "Text 'Same phones. New plan.' appears."
+        },
+        {
+          "range": "00:04.3–00:05.4",
+          "description": "Hand holding multiple colored smartphones."
+        },
+        {
+          "range": "00:07.2–00:08.6",
+          "description": "Transition to promotional pricing layout."
+        },
+        {
+          "range": "00:08.6–00:10.3",
+          "description": "Full offer details and terms displayed."
+        },
+        {
+          "range": "00:10.3–00:11.6",
+          "description": "Final brand lockup with pricing and legal terms."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_197",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "media_type": "video",
+      "visual_summary": "A blue AT&T branded promotional video displaying colorful smartphones held by various hands, transitioning to text overlays detailing plan pricing and terms.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Same phones. New plan.",
+        "Learn how to get AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+        "Terms & rest's apply"
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.3",
+          "description": "AT&T globe logo on blue background."
+        },
+        {
+          "range": "00:01.3–00:04.1",
+          "description": "Text 'Same phones. New plan.' appears."
+        },
+        {
+          "range": "00:04.3–00:05.4",
+          "description": "Hand holding multiple colored smartphones."
+        },
+        {
+          "range": "00:07.2–00:08.6",
+          "description": "Transition to promotional pricing layout."
+        },
+        {
+          "range": "00:08.6–00:10.3",
+          "description": "Full offer details and terms displayed."
+        },
+        {
+          "range": "00:10.3–00:11.6",
+          "description": "Final brand lockup with pricing and legal terms."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_28",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media_type": "image",
+      "visual_summary": "A vertical blue promotional banner for AT&T featuring four people holding colorful smartphones (yellow, white, orange, and turquoise). At the top is the AT&T logo and text promoting an unlimited plan starting at $25 per month per line for four lines, with legal disclaimer text below.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_29",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "media_type": "video",
+      "visual_summary": "A blue AT&T branded promotional video displaying colorful smartphones held by various hands, transitioning to text overlays detailing plan pricing and terms.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Same phones. New plan.",
+        "Learn how to get AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+        "Terms & rest's apply"
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.3",
+          "description": "AT&T globe logo on blue background."
+        },
+        {
+          "range": "00:01.3–00:04.1",
+          "description": "Text 'Same phones. New plan.' appears."
+        },
+        {
+          "range": "00:04.3–00:05.4",
+          "description": "Hand holding multiple colored smartphones."
+        },
+        {
+          "range": "00:07.2–00:08.6",
+          "description": "Transition to promotional pricing layout."
+        },
+        {
+          "range": "00:08.6–00:10.3",
+          "description": "Full offer details and terms displayed."
+        },
+        {
+          "range": "00:10.3–00:11.6",
+          "description": "Final brand lockup with pricing and legal terms."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_30",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "media_type": "video",
+      "visual_summary": "A blue AT&T branded promotional video displaying colorful smartphones held by various hands, transitioning to text overlays detailing plan pricing and terms.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Same phones. New plan.",
+        "Learn how to get AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+        "Terms & rest's apply"
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.3",
+          "description": "AT&T globe logo on blue background."
+        },
+        {
+          "range": "00:01.3–00:04.1",
+          "description": "Text 'Same phones. New plan.' appears."
+        },
+        {
+          "range": "00:04.3–00:05.4",
+          "description": "Hand holding multiple colored smartphones."
+        },
+        {
+          "range": "00:07.2–00:08.6",
+          "description": "Transition to promotional pricing layout."
+        },
+        {
+          "range": "00:08.6–00:10.3",
+          "description": "Full offer details and terms displayed."
+        },
+        {
+          "range": "00:10.3–00:11.6",
+          "description": "Final brand lockup with pricing and legal terms."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_31",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media_type": "image",
+      "visual_summary": "A vertical blue promotional banner for AT&T featuring four people holding colorful smartphones (yellow, white, orange, and turquoise). At the top is the AT&T logo and text promoting an unlimited plan starting at $25 per month per line for four lines, with legal disclaimer text below.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offers_and_claims": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.59"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_366",
+      "input_tokens": 1135,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 94.14,
+      "cost_usd": 5.341176470588236e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_366:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3020,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 209,
+      "thinking_level": "high",
+      "latency_ms": 1310.66,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_366:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10096,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 16,
+      "thinking_level": "high",
+      "latency_ms": 895.16,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_366:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 10235,
+      "cached_input_tokens": 8119,
+      "output_tokens": 1216,
+      "thinking_tokens": 5513,
+      "thinking_level": "high",
+      "latency_ms": 14801.84,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 24486,
+  "total_output_tokens": 7004,
+  "total_latency_ms": 36815.3,
+  "total_cost_usd": 5.341176470588236e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_366",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 518.6,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 635
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 615.8,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 530
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_366",
+        "detail": "Case context and decision parameters"
+      },
+      {
+        "source_id": "scope_517",
+        "detail": "Eligible scope in Dallas–Fort Worth, iOS mobile"
+      },
+      {
+        "source_id": "ad-limit_106",
+        "detail": "Active ad spending ceiling of $72.00 for ad_29 in scope_517"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Campaign ad variant 28"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Campaign ad variant 29"
+      },
+      {
+        "source_id": "delivery_1101",
+        "detail": "Historical delivery record for ad_28 with $518.60 spend"
+      },
+      {
+        "source_id": "delivery_1102",
+        "detail": "Historical delivery record for ad_29 with $615.80 spend"
+      },
+      {
+        "source_id": "outcome-report_2288",
+        "detail": "Funnel report for delivery_1101"
+      },
+      {
+        "source_id": "outcome-report_2289",
+        "detail": "Funnel report for delivery_1102"
+      },
+      {
+        "source_id": "outcome-report_2290",
+        "detail": "Outcome report showing 60 qualifying households for ad_29"
+      },
+      {
+        "source_id": "outcome-report_2291",
+        "detail": "Pending qualification report for ad_28 cohort"
+      },
+      {
+        "source_id": "secondary-report_1170",
+        "detail": "Transfer failure rate report for delivery_1101"
+      },
+      {
+        "source_id": "secondary-report_1171",
+        "detail": "Transfer failure rate report for delivery_1102"
+      }
+    ],
+    "rationale": "We commit $72.00 to ad_29 in scope_517 under the active ad limit, holding $73.00 unallocated from our $145.00 budget. Because ad_28 currently has a pending outcome status with its review window open until March 16, 2026, it does not have a settled count of zero. Consequently, per account instructions, no follow-up creative test is recommended for ad_28 at this time while ad_29 demonstrates strong confirmed performance."
+  }
+}

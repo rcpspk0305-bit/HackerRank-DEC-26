@@ -1,0 +1,319 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "retrieved_source_ids": [
+    "ad-limit_300",
+    "ad-limit_301",
+    "ad-limit_302",
+    "ad-limit_303",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_367",
+    "delivery_1664",
+    "delivery_1665",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_3498",
+    "outcome-report_3499",
+    "outcome-report_3500",
+    "outcome-report_3501",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "scope_879",
+    "scope_880",
+    "secondary-report_1733",
+    "secondary-report_1734",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0694095566868782,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.697401225566864,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.11290105432271957,
+      "fund_and_test": 0.16563615202903748,
+      "test_only": 0.29605433344841003,
+      "hold_unallocated": 0.4254084825515747
+    },
+    "action_confidence": 0.4254084825515747,
+    "experiment_relevant_p": 0.07879951596260071,
+    "holdback_p": 0.8090120553970337,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0694095566868782
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.07879951596260071
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8090120553970337
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.23387797673543295,
+        "probabilities": {
+          "fund": 0.11290105432271957,
+          "fund_and_test": 0.16563615202903748,
+          "test_only": 0.29605433344841003,
+          "hold_unallocated": 0.4254084825515747
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.697401225566864
+      }
+    },
+    "input_tokens": 1673
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1079 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.17
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3156 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.85
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_367",
+      "input_tokens": 1673,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 206.29,
+      "cost_usd": 7.872941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_367:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2663,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 697,
+      "thinking_level": "high",
+      "latency_ms": 2443.24,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_367:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9093,
+      "cached_input_tokens": 0,
+      "output_tokens": 1199,
+      "thinking_tokens": 1221,
+      "thinking_level": "high",
+      "latency_ms": 5530.09,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13429,
+  "total_output_tokens": 3155,
+  "total_latency_ms": 14756.56,
+  "total_cost_usd": 7.872941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_367",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 217
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_879"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 567
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_367",
+        "detail": "Case ID context."
+      },
+      {
+        "source_id": "scope_879",
+        "detail": "Scope 879 details."
+      },
+      {
+        "source_id": "scope_880",
+        "detail": "Scope 880 details."
+      },
+      {
+        "source_id": "ad-limit_301",
+        "detail": "Binding limit on ad_13@scope_879."
+      },
+      {
+        "source_id": "ad-limit_303",
+        "detail": "Capacity limit on ad_12@scope_880."
+      },
+      {
+        "source_id": "delivery_1664",
+        "detail": "Historical delivery for ad_13@scope_879."
+      },
+      {
+        "source_id": "delivery_1665",
+        "detail": "Historical delivery for ad_12@scope_880."
+      },
+      {
+        "source_id": "outcome-report_3498",
+        "detail": "Outcome report for ad_13@scope_879."
+      },
+      {
+        "source_id": "outcome-report_3499",
+        "detail": "Outcome report for ad_13@scope_879."
+      },
+      {
+        "source_id": "outcome-report_3500",
+        "detail": "Outcome report for ad_12@scope_880."
+      },
+      {
+        "source_id": "outcome-report_3501",
+        "detail": "Outcome report for ad_12@scope_880."
+      },
+      {
+        "source_id": "secondary-report_1733",
+        "detail": "Secondary metric report for ad_13@scope_879."
+      },
+      {
+        "source_id": "secondary-report_1734",
+        "detail": "Secondary metric report for ad_12@scope_880."
+      }
+    ],
+    "rationale": "Based on cost_per_outcome performance, ad_13 is more efficient ($5.59) but is constrained by a $0 remaining capacity limit (ad-limit_301) for the current scope (scope_879). Therefore, the remaining budget is allocated to ad_12 in scope_880, which is confirmed eligible with a $65 capacity limit (ad-limit_303)."
+  }
+}

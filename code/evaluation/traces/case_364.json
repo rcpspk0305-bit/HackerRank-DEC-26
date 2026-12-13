@@ -1,0 +1,306 @@
+{
+  "case_id": "case_364",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_364",
+    "delivery_2204",
+    "delivery_2205",
+    "delivery_2206",
+    "delivery_2207",
+    "outcome-report_4630",
+    "outcome-report_4631",
+    "outcome-report_4632",
+    "outcome-report_4633",
+    "outcome-report_4634",
+    "outcome-report_4635",
+    "outcome-report_4636",
+    "outcome-report_4637",
+    "outcome-report_4638",
+    "scope_1257",
+    "scope_1258",
+    "scope_1259",
+    "secondary-report_2236",
+    "secondary-report_2237",
+    "secondary-report_2238"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.07494492828845978,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.3100413680076599,
+      "fund_and_test": 0.254266619682312,
+      "test_only": 0.15702003240585327,
+      "hold_unallocated": 0.2786719501018524
+    },
+    "action_confidence": 0.3100413680076599,
+    "experiment_relevant_p": 0.4996967613697052,
+    "holdback_p": 0.418689489364624,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.07494492828845978
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.4996967613697052
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.418689489364624
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.08005515734354655,
+        "probabilities": {
+          "fund": 0.3100413680076599,
+          "fund_and_test": 0.254266619682312,
+          "test_only": 0.15702003240585327,
+          "hold_unallocated": 0.2786719501018524
+        }
+      }
+    },
+    "input_tokens": 993
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2976 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.32
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17.079335922s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_364",
+      "input_tokens": 993,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 84.82,
+      "cost_usd": 4.672941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_364:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_364:or_med:t0",
+      "input_tokens": 2809,
+      "cached_input_tokens": 2036,
+      "output_tokens": 138,
+      "thinking_tokens": 17,
+      "thinking_level": "medium",
+      "latency_ms": 1592.31,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_364:or_med:t1",
+      "input_tokens": 6092,
+      "cached_input_tokens": 2804,
+      "output_tokens": 999,
+      "thinking_tokens": 557,
+      "thinking_level": "medium",
+      "latency_ms": 4350.01,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9894,
+  "total_output_tokens": 1711,
+  "total_latency_ms": 6194.94,
+  "total_cost_usd": 4.672941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_364",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "spend_usd": 1148.28,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "net_value",
+          "value": 10023.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 550
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "spend_usd": 1148.28,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "net_value",
+          "value": 7671.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 630
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_364",
+        "detail": "Case case_364 budget USD 155 objective net_value as_of 2026-06-21"
+      },
+      {
+        "source_id": "scope_1258",
+        "detail": "Only eligible scope New York Facebook feed mobile iOS cap USD 155"
+      },
+      {
+        "source_id": "delivery_2204",
+        "detail": "Delivery for ad_123 in eligible scope_1258 spend USD 1148.28"
+      },
+      {
+        "source_id": "delivery_2205",
+        "detail": "Delivery for ad_124 in eligible scope_1258 spend USD 1148.28"
+      },
+      {
+        "source_id": "delivery_2207",
+        "detail": "Reference extract in ineligible scope_1257 with only partial landing funnel reports, not a usable retained-order benchmark"
+      },
+      {
+        "source_id": "outcome-report_4631",
+        "detail": "266 retained eligible Coastal Collection orders for ad_123"
+      },
+      {
+        "source_id": "outcome-report_4633",
+        "detail": "210 retained eligible Coastal Collection orders for ad_124"
+      },
+      {
+        "source_id": "outcome-report_4637",
+        "detail": "delivery_2207 landing engaged sessions, partial export final day"
+      },
+      {
+        "source_id": "outcome-report_4638",
+        "detail": "delivery_2207 landing page sessions, final day incomplete"
+      },
+      {
+        "source_id": "secondary-report_2236",
+        "detail": "ad_123 return rate 25/550 = 4.55% meets <=8% limit"
+      },
+      {
+        "source_id": "secondary-report_2237",
+        "detail": "ad_124 return rate 40/630 = 6.35% meets <=8% limit"
+      }
+    ],
+    "rationale": "delivery_2207 is not a usable benchmark: it is in ineligible scope_1257 and its reports are only partial/incomplete landing funnel sessions (outcome-report_4637, outcome-report_4638), with no confirmed retained eligible orders or return rate comparable to the paid, fulfilled after-returns definition. In the only eligible scope_1258, both ads pass returns <=8%, but ad_123 has higher net value per spend (10023.72/1148.28) than ad_124 (7671.72/1148.28) from 266 vs 210 retained orders at USD 42 each. Greedy net-value allocation therefore funds ad_123 first up to the USD 155 scope/ad cap, exhausting budget and leaving ad_124 unfunded."
+  }
+}
