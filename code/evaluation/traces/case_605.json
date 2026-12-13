@@ -1,0 +1,336 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "retrieved_source_ids": [
+    "ad-limit_466",
+    "ad-limit_467",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_605",
+    "delivery_1917",
+    "delivery_1918",
+    "delivery_1919",
+    "outcome-report_4029",
+    "outcome-report_4030",
+    "outcome-report_4031",
+    "outcome-report_4032",
+    "outcome-report_4033",
+    "outcome-report_4034",
+    "outcome-report_4035",
+    "scope_1053",
+    "scope_1054",
+    "secondary-report_1986",
+    "secondary-report_1987",
+    "secondary-report_1988"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.07557573914527893,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.17909666895866394,
+      "fund_and_test": 0.13715067505836487,
+      "test_only": 0.19010275602340698,
+      "hold_unallocated": 0.4936498701572418
+    },
+    "action_confidence": 0.4936498701572418,
+    "experiment_relevant_p": 0.12088484317064285,
+    "holdback_p": 0.8623399138450623,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.07557573914527893
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.12088484317064285
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8623399138450623
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.3248664935429891,
+        "probabilities": {
+          "fund": 0.17909666895866394,
+          "fund_and_test": 0.13715067505836487,
+          "test_only": 0.19010275602340698,
+          "hold_unallocated": 0.4936498701572418
+        }
+      }
+    },
+    "input_tokens": 1207
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4969 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.57
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.49"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_605",
+      "input_tokens": 1207,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 160.56,
+      "cost_usd": 5.68e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_605:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2259,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 46,
+      "thinking_level": "high",
+      "latency_ms": 820.74,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_605:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5637,
+      "cached_input_tokens": 0,
+      "output_tokens": 1780,
+      "thinking_tokens": 4589,
+      "thinking_level": "high",
+      "latency_ms": 13770.73,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9103,
+  "total_output_tokens": 6437,
+  "total_latency_ms": 34340.03,
+  "total_cost_usd": 5.68e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_605",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "spend_usd": 1126.58,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 952
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_68",
+        "element": "Creative Version",
+        "proposed_change": "Fund ad_68 across approved markets as delivery-level results confirm it generated superior cost-per-outcome performance compared to the planning deck's misattribution to ad_67.",
+        "reference": "outcome-report_4035",
+        "reason": "Ad_68 achieved lower cost per outcome ($4.73 in scope_1053 and $11.50 in scope_1054) with acceptable cancellation rates below 8%.",
+        "source_id": "delivery_1918"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_605",
+        "detail": "Case parameters and budget constraint of USD 145.0"
+      },
+      {
+        "source_id": "scope_1053",
+        "detail": "Approved market Greater London with max spend limit of USD 72"
+      },
+      {
+        "source_id": "scope_1054",
+        "detail": "Approved market West Midlands with max spend limit of USD 35"
+      },
+      {
+        "source_id": "ad-limit_466",
+        "detail": "Active ad limit for ad_67 in scope_1053"
+      },
+      {
+        "source_id": "ad-limit_467",
+        "detail": "Active ad limit for ad_68 in scope_1053"
+      },
+      {
+        "source_id": "delivery_1917",
+        "detail": "Delivery record for ad_67 in scope_1053"
+      },
+      {
+        "source_id": "delivery_1918",
+        "detail": "Delivery record for ad_68 in scope_1053"
+      },
+      {
+        "source_id": "delivery_1919",
+        "detail": "Delivery record for ad_68 in scope_1054"
+      },
+      {
+        "source_id": "outcome-report_4030",
+        "detail": "Fulfilled featured multipack orders for delivery_1917"
+      },
+      {
+        "source_id": "outcome-report_4032",
+        "detail": "Fulfilled featured multipack orders for delivery_1918"
+      },
+      {
+        "source_id": "outcome-report_4034",
+        "detail": "Fulfilled featured multipack orders for delivery_1919"
+      },
+      {
+        "source_id": "outcome-report_4035",
+        "detail": "Planning deck credited outcomes noting misattribution"
+      },
+      {
+        "source_id": "secondary-report_1986",
+        "detail": "Cancellation rate for delivery_1917"
+      },
+      {
+        "source_id": "secondary-report_1987",
+        "detail": "Cancellation rate for delivery_1918"
+      },
+      {
+        "source_id": "secondary-report_1988",
+        "detail": "Cancellation rate for delivery_1919"
+      }
+    ],
+    "rationale": "While the preliminary performance deck misattributed results to ad_67, verified delivery and outcome reports confirm ad_68 delivered superior cost-per-outcome performance ($4.73 in Greater London and $11.50 in West Midlands) while maintaining stock-related cancellation rates well below the 8% limit. Accordingly, we allocate $72.00 to ad_68 in scope_1053 (exhausting its active ad limit) and $35.00 to ad_68 in scope_1054, leaving $38.00 unallocated."
+  }
+}
