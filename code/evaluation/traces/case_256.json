@@ -1,0 +1,416 @@
+{
+  "case_id": "case_256",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "retrieved_source_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_256",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.14773856103420258,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.6584175229072571,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2857692241668701,
+      "fund_and_test": 0.3636033833026886,
+      "test_only": 0.12287922203540802,
+      "hold_unallocated": 0.22774820029735565
+    },
+    "action_confidence": 0.3636033833026886,
+    "experiment_relevant_p": 0.49942779541015625,
+    "holdback_p": 0.4007291793823242,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.14773856103420258
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.49942779541015625
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4007291793823242
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.15147117773691812,
+        "probabilities": {
+          "fund": 0.2857692241668701,
+          "fund_and_test": 0.3636033833026886,
+          "test_only": 0.12287922203540802,
+          "hold_unallocated": 0.22774820029735565
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.6584175229072571
+      }
+    },
+    "input_tokens": 1868
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4688 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.67
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4688 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.85
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SECONDARY_NAME_MISMATCH",
+          "severity": "error",
+          "message": "('ad_86', 'scope_801'): expected first_order_delivery_failure_rate, got first_order_delivery-failure_rate"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.36"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_256",
+      "input_tokens": 1868,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 134.19,
+      "cost_usd": 8.790588235294118e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_256:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2698,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 187,
+      "thinking_level": "high",
+      "latency_ms": 1084.47,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_256:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10751,
+      "cached_input_tokens": 0,
+      "output_tokens": 1622,
+      "thinking_tokens": 6253,
+      "thinking_level": "high",
+      "latency_ms": 16900.82,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_256:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 18699,
+      "cached_input_tokens": 10192,
+      "output_tokens": 1622,
+      "thinking_tokens": 65,
+      "thinking_level": "high",
+      "latency_ms": 3806.91,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 34016,
+  "total_output_tokens": 9787,
+  "total_latency_ms": 36643.55,
+  "total_cost_usd": 8.790588235294118e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_256",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 156,
+          "denominator": 2040
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1680
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "spend_usd": 1091.88,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_86",
+        "element": "Creative Version",
+        "proposed_change": "Fund ad_86 across approved markets (Hyderabad and Pune) based on actual delivery and outcome reports.",
+        "reference": "outcome-report_3253",
+        "reason": "While the planning deck misattributed outcomes to ad_85, delivery-level records confirm ad_86 achieved superior cost per outcome ($4.08 in Hyderabad and $7.58 in Pune) while meeting the secondary failure rate limit.",
+        "source_id": "outcome-report_3253"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_256",
+        "detail": "Case identifier for Flipkart campaign evaluation."
+      },
+      {
+        "source_id": "scope_800",
+        "detail": "Approved Hyderabad scope with active spend limit and delivery support."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Approved Pune scope with delivery-level support."
+      },
+      {
+        "source_id": "ad-limit_230",
+        "detail": "Active ad spend limit for ad_86 on scope_800."
+      },
+      {
+        "source_id": "ad-limit_231",
+        "detail": "Active ad spend limit for ad_85 on scope_800."
+      },
+      {
+        "source_id": "delivery_1545",
+        "detail": "Delivery record for ad_86 in scope_800."
+      },
+      {
+        "source_id": "delivery_1546",
+        "detail": "Delivery record for ad_85 in scope_800."
+      },
+      {
+        "source_id": "delivery_1547",
+        "detail": "Delivery record for ad_86 in scope_801."
+      },
+      {
+        "source_id": "outcome-report_3248",
+        "detail": "Qualifying outcomes report for ad_86 in scope_800."
+      },
+      {
+        "source_id": "outcome-report_3250",
+        "detail": "Qualifying outcomes report for ad_85 in scope_800."
+      },
+      {
+        "source_id": "outcome-report_3252",
+        "detail": "Qualifying outcomes report for ad_86 in scope_801."
+      },
+      {
+        "source_id": "outcome-report_3253",
+        "detail": "Planning attribution note correcting misattribution to ad_85."
+      },
+      {
+        "source_id": "secondary-report_1614",
+        "detail": "Delivery failure rate report for delivery_1545."
+      },
+      {
+        "source_id": "secondary-report_1615",
+        "detail": "Delivery failure rate report for delivery_1546."
+      },
+      {
+        "source_id": "secondary-report_1616",
+        "detail": "Delivery failure rate report for delivery_1547."
+      }
+    ],
+    "rationale": "We fund creative ad_86 across approved markets (scope_800 in Hyderabad at $60 and scope_801 in Pune at $35) where delivery-level results confirm superior cost-per-outcome performance and compliance with the 10% delivery failure rate limit, correcting a planning deck misattribution to ad_85. The remaining $25 of the $120 budget is left unallocated due to market spend caps."
+  }
+}
