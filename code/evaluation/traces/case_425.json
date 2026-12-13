@@ -1,0 +1,274 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "retrieved_source_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_425",
+    "delivery_2245",
+    "delivery_2246",
+    "delivery_2247",
+    "delivery_2248",
+    "outcome-report_4717",
+    "outcome-report_4718",
+    "outcome-report_4719",
+    "outcome-report_4720",
+    "outcome-report_4721",
+    "outcome-report_4722",
+    "outcome-report_4723",
+    "outcome-report_4724",
+    "outcome-report_4725",
+    "scope_1286",
+    "scope_1287",
+    "scope_1288",
+    "secondary-report_2272",
+    "secondary-report_2273",
+    "secondary-report_2274"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.06871109455823898,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.3987865447998047,
+      "fund_and_test": 0.2963936924934387,
+      "test_only": 0.10568846762180328,
+      "hold_unallocated": 0.1991313099861145
+    },
+    "action_confidence": 0.3987865447998047,
+    "experiment_relevant_p": 0.6065294146537781,
+    "holdback_p": 0.2900829017162323,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.06871109455823898
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6065294146537781
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2900829017162323
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.1983820597330729,
+        "probabilities": {
+          "fund": 0.3987865447998047,
+          "fund_and_test": 0.2963936924934387,
+          "test_only": 0.10568846762180328,
+          "hold_unallocated": 0.1991313099861145
+        }
+      }
+    },
+    "input_tokens": 1042
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=681 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2887 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.86
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_425",
+      "input_tokens": 1042,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 99.56,
+      "cost_usd": 4.9035294117647054e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_425:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2671,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 158,
+      "thinking_level": "high",
+      "latency_ms": 1289.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_425:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 6248,
+      "cached_input_tokens": 0,
+      "output_tokens": 1011,
+      "thinking_tokens": 2795,
+      "thinking_level": "high",
+      "latency_ms": 8109.89,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9961,
+  "total_output_tokens": 4002,
+  "total_latency_ms": 19789.75,
+  "total_cost_usd": 4.9035294117647054e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_425",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 612
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_425",
+        "detail": "Client marketing request and cutoff case parameters."
+      },
+      {
+        "source_id": "scope_1287",
+        "detail": "Eligible target scope in Colorado for iOS mobile PUMA app users."
+      },
+      {
+        "source_id": "delivery_2245",
+        "detail": "Delivery record for ad_97 on scope_1287 with spend USD 951.36."
+      },
+      {
+        "source_id": "delivery_2246",
+        "detail": "Delivery record for ad_98 on scope_1287 with spend USD 951.36."
+      },
+      {
+        "source_id": "delivery_2248",
+        "detail": "Reference delivery extract on ineligible scope_1286 measuring landing sessions rather than fulfilled app orders."
+      },
+      {
+        "source_id": "outcome-report_4718",
+        "detail": "Confirmed qualifying outcomes for ad_97 on scope_1287."
+      },
+      {
+        "source_id": "secondary-report_2272",
+        "detail": "Confirmed seven-day uninstall rate for ad_97 on scope_1287 meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Reference delivery_2248 does not provide a usable benchmark because it tracked landing page sessions on an ineligible Texas Android segment rather than fulfilled first app orders. For current spend, allocate the full USD 130.00 budget to ad_97 on Colorado iOS scope_1287, which achieved a superior confirmed cost per fulfilled order of USD 5.66 while meeting the secondary uninstall rate limit."
+  }
+}

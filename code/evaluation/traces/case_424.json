@@ -1,0 +1,426 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "retrieved_source_ids": [
+    "ab-test_424",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_424",
+    "delivery_581",
+    "delivery_582",
+    "delivery_583",
+    "outcome-report_1217",
+    "outcome-report_1218",
+    "outcome-report_1219",
+    "outcome-report_1220",
+    "outcome-report_1221",
+    "outcome-report_1222",
+    "scope_165",
+    "scope_166",
+    "secondary-report_672",
+    "secondary-report_673",
+    "secondary-report_674"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6944160461425781,
+    "ab_isolated_p": 0.9532610774040222,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.1516599804162979,
+      "fund_and_test": 0.22054362297058105,
+      "test_only": 0.18464544415473938,
+      "hold_unallocated": 0.44315093755722046
+    },
+    "action_confidence": 0.44315093755722046,
+    "experiment_relevant_p": 0.9058558940887451,
+    "holdback_p": 0.43910086154937744,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6944160461425781
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9058558940887451
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.43910086154937744
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.25753458340962726,
+        "probabilities": {
+          "fund": 0.1516599804162979,
+          "fund_and_test": 0.22054362297058105,
+          "test_only": 0.18464544415473938,
+          "hold_unallocated": 0.44315093755722046
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9532610774040222
+      }
+    },
+    "input_tokens": 1341
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.4
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3265 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.7
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3345 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.69
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_157",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_158",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_46",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_47",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "media_type": "image",
+      "visual_summary": "Static photo of a data center aisle with no people. A long row of tall black server racks lines the left side receding into the distance; foreground racks show upper sections with colored indicator lights, cabling and vents, and lower sections with large beige/tan rectangular panels and black vented inserts. The right foreground floor is a white grated raised floor. Overhead fluorescent ceiling lights illuminate the aisle, which ends in a dark glass-walled corridor in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Static image of the data center aisle with black server racks on the left, white grated floor on the right, and overhead lighting; no movement, text overlay, or CTA button visible in the image itself"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_48",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "media_type": "image",
+      "visual_summary": "Static photo of a data center aisle with no people. A long row of tall black server racks lines the left side receding into the distance; foreground racks show upper sections with colored indicator lights, cabling and vents, and lower sections with large beige/tan rectangular panels and black vented inserts. The right foreground floor is a white grated raised floor. Overhead fluorescent ceiling lights illuminate the aisle, which ends in a dark glass-walled corridor in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Download",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Static image of the data center aisle with black server racks on the left, white grated floor on the right, and overhead lighting; no movement, text overlay, or CTA button visible in the image itself"
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_49",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a Black woman with long braided red hair, wearing a black top and hoop earrings, standing in a server room and pulling open a textured beige server rack unit labeled with NVIDIA branding. Other dark server racks are visible in the background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Start here if you are planning AI factory infrastructure."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_CASE_CITATION",
+          "severity": "error",
+          "message": "evidence_refs must cite case_424"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.44"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_424",
+      "input_tokens": 1341,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 125.79,
+      "cost_usd": 6.310588235294117e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_424:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2995,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 623,
+      "thinking_level": "high",
+      "latency_ms": 2605.25,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_424:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8882,
+      "cached_input_tokens": 0,
+      "output_tokens": 1123,
+      "thinking_tokens": 1216,
+      "thinking_level": "high",
+      "latency_ms": 9654.27,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_424:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 11270,
+      "cached_input_tokens": 8127,
+      "output_tokens": 1152,
+      "thinking_tokens": 48,
+      "thinking_level": "high",
+      "latency_ms": 3395.57,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 24488,
+  "total_output_tokens": 4212,
+  "total_latency_ms": 24672.49,
+  "total_cost_usd": 6.310588235294117e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_424",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 396
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 336
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add 'Start here if you are planning AI factory infrastructure.' to the beginning of the ad copy.",
+        "reference": "ab-test_424",
+        "reason": "This specific edit significantly improved the cost_per_outcome for guide downloads in A/B test ab-test_424.",
+        "source_id": "ab-test_424"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "ad_46",
+          "ad_157"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "media_asset"
+        ],
+        "finding": "Adding 'Start here if you are planning AI factory infrastructure.' reduced CPO by over 50% ($5.04 vs $10.47).",
+        "decision_rule": "Adopt the top-performing creative edit.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_424",
+        "detail": "Campaign context."
+      },
+      {
+        "source_id": "ab-test_424",
+        "detail": "Confirmed improvement via A/B test."
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Successful treatment ad."
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "Eligible scope for allocation."
+      }
+    ],
+    "rationale": "The A/B test ab-test_424 confirmed that adding the headline 'Start here if you are planning AI factory infrastructure.' to the ad copy reduced the cost per unique confirmed AI factory guide download from $10.47 to $5.04. This improvement was achieved while maintaining the failed guide delivery rate below the 8% limit. We recommend applying this opening headline to other ads in the campaign to replicate this performance. All $120 has been allocated to ad_157 in scope_165."
+  }
+}
