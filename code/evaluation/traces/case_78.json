@@ -1,0 +1,424 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "retrieved_source_ids": [
+    "ab-test_78",
+    "ad-limit_923",
+    "ad-limit_925",
+    "ad-limit_927",
+    "ad-limit_928",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_78",
+    "delivery_1977",
+    "delivery_1992",
+    "delivery_1993",
+    "delivery_1994",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4185",
+    "outcome-report_4187",
+    "outcome-report_4189",
+    "outcome-report_4190",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_5270",
+    "outcome-report_5271",
+    "scope_1091",
+    "scope_1104",
+    "scope_1105",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_2056",
+    "secondary-report_2057",
+    "secondary-report_2058",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.9194506406784058,
+    "ab_isolated_p": 0.6243168115615845,
+    "peer_comparable_p": 0.07113917917013168,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.10866227000951767,
+      "fund_and_test": 0.32809069752693176,
+      "test_only": 0.3897065222263336,
+      "hold_unallocated": 0.17354051768779755
+    },
+    "action_confidence": 0.3897065222263336,
+    "experiment_relevant_p": 0.9710138440132141,
+    "holdback_p": 0.6006368398666382,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.9194506406784058
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9710138440132141
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6006368398666382
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.18627536296844482,
+        "probabilities": {
+          "fund": 0.10866227000951767,
+          "fund_and_test": 0.32809069752693176,
+          "test_only": 0.3897065222263336,
+          "hold_unallocated": 0.17354051768779755
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.6243168115615845
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.07113917917013168
+      }
+    },
+    "input_tokens": 1988
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {
+        "ad_ids": [
+          "ad_218",
+          "ad_219"
+        ]
+      },
+      "ok": true,
+      "summary": "assets=2, media_calls=0",
+      "latency_ms": 0.23
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5428 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.59
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_218",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "media_type": "image",
+      "visual_summary": "A single all-black Nike Air Monarch IV athletic sneaker shown in left-facing side profile, centered against a plain white background. The shoe features black laces, a tonal black Nike swoosh on the side, padded collar with heel pull tab, and a thick sculpted sole. No people, props, or other objects are visible.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_219",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background, casting a soft shadow below.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_78",
+      "input_tokens": 1988,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 302.59,
+      "cost_usd": 9.355294117647058e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_78:or_high:t0",
+      "input_tokens": 2867,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 7993.87,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_78:or_high:t1",
+      "input_tokens": 6896,
+      "cached_input_tokens": 0,
+      "output_tokens": 60,
+      "thinking_tokens": 290,
+      "thinking_level": "high",
+      "latency_ms": 9037.17,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_78:or_high:t2",
+      "input_tokens": 10940,
+      "cached_input_tokens": 0,
+      "output_tokens": 1821,
+      "thinking_tokens": 874,
+      "thinking_level": "high",
+      "latency_ms": 52556.72,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 22691,
+  "total_output_tokens": 3095,
+  "total_latency_ms": 69895.61,
+  "total_cost_usd": 9.355294117647058e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_78",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "product shot background",
+        "proposed_change": "Add a subtle lifestyle context (e.g., faint grass texture or concrete) behind the white Air Monarch IV while preserving the light upper and contrasting navy Swoosh as the sole hero",
+        "reference": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg shows a studio product shot of a white Nike Air Monarch IV sneaker with navy blue accents against a plain white background",
+        "reason": "The approved white SKU presentation (light upper, contrasting Swoosh) must be preserved per ad-limit_927/ad-limit_928 handoff. A minimal lifestyle hint could reinforce 'on and off the field' without altering the approved SKU display.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "ad_218 (all-black SKU)",
+          "ad_219 (white SKU with navy accents)"
+        ],
+        "varied": [
+          "product shot: all-black upper/tonal Swoosh vs. white upper/contrasting navy Swoosh"
+        ],
+        "held_fixed": [
+          "audience (CA, iOS, 25-34), placement (Google Display mobile), delivery dates, offer, destination, CTA (Shop Now), ad copy"
+        ],
+        "finding": "ad_219 (white SKU) achieved lower cost per retained order ($5.57 vs $7.51) and similar return rate (7.02% vs 7.14%), both meeting the ≤10% limit. The handoff (ad-limit_927/ad-limit_928) confirms only the white SKU display is approved for this placement.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_219 (current white SKU on plain white)",
+          "ad_219 variant (white SKU on subtle lifestyle texture)"
+        ],
+        "varied": [
+          "background: plain white vs. faint grass/concrete texture"
+        ],
+        "held_fixed": [
+          "white Air Monarch IV with navy Swoosh (approved SKU), ad copy, CTA (Shop Now), audience, placement, offer, destination"
+        ],
+        "finding": null,
+        "decision_rule": "Winner must have confirmed cost_per_outcome ≤ $5.57 and confirmed eligible_air_monarch_iv_return_rate ≤ 10% with ≥ 30 qualifying outcomes per arm.",
+        "estimated_cost_usd": 250.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_78",
+        "detail": "Campaign brief and budget parameters"
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Eligible California placement with $125 cap"
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Active limit for ad_219: white SKU display only approved presentation, light upper and contrasting Swoosh required"
+      },
+      {
+        "source_id": "ad-limit_928",
+        "detail": "Active limit for ad_218: same handoff terms, but creative shows all-black SKU"
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "White Air Monarch IV with navy accents on plain white background - matches approved SKU presentation"
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "All-black Air Monarch IV with tonal black Swoosh - does not match approved white SKU presentation"
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B test comparing ad_218 vs ad_219 in scope_1104"
+      },
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "ad_219 retained orders: 93 (confirmed)"
+      },
+      {
+        "source_id": "outcome-report_5271",
+        "detail": "ad_218 retained orders: 69 (confirmed)"
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "ad_219 return rate: 28/399 = 7.02% (meets ≤10%)"
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "ad_218 return rate: 23/322 = 7.14% (meets ≤10%)"
+      },
+      {
+        "source_id": "delivery_1992",
+        "detail": "ad_219 delivery in scope_1104, spend $518.14"
+      },
+      {
+        "source_id": "delivery_1993",
+        "detail": "ad_218 delivery in scope_1104, spend $518.14"
+      }
+    ],
+    "rationale": "The California placement (scope_1104) has a signed handoff (ad-limit_927/ad-limit_928) requiring a white SKU display with light upper and contrasting Swoosh. Creative inspection confirms ad_219 (media/nike/air-monarch-on-and-off-field-1362780035846833.jpg) shows a white Air Monarch IV with navy Swoosh on plain white, matching the approved presentation, while ad_218 shows an all-black shoe with tonal Swoosh. The completed A/B test (ab-test_78) found ad_219 delivered lower cost per retained order ($5.57 vs $7.51) with comparable return rates (7.02% vs 7.14%), both under the 10% limit. With $125 budget and a $125 ad-level cap, the full budget allocates to ad_219. A follow-up test is proposed varying only the background texture while preserving the approved white SKU hero."
+  }
+}

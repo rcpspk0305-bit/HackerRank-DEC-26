@@ -1,0 +1,477 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "retrieved_source_ids": [
+    "ad-limit_637",
+    "ad-limit_638",
+    "ad-limit_640",
+    "ad-limit_641",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_75",
+    "delivery_1989",
+    "delivery_1990",
+    "delivery_1991",
+    "outcome-report_4179",
+    "outcome-report_4180",
+    "outcome-report_4181",
+    "outcome-report_4182",
+    "outcome-report_4183",
+    "outcome-report_4184",
+    "scope_1102",
+    "scope_1103",
+    "secondary-report_2053",
+    "secondary-report_2054",
+    "secondary-report_2055"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8839453458786011,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.23880910873413086,
+      "fund_and_test": 0.22734707593917847,
+      "test_only": 0.2406710833311081,
+      "hold_unallocated": 0.2931726574897766
+    },
+    "action_confidence": 0.2931726574897766,
+    "experiment_relevant_p": 0.060350459069013596,
+    "holdback_p": 0.7299628853797913,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8839453458786011
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.060350459069013596
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7299628853797913
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.05756354331970215,
+        "probabilities": {
+          "fund": 0.23880910873413086,
+          "fund_and_test": 0.22734707593917847,
+          "test_only": 0.2406710833311081,
+          "hold_unallocated": 0.2931726574897766
+        }
+      }
+    },
+    "input_tokens": 1139
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=732 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.44
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2610 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.44
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_160",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a blurred dark green gradient background with no people. Top left shows the white Ramp logo. Below it is a large white headline and smaller subheadline. In the lower center, a large white rounded rectangular dashboard card shows weekly AI spend with a blue gradient progress bar, overlapped at the top right by a smaller white card highlighting Opus 4.6 and at the bottom by another smaller white card showing total tokens consumed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI costs.",
+        "Clearer ownership.",
+        "See spend by team, project or key where available.",
+        "$884K spent this week",
+        "Claude Opus 4.6",
+        "$598,400",
+        "Opus 4.6",
+        "Highest spend",
+        "984M",
+        "Total tokens consumed"
+      ],
+      "offers_and_claims": [
+        "$884K spent this week",
+        "Claude Opus 4.6 $598,400",
+        "Opus 4.6 - Highest spend",
+        "984M Total tokens consumed",
+        "See spend by team, project or key where available",
+        "Ramp Token Spend Management helps finance trace AI costs to the people and projects behind them"
+      ],
+      "cta_details": "Learn More (metadata CTA; no CTA button visible in the image)",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Ramp logo, headline 'AI costs. Clearer ownership.', subheadline 'See spend by team, project or key where available.', and overlapping white dashboard cards showing $884K spent this week, Claude Opus 4.6 at $598,400 as highest spend, and 984M total tokens consumed."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_161",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a blurred dark green gradient background with no people. Top left shows the white Ramp logo. Below it is a large white headline and smaller subheadline. In the lower center, a large white rounded rectangular dashboard card shows weekly AI spend with a blue gradient progress bar, overlapped at the top right by a smaller white card highlighting Opus 4.6 and at the bottom by another smaller white card showing total tokens consumed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI costs.",
+        "Clearer ownership.",
+        "See spend by team, project or key where available.",
+        "$884K spent this week",
+        "Claude Opus 4.6",
+        "$598,400",
+        "Opus 4.6",
+        "Highest spend",
+        "984M",
+        "Total tokens consumed"
+      ],
+      "offers_and_claims": [
+        "$884K spent this week",
+        "Claude Opus 4.6 $598,400",
+        "Opus 4.6 - Highest spend",
+        "984M Total tokens consumed",
+        "See spend by team, project or key where available",
+        "Ramp Token Spend Management helps finance trace AI costs to the people and projects behind them"
+      ],
+      "cta_details": "Learn More (metadata CTA; no CTA button visible in the image)",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Ramp logo, headline 'AI costs. Clearer ownership.', subheadline 'See spend by team, project or key where available.', and overlapping white dashboard cards showing $884K spent this week, Claude Opus 4.6 at $598,400 as highest spend, and 984M total tokens consumed."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_54",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a blurred dark green gradient background with no people. Top left shows the white Ramp logo. Below it is a large white headline and smaller subheadline. In the lower center, a large white rounded rectangular dashboard card shows weekly AI spend with a blue gradient progress bar, overlapped at the top right by a smaller white card highlighting Opus 4.6 and at the bottom by another smaller white card showing total tokens consumed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI costs.",
+        "Clearer ownership.",
+        "See spend by team, project or key where available.",
+        "$884K spent this week",
+        "Claude Opus 4.6",
+        "$598,400",
+        "Opus 4.6",
+        "Highest spend",
+        "984M",
+        "Total tokens consumed"
+      ],
+      "offers_and_claims": [
+        "$884K spent this week",
+        "Claude Opus 4.6 $598,400",
+        "Opus 4.6 - Highest spend",
+        "984M Total tokens consumed",
+        "See spend by team, project or key where available",
+        "Ramp Token Spend Management helps finance trace AI costs to the people and projects behind them"
+      ],
+      "cta_details": "Learn More (metadata CTA; no CTA button visible in the image)",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Ramp logo, headline 'AI costs. Clearer ownership.', subheadline 'See spend by team, project or key where available.', and overlapping white dashboard cards showing $884K spent this week, Claude Opus 4.6 at $598,400 as highest spend, and 984M total tokens consumed."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_55",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "media_type": "image",
+      "visual_summary": "A marketing creative for Ramp featuring a blurred green gradient background. At the top, the Ramp logo and the headline 'AI spend changed. Know why.' with the subtext 'Trace changes by provider and model.' Below, an interface mockup displays 'AI token spend' with navigation tabs ('Overview', 'Briefing', 'API keys', 'People'), a 'Total spend' box showing '$106K ->' with a +32% indicator, a 'Price per million tokens' box showing '$9.51 ->' with a -1.1% indicator, and floating popup cards displaying 'Cursor' with '$1,090' and '2.46B Output tokens'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI spend changed. Know why.",
+        "Trace changes by provider and model.",
+        "Insights",
+        "AI token spend",
+        "Overview",
+        "Briefing",
+        "API keys",
+        "People",
+        "Total spend",
+        "$106K ->",
+        "+ 32%",
+        "Price per million tokens",
+        "$9.51 ->",
+        "-1.1%",
+        "Cursor",
+        "$1,090",
+        "2.46B",
+        "Output tokens"
+      ],
+      "offers_and_claims": [
+        "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management."
+      ],
+      "cta_details": "Request a demo",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_56",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media_type": "image",
+      "visual_summary": "Static image ad on a blurred dark green gradient background with no people. Top left shows the white Ramp logo. Below it is a large white headline and smaller subheadline. In the lower center, a large white rounded rectangular dashboard card shows weekly AI spend with a blue gradient progress bar, overlapped at the top right by a smaller white card highlighting Opus 4.6 and at the bottom by another smaller white card showing total tokens consumed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI costs.",
+        "Clearer ownership.",
+        "See spend by team, project or key where available.",
+        "$884K spent this week",
+        "Claude Opus 4.6",
+        "$598,400",
+        "Opus 4.6",
+        "Highest spend",
+        "984M",
+        "Total tokens consumed"
+      ],
+      "offers_and_claims": [
+        "$884K spent this week",
+        "Claude Opus 4.6 $598,400",
+        "Opus 4.6 - Highest spend",
+        "984M Total tokens consumed",
+        "See spend by team, project or key where available",
+        "Ramp Token Spend Management helps finance trace AI costs to the people and projects behind them"
+      ],
+      "cta_details": "Learn More (metadata CTA; no CTA button visible in the image)",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing Ramp logo, headline 'AI costs. Clearer ownership.', subheadline 'See spend by team, project or key where available.', and overlapping white dashboard cards showing $884K spent this week, Claude Opus 4.6 at $598,400 as highest spend, and 984M total tokens consumed."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_57",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "media_type": "image",
+      "visual_summary": "A marketing creative for Ramp featuring a blurred green gradient background. At the top, the Ramp logo and the headline 'AI spend changed. Know why.' with the subtext 'Trace changes by provider and model.' Below, an interface mockup displays 'AI token spend' with navigation tabs ('Overview', 'Briefing', 'API keys', 'People'), a 'Total spend' box showing '$106K ->' with a +32% indicator, a 'Price per million tokens' box showing '$9.51 ->' with a -1.1% indicator, and floating popup cards displaying 'Cursor' with '$1,090' and '2.46B Output tokens'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "ramp",
+        "AI spend changed. Know why.",
+        "Trace changes by provider and model.",
+        "Insights",
+        "AI token spend",
+        "Overview",
+        "Briefing",
+        "API keys",
+        "People",
+        "Total spend",
+        "$106K ->",
+        "+ 32%",
+        "Price per million tokens",
+        "$9.51 ->",
+        "-1.1%",
+        "Cursor",
+        "$1,090",
+        "2.46B",
+        "Output tokens"
+      ],
+      "offers_and_claims": [
+        "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management."
+      ],
+      "cta_details": "Request a demo",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_75",
+      "input_tokens": 1139,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 112.29,
+      "cost_usd": 5.36e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_75:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2175,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 125,
+      "thinking_level": "medium",
+      "latency_ms": 880.53,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_75:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8723,
+      "cached_input_tokens": 0,
+      "output_tokens": 913,
+      "thinking_tokens": 1509,
+      "thinking_level": "medium",
+      "latency_ms": 5747.33,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12037,
+  "total_output_tokens": 2581,
+  "total_latency_ms": 6748.82,
+  "total_cost_usd": 5.36e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_75",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_75",
+        "detail": "Case briefing for campaign_12 Northeast demo push."
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Eligible scope for Northeast desktop finance audience."
+      },
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Active ad limit for ad_54 requiring cost ownership artwork and Learn More action."
+      },
+      {
+        "source_id": "delivery_1989",
+        "detail": "Historical delivery record for ad_54 in scope_1102."
+      },
+      {
+        "source_id": "outcome-report_4180",
+        "detail": "Outcome report confirming attended qualified token spend demo count for ad_54."
+      },
+      {
+        "source_id": "secondary-report_2053",
+        "detail": "Secondary report confirming qualified demo no show rate for ad_54."
+      }
+    ],
+    "rationale": "We allocate the full $130 budget to ad_54 in the Northeast account (scope_1102). Ad_54 satisfies the signed placement note requiring cost ownership artwork and the low-commitment 'Learn More' action. The dashboard card displaying weekly AI spend and token consumption must survive a refresh."
+  }
+}

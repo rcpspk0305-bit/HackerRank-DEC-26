@@ -1,0 +1,359 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "retrieved_source_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "case_76",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "delivery_850",
+    "delivery_851",
+    "delivery_852",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_1709",
+    "outcome-report_1710",
+    "outcome-report_1711",
+    "outcome-report_1712",
+    "outcome-report_1714",
+    "outcome-report_1715",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_263",
+    "scope_264",
+    "scope_353",
+    "scope_354",
+    "secondary-report_2511",
+    "secondary-report_2512",
+    "secondary-report_588",
+    "secondary-report_589"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.1408441662788391,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.770815372467041,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2972916066646576,
+      "fund_and_test": 0.36959603428840637,
+      "test_only": 0.07725492119789124,
+      "hold_unallocated": 0.2558574378490448
+    },
+    "action_confidence": 0.36959603428840637,
+    "experiment_relevant_p": 0.730713427066803,
+    "holdback_p": 0.7497376799583435,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.1408441662788391
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.730713427066803
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7497376799583435
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.1594613790512085,
+        "probabilities": {
+          "fund": 0.2972916066646576,
+          "fund_and_test": 0.36959603428840637,
+          "test_only": 0.07725492119789124,
+          "hold_unallocated": 0.2558574378490448
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.770815372467041
+      }
+    },
+    "input_tokens": 1522
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1056 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3534 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.93
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.37"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_76",
+      "input_tokens": 1522,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 189.15,
+      "cost_usd": 7.162352941176471e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_76:or_high:t0",
+      "input_tokens": 2434,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1065.78,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_76:or_high:t1",
+      "input_tokens": 2982,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1617.2,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_76:or_high:t2",
+      "input_tokens": 6058,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "thinking_tokens": 491,
+      "thinking_level": "high",
+      "latency_ms": 12390.13,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_76:or_high:t3",
+      "input_tokens": 9006,
+      "cached_input_tokens": 0,
+      "output_tokens": 1264,
+      "thinking_tokens": 510,
+      "thinking_level": "high",
+      "latency_ms": 34337.26,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 22002,
+  "total_output_tokens": 2357,
+  "total_latency_ms": 49604.62,
+  "total_cost_usd": 7.162352941176471e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_76",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": false,
+          "numerator": 90,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": true,
+          "numerator": 97,
+          "denominator": 110
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "poster_network_audit",
+        "proposed_change": "Investigate and improve approved poster share for ad_21 (83.33% vs 88% minimum). Audit QR session attribution at signed Greater London posters to ensure all sessions are captured from approved locations.",
+        "reference": "secondary-report_2511",
+        "reason": "ad_21 fails the 88% approved_poster_share_of_qr_entries threshold (90/108 = 83.33%), making it ineligible for funding despite lower cost per outcome ($4.29 vs $6.43).",
+        "source_id": "secondary-report_2511"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_21",
+          "ad_23"
+        ],
+        "varied": [
+          "ad_copy",
+          "cta"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_353",
+          "platform",
+          "audience"
+        ],
+        "finding": null,
+        "decision_rule": "Select ad with lower cost_per_outcome where approved_poster_share_of_qr_entries >= 88% (confirmed status). If both meet secondary, prefer lower cost_per_outcome.",
+        "estimated_cost_usd": 270.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_76",
+        "detail": "Campaign brief and budget parameters"
+      },
+      {
+        "source_id": "scope_353",
+        "detail": "Eligible Greater London scope with $135 max spend"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Campaign ad with cost_per_outcome $4.29 but fails secondary limit"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Campaign ad with cost_per_outcome $6.43 and passes secondary limit"
+      },
+      {
+        "source_id": "delivery_850",
+        "detail": "Delivery for ad_21 at scope_353"
+      },
+      {
+        "source_id": "delivery_851",
+        "detail": "Delivery for ad_23 at scope_353"
+      },
+      {
+        "source_id": "outcome-report_1710",
+        "detail": "Confirmed eligible gift claims for ad_21 (288)"
+      },
+      {
+        "source_id": "outcome-report_1712",
+        "detail": "Confirmed eligible gift claims for ad_23 (192)"
+      },
+      {
+        "source_id": "secondary-report_2511",
+        "detail": "ad_21 approved_poster_share_of_qr_entries 90/108 = 83.33%"
+      },
+      {
+        "source_id": "secondary-report_2512",
+        "detail": "ad_23 approved_poster_share_of_qr_entries 97/110 = 88.18%"
+      }
+    ],
+    "rationale": "Only ad_23@scope_353 qualifies for funding: it meets the 88% approved_poster_share_of_qr_entries threshold (88.18%, confirmed) while ad_21 fails at 83.33%. The full $135 budget allocates to ad_23 at its $135 scope cap. ad_21's lower cost per outcome ($4.29 vs $6.43) cannot be used because its audited poster share falls short of the 88% minimum. A proposed A/B test between ad_21 and ad_23 would cost ~$270 but exceeds the $0 unallocated budget and 2-day deadline."
+  }
+}
