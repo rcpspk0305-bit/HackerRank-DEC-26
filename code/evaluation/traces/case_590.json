@@ -1,0 +1,258 @@
+{
+  "case_id": "case_590",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "retrieved_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_590",
+    "delivery_1290",
+    "delivery_1291",
+    "delivery_1292",
+    "outcome-report_2711",
+    "outcome-report_2712",
+    "outcome-report_2713",
+    "outcome-report_2714",
+    "outcome-report_2715",
+    "outcome-report_2716",
+    "scope_640",
+    "scope_641",
+    "secondary-report_1359",
+    "secondary-report_1360",
+    "secondary-report_1361"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.07971090078353882,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.19312991201877594,
+      "fund_and_test": 0.2547384798526764,
+      "test_only": 0.31156018376350403,
+      "hold_unallocated": 0.24057142436504364
+    },
+    "action_confidence": 0.31156018376350403,
+    "experiment_relevant_p": 0.09488783031702042,
+    "holdback_p": 0.8639705777168274,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.07971090078353882
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.09488783031702042
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8639705777168274
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.08208024501800537,
+        "probabilities": {
+          "fund": 0.19312991201877594,
+          "fund_and_test": 0.2547384798526764,
+          "test_only": 0.31156018376350403,
+          "hold_unallocated": 0.24057142436504364
+        }
+      }
+    },
+    "input_tokens": 932
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2701 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.63
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_590",
+      "input_tokens": 932,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 85.38,
+      "cost_usd": 4.3858823529411764e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_590:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1850,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 28,
+      "thinking_level": "medium",
+      "latency_ms": 721.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_590:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 4641,
+      "cached_input_tokens": 0,
+      "output_tokens": 985,
+      "thinking_tokens": 679,
+      "thinking_level": "medium",
+      "latency_ms": 3817.95,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7423,
+  "total_output_tokens": 1714,
+  "total_latency_ms": 4630.58,
+  "total_cost_usd": 4.3858823529411764e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_590",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 210
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_590",
+        "detail": "Case ID for campaign optimization."
+      },
+      {
+        "source_id": "scope_640",
+        "detail": "Eligible scope in Texas with max spend $120."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant achieving lowest cost per outcome ($4.96)."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant achieving cost per outcome of $6.62."
+      },
+      {
+        "source_id": "delivery_1290",
+        "detail": "Delivery record for ad_131 on scope_640."
+      },
+      {
+        "source_id": "delivery_1291",
+        "detail": "Delivery record for ad_132 on scope_640."
+      },
+      {
+        "source_id": "outcome-report_2712",
+        "detail": "Verified first sandbox campaign published outcomes for ad_131."
+      },
+      {
+        "source_id": "secondary-report_1359",
+        "detail": "First sandbox publish failure rate report for ad_131."
+      }
+    ],
+    "rationale": "Ad variant ad_131 achieved the lowest confirmed cost per outcome ($4.96) in scope_640 while maintaining a first sandbox publish failure rate of 10.0%, exactly meeting the <=10% secondary limit. Consequently, the entire $120 budget is allocated to ad_131."
+  }
+}

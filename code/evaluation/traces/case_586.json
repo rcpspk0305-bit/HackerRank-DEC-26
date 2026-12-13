@@ -1,0 +1,315 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "retrieved_source_ids": [
+    "ad-limit_728",
+    "ad-limit_729",
+    "ad-limit_730",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_586",
+    "delivery_1287",
+    "delivery_1288",
+    "delivery_1289",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_2704",
+    "outcome-report_2706",
+    "outcome-report_2707",
+    "outcome-report_2708",
+    "outcome-report_2709",
+    "outcome-report_2710",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "scope_638",
+    "scope_639",
+    "secondary-report_1356",
+    "secondary-report_1357",
+    "secondary-report_1358",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0334407314658165,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.205496683716774,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.34511038661003113,
+      "fund_and_test": 0.4838772416114807,
+      "test_only": 0.024792015552520752,
+      "hold_unallocated": 0.1462203860282898
+    },
+    "action_confidence": 0.4838772416114807,
+    "experiment_relevant_p": 0.04972800239920616,
+    "holdback_p": 0.28267088532447815,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0334407314658165
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04972800239920616
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.28267088532447815
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.31183632214864093,
+        "probabilities": {
+          "fund": 0.34511038661003113,
+          "fund_and_test": 0.4838772416114807,
+          "test_only": 0.024792015552520752,
+          "hold_unallocated": 0.1462203860282898
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.205496683716774
+      }
+    },
+    "input_tokens": 1786
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=660 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=5, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2931 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.75
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_586",
+      "input_tokens": 1786,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 185.83,
+      "cost_usd": 8.404705882352941e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_586:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2740,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 133,
+      "thinking_level": "high",
+      "latency_ms": 982.57,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_586:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 9388,
+      "cached_input_tokens": 0,
+      "output_tokens": 1119,
+      "thinking_tokens": 3809,
+      "thinking_level": "high",
+      "latency_ms": 10816.07,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13914,
+  "total_output_tokens": 5099,
+  "total_latency_ms": 16306.81,
+  "total_cost_usd": 8.404705882352941e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_586",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 139.0
+      }
+    ],
+    "unallocated_budget_usd": 16.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 96,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 415
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 120,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 392
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_586",
+        "detail": "Case evaluation scope and context"
+      },
+      {
+        "source_id": "scope_638",
+        "detail": "Greater London mobile iOS scope"
+      },
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Signed indivisible booking for ad_75 ($139)"
+      },
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Signed indivisible booking for ad_76 ($73)"
+      },
+      {
+        "source_id": "delivery_1287",
+        "detail": "Historical delivery for ad_75"
+      },
+      {
+        "source_id": "delivery_1288",
+        "detail": "Historical delivery for ad_76"
+      },
+      {
+        "source_id": "outcome-report_2708",
+        "detail": "Qualifying outcomes for ad_75 (96)"
+      },
+      {
+        "source_id": "outcome-report_2707",
+        "detail": "Qualifying outcomes for ad_76 (120)"
+      },
+      {
+        "source_id": "secondary-report_1356",
+        "detail": "Dealer no-show rate for ad_75 (15.66%)"
+      },
+      {
+        "source_id": "secondary-report_1357",
+        "detail": "Dealer no-show rate for ad_76 (15.31%)"
+      }
+    ],
+    "rationale": "Ad ad_75 projects 29 qualifying test drives ($139 / $454.8 * 96 = 29.34, rounded down), while ad ad_76 projects 19 ($73 / $454.8 * 120 = 19.26, rounded down). Both ads meet the dealer no-show ceiling of 18% with settled rates of 15.66% and 15.31% respectively. Consequently, reserving ad ad_75 yields the larger qualifying outcome count within the $155 budget."
+  }
+}
