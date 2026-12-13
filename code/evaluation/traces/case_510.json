@@ -1,0 +1,372 @@
+{
+  "case_id": "case_510",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "retrieved_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_510",
+    "delivery_1212",
+    "delivery_1213",
+    "delivery_1214",
+    "outcome-report_2535",
+    "outcome-report_2536",
+    "outcome-report_2537",
+    "outcome-report_2538",
+    "outcome-report_2539",
+    "outcome-report_2540",
+    "scope_590",
+    "scope_591",
+    "secondary-report_1281",
+    "secondary-report_1282",
+    "secondary-report_1283"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.11962732672691345,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.2579711973667145,
+      "fund_and_test": 0.48203641176223755,
+      "test_only": 0.08192426711320877,
+      "hold_unallocated": 0.1780681312084198
+    },
+    "action_confidence": 0.48203641176223755,
+    "experiment_relevant_p": 0.13738863170146942,
+    "holdback_p": 0.8792848587036133,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.11962732672691345
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.13738863170146942
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8792848587036133
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3093818823496501,
+        "probabilities": {
+          "fund": 0.2579711973667145,
+          "fund_and_test": 0.48203641176223755,
+          "test_only": 0.08192426711320877,
+          "hold_unallocated": 0.1780681312084198
+        }
+      }
+    },
+    "input_tokens": 966
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2865 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.52
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2861 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.38
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2870 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.7
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2258 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.47
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_1 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_510_01 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_510",
+      "input_tokens": 966,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 100.56,
+      "cost_usd": 4.545882352941177e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_510:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2255,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 974.12,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_510:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5012,
+      "cached_input_tokens": 0,
+      "output_tokens": 1056,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3255.45,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_510:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 6115,
+      "cached_input_tokens": 4052,
+      "output_tokens": 1053,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3633.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_510:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 7292,
+      "cached_input_tokens": 4053,
+      "output_tokens": 1061,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 5663.89,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_510:free_esc:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2315,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 212,
+      "thinking_level": "high",
+      "latency_ms": 1060.38,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_510:free_esc:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5284,
+      "cached_input_tokens": 0,
+      "output_tokens": 836,
+      "thinking_tokens": 2611,
+      "thinking_level": "high",
+      "latency_ms": 7536.35,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 29239,
+  "total_output_tokens": 6873,
+  "total_latency_ms": 72235.23,
+  "total_cost_usd": 4.545882352941177e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_510",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 11,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 250
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_510",
+        "detail": "Case evaluation for campaign_28."
+      },
+      {
+        "source_id": "scope_590",
+        "detail": "Eligible scope in Texas."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant meeting failure rate secondary limit."
+      },
+      {
+        "source_id": "delivery_1213",
+        "detail": "Delivery report for ad_132."
+      },
+      {
+        "source_id": "secondary-report_1282",
+        "detail": "Secondary report confirming ad_132 failure rate is 8%."
+      }
+    ],
+    "rationale": "Ad 132 is allocated the full $120 budget on scope_590 because Ad 131 exceeds the 10% failure rate limit (11% vs 10% limit). Ad 132 satisfies the secondary limit with an 8% failure rate and qualifies for funding."
+  }
+}
