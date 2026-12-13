@@ -1,0 +1,415 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "retrieved_source_ids": [
+    "ad-limit_761",
+    "ad-limit_763",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_291",
+    "delivery_1037",
+    "delivery_1038",
+    "delivery_1039",
+    "outcome-report_2142",
+    "outcome-report_2143",
+    "outcome-report_2144",
+    "outcome-report_2145",
+    "outcome-report_2147",
+    "outcome-report_2148",
+    "scope_475",
+    "scope_476",
+    "secondary-report_1106",
+    "secondary-report_1107",
+    "secondary-report_1108"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.043904177844524384,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.7433314919471741,
+      "fund_and_test": 0.18581850826740265,
+      "test_only": 0.013302356004714966,
+      "hold_unallocated": 0.05754764750599861
+    },
+    "action_confidence": 0.7433314919471741,
+    "experiment_relevant_p": 0.04500306770205498,
+    "holdback_p": 0.043218858540058136,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.043904177844524384
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.04500306770205498
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.043218858540058136
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.6577753225962321,
+        "probabilities": {
+          "fund": 0.7433314919471741,
+          "fund_and_test": 0.18581850826740265,
+          "test_only": 0.013302356004714966,
+          "hold_unallocated": 0.05754764750599861
+        }
+      }
+    },
+    "input_tokens": 1290
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3259 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.56
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3228 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.66
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3230 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.82
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3610 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.55
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, proposed comparisons require comparison_id=None and non-empty decision_rule [type=value_error, input_value={'status': 'proposed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=True inconsistent with available=0.0 vs est=160.0"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_AVAILABLE_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "available_for_test_usd=160.0 != unallocated_budget_usd=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.74",
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_291",
+      "input_tokens": 1290,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 135.72,
+      "cost_usd": 6.0705882352941175e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_291:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2351,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 1431.29,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_291:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5900,
+      "cached_input_tokens": 0,
+      "output_tokens": 1221,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 9638.03,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_291:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 7248,
+      "cached_input_tokens": 4059,
+      "output_tokens": 1206,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 7875.26,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_291:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 8518,
+      "cached_input_tokens": 6089,
+      "output_tokens": 1208,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 11895.49,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_291:free_esc:gemini-3.8-flash:t0",
+      "input_tokens": 2426,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 133,
+      "thinking_level": "high",
+      "latency_ms": 29998.46,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_291:free_esc:gemini-3.8-flash:t1",
+      "input_tokens": 6108,
+      "cached_input_tokens": 2447,
+      "output_tokens": 10,
+      "thinking_tokens": 1173,
+      "thinking_level": "high",
+      "latency_ms": 34762.06,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_291:free_esc:gemini-3.8-flash:t2",
+      "input_tokens": 7756,
+      "cached_input_tokens": 4083,
+      "output_tokens": 1293,
+      "thinking_tokens": 3900,
+      "thinking_level": "high",
+      "latency_ms": 26339.8,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 41597,
+  "total_output_tokens": 10188,
+  "total_latency_ms": 127141.71,
+  "total_cost_usd": 6.0705882352941175e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_291",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": 49.3,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 975
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "net_value",
+          "value": 88.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 737
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_291",
+        "detail": "Client request specifies $160 full-budget reservation in US Northeast for HERSHEY'S Creme Bars."
+      },
+      {
+        "source_id": "scope_475",
+        "detail": "Eligible scope targeting US Northeast mobile iOS shoppers browsing both featured Creme Bar flavors on YouTube."
+      },
+      {
+        "source_id": "ad-limit_761",
+        "detail": "Active finance terms for ad_127 at scope_475: full $160 booking, $5.20 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad-limit_763",
+        "detail": "Active finance terms for ad_128 at scope_475: full $160 booking, $7.55 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "delivery_1037",
+        "detail": "Historical delivery for ad_127 in scope_475 with spend of $1059.52."
+      },
+      {
+        "source_id": "delivery_1038",
+        "detail": "Historical delivery for ad_128 in scope_475 with spend of $1059.52."
+      },
+      {
+        "source_id": "outcome-report_2143",
+        "detail": "Settled outcome report showing 308 retained orders with featured Creme Bar for ad_127."
+      },
+      {
+        "source_id": "outcome-report_2145",
+        "detail": "Settled outcome report showing 242 retained orders with featured Creme Bar for ad_128."
+      },
+      {
+        "source_id": "secondary-report_1106",
+        "detail": "Settled secondary report showing 75 substitutions out of 975 orders (7.69%) for ad_127, meeting <= 10.0% limit."
+      },
+      {
+        "source_id": "secondary-report_1107",
+        "detail": "Settled secondary report showing 55 substitutions out of 737 orders (7.46%) for ad_128, meeting <= 10.0% limit."
+      }
+    ],
+    "rationale": "Both ad variants pass the secondary substitution rate threshold of <= 10.0%, with ad_127 at 7.69% and ad_128 at 7.46%. Under the full-budget reservation of $160, ad_128 projects 36 whole qualifying outcomes yielding $88.40 in net value ($6.90 net contribution per order minus $160 media cost), outperforming ad_127 which yields $49.30 in net value. Therefore, the single full $160 reservation is awarded to ad_128."
+  }
+}

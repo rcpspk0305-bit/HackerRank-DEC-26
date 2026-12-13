@@ -1,0 +1,259 @@
+{
+  "case_id": "case_296",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_296",
+    "delivery_2402",
+    "delivery_2403",
+    "outcome-report_5039",
+    "outcome-report_5040",
+    "outcome-report_5041",
+    "outcome-report_5042",
+    "scope_1402",
+    "secondary-report_2413",
+    "secondary-report_2414"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.04406522586941719,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.4420458972454071,
+      "fund_and_test": 0.5037069320678711,
+      "test_only": 0.026687955483794212,
+      "hold_unallocated": 0.0275591891258955
+    },
+    "action_confidence": 0.5037069320678711,
+    "experiment_relevant_p": 0.08974835276603699,
+    "holdback_p": 0.2812313139438629,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.04406522586941719
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.08974835276603699
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2812313139438629
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3382759094238281,
+        "probabilities": {
+          "fund": 0.4420458972454071,
+          "fund_and_test": 0.5037069320678711,
+          "test_only": 0.026687955483794212,
+          "hold_unallocated": 0.0275591891258955
+        }
+      }
+    },
+    "input_tokens": 1015
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2874 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.68
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.50"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_296",
+      "input_tokens": 1015,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.34,
+      "cost_usd": 4.776470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_296:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2317,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 47,
+      "thinking_level": "high",
+      "latency_ms": 772.48,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_296:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 4774,
+      "cached_input_tokens": 0,
+      "output_tokens": 1041,
+      "thinking_tokens": 3483,
+      "thinking_level": "high",
+      "latency_ms": 9702.47,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8106,
+  "total_output_tokens": 4593,
+  "total_latency_ms": 14254.97,
+  "total_cost_usd": 4.776470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_296",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": 3229.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 936
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 3709.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_296",
+        "detail": "Case budget and objectives for campaign_26."
+      },
+      {
+        "source_id": "scope_1402",
+        "detail": "Eligible target scope for New York mobile users."
+      },
+      {
+        "source_id": "delivery_2402",
+        "detail": "Historical delivery and spend for ad_123."
+      },
+      {
+        "source_id": "delivery_2403",
+        "detail": "Historical delivery and spend for ad_124."
+      },
+      {
+        "source_id": "outcome-report_5040",
+        "detail": "Retained eligible coastal collection orders for ad_123."
+      },
+      {
+        "source_id": "outcome-report_5042",
+        "detail": "Retained eligible coastal collection orders for ad_124."
+      },
+      {
+        "source_id": "secondary-report_2413",
+        "detail": "Return rate for ad_123 meeting service limit."
+      },
+      {
+        "source_id": "secondary-report_2414",
+        "detail": "Return rate for ad_124 meeting service limit."
+      }
+    ],
+    "rationale": "Ad_124 (QuietComfort Headphones) should lead the $155 block allocation as it delivers a higher net value ($3,709.92 historical net value, $25 signed contribution per qualifying unit) compared to ad_123 ($3,229.92 net value, $18 contribution per unit). Both ads comfortably satisfy the 8.0% return rate service limit (4.17% vs 5.13%). Allocating the full $155 block to ad_124 maximizes total net contribution."
+  }
+}
