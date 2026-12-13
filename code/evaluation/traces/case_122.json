@@ -1,0 +1,370 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "retrieved_source_ids": [
+    "ad-limit_66",
+    "ad-limit_67",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_122",
+    "delivery_740",
+    "delivery_741",
+    "delivery_807",
+    "delivery_808",
+    "delivery_809",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1613",
+    "outcome-report_1614",
+    "outcome-report_1615",
+    "outcome-report_1616",
+    "outcome-report_1617",
+    "outcome-report_1618",
+    "scope_277",
+    "scope_278",
+    "scope_325",
+    "scope_326",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_876",
+    "secondary-report_877",
+    "secondary-report_878"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.23269815742969513,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.07082121819257736,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.03789806738495827,
+      "fund_and_test": 0.9105473756790161,
+      "test_only": 0.027035804465413094,
+      "hold_unallocated": 0.024518726393580437
+    },
+    "action_confidence": 0.9105473756790161,
+    "experiment_relevant_p": 0.9594681262969971,
+    "holdback_p": 0.5098292231559753,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.23269815742969513
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9594681262969971
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5098292231559753
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.8807298342386881,
+        "probabilities": {
+          "fund": 0.03789806738495827,
+          "fund_and_test": 0.9105473756790161,
+          "test_only": 0.027035804465413094,
+          "hold_unallocated": 0.024518726393580437
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.07082121819257736
+      }
+    },
+    "input_tokens": 1540
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5354 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.46
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_122",
+      "input_tokens": 1540,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 187.7,
+      "cost_usd": 7.247058823529412e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_122:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2356,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 164,
+      "thinking_level": "medium",
+      "latency_ms": 1050.6,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_122:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7484,
+      "cached_input_tokens": 0,
+      "output_tokens": 1870,
+      "thinking_tokens": 3020,
+      "thinking_level": "medium",
+      "latency_ms": 11016.82,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 11380,
+  "total_output_tokens": 5092,
+  "total_latency_ms": 12261.36,
+  "total_cost_usd": 7.247058823529412e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_122",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68.0
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "Product crop and framing",
+        "proposed_change": "Test alternative product crop framing to determine impact on order placement and collection rates.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "reason": "Assess whether a larger product crop improves oolong tiramisu drink orders while keeping cancellations below the 8% limit.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_101",
+          "ad_102"
+        ],
+        "varied": [
+          "product crop / media asset"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "audience",
+          "channel"
+        ],
+        "finding": null,
+        "decision_rule": "Switch rollout preference to the arm achieving lower cost per fulfilled paid featured drink order while maintaining paid pickup cancellation rate <= 8.0%.",
+        "estimated_cost_usd": 54.0,
+        "available_for_test_usd": 37.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_122",
+        "detail": "Campaign case and request parameters for CHAGEE tiramisu drinks."
+      },
+      {
+        "source_id": "scope_325",
+        "detail": "Los Angeles pickup market scope."
+      },
+      {
+        "source_id": "scope_326",
+        "detail": "Orange County pickup market scope."
+      },
+      {
+        "source_id": "ad-limit_67",
+        "detail": "Active ad spend limit of USD 68 for ad_102 in scope_325."
+      },
+      {
+        "source_id": "delivery_807",
+        "detail": "Delivery report for ad_102 in scope_325."
+      },
+      {
+        "source_id": "delivery_808",
+        "detail": "Delivery report for ad_101 in scope_326."
+      },
+      {
+        "source_id": "delivery_809",
+        "detail": "Delivery report for ad_101 in scope_325."
+      },
+      {
+        "source_id": "outcome-report_1613",
+        "detail": "Outcome report for ad_102 in scope_325."
+      },
+      {
+        "source_id": "outcome-report_1615",
+        "detail": "Outcome report for ad_101 in scope_326."
+      },
+      {
+        "source_id": "outcome-report_1617",
+        "detail": "Outcome report for ad_101 in scope_325."
+      },
+      {
+        "source_id": "secondary-report_876",
+        "detail": "Secondary cancellation rate report for ad_102 in scope_325."
+      },
+      {
+        "source_id": "secondary-report_877",
+        "detail": "Secondary cancellation rate report for ad_101 in scope_326."
+      },
+      {
+        "source_id": "secondary-report_878",
+        "detail": "Secondary cancellation rate report for ad_101 in scope_325."
+      }
+    ],
+    "rationale": "We funded the approved rollout placements in Los Angeles (ad_102 up to its USD 68 cap) and Orange County (ad_101 up to its USD 71 cap) using mature evidence where cancellation rates met the 8% limit. The remaining balance of USD 37 in Los Angeles was assessed for a product crop test between ad_101 and ad_102, but since each arm requires at least USD 27 ($54 total), the test does not fit the current budget. The decision deadline of 2026-07-24 is supported, and switching would be justified if an alternative arm achieves a lower cost per fulfilled order while keeping cancellations under 8%."
+  }
+}

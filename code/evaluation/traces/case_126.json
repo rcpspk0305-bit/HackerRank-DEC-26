@@ -1,0 +1,893 @@
+{
+  "case_id": "case_126",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "retrieved_source_ids": [
+    "ab-test_126",
+    "ad-limit_803",
+    "ad-limit_805",
+    "ad-limit_807",
+    "ad-limit_808",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "case_126",
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017",
+    "outcome-report_4233",
+    "outcome-report_4235",
+    "outcome-report_4237",
+    "outcome-report_4238",
+    "outcome-report_5230",
+    "outcome-report_5231",
+    "scope_1120",
+    "scope_1121",
+    "secondary-report_2077",
+    "secondary-report_2078",
+    "secondary-report_2079",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8912385106086731,
+    "ab_isolated_p": 0.4463363289833069,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.10773644596338272,
+      "fund_and_test": 0.34356188774108887,
+      "test_only": 0.4078809320926666,
+      "hold_unallocated": 0.1408206820487976
+    },
+    "action_confidence": 0.4078809320926666,
+    "experiment_relevant_p": 0.9662501811981201,
+    "holdback_p": 0.47759222984313965,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8912385106086731
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9662501811981201
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.47759222984313965
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.21050790945688883,
+        "probabilities": {
+          "fund": 0.10773644596338272,
+          "fund_and_test": 0.34356188774108887,
+          "test_only": 0.4078809320926666,
+          "hold_unallocated": 0.1408206820487976
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.4463363289833069
+      }
+    },
+    "input_tokens": 2011
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=659 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.65
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=6",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<6249 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.19
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<6242 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.8
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_113",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_114",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_115",
+      "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+      "media_type": "video",
+      "visual_summary": "A young man with reddish hair and a black t-shirt is speaking directly to the camera in a room with paintings and a shelf in the background. The video cuts to close-ups of a laptop screen and a phone, showing a website builder and a messaging interface for a hair salon booking assistant.",
+      "audio_transcript": "If you run a salon, half of your clients are trying to book appointments after you've closed. And by morning, they've already booked somewhere else. So I built this on Lovable. I asked it to build a booking assistant that answers customers, checks availability, and takes deposits. And I didn't set anything up for the AI part, I just asked for it. Now I'll be the customer. 'Hi, how much is a balayage and do you have anything for Thursday?' It clearly understood my voice note, answered with prices, and found a slot and sent the deposit link. And I just wake up to the booking. Your phone should not be your receptionist. Build one on Lovable. The links down below.",
+      "on_screen_text": [
+        "if you run a salon",
+        "half of your clients",
+        "book appointments",
+        "after you've closed.",
+        "they've already booked",
+        "somewhere else.",
+        "So I built this on Lovable.",
+        "I asked it to build",
+        "a booking assistant",
+        "that answers",
+        "customers,",
+        "checks availability,",
+        "and takes deposits.",
+        "And I didn't set",
+        "anything up",
+        "for the AI part,",
+        "I just asked for it.",
+        "Now I'll be the customer.",
+        "\"Hi, how much is",
+        "a balayage and do",
+        "you have anything",
+        "for Thursday?\"",
+        "It clearly understood",
+        "my voice note,",
+        "answered with prices,",
+        "and found a slot",
+        "and sent a deposit link.",
+        "And I just wake up",
+        "to the booking.",
+        "Your phone should",
+        "not be your",
+        "receptionist",
+        "build one on Lovable.",
+        "The links down below."
+      ],
+      "offers_and_claims": [],
+      "cta_details": "The links down below.",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:06.9",
+          "description": "Young man talking about salon bookings after hours."
+        },
+        {
+          "range": "00:06.9–00:08.7",
+          "description": "Demonstration of the website and booking assistant created on Lovable."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_116",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_179",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_180",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_198",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_199",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media_type": "video",
+      "visual_summary": "A video ad showing a group chat text message exchange about shifting schedules, transitioning to a prompt-based creation of a shared shift schedule app interface with team members, attendance tracking, and time off requests, concluding with branding.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Damson & Rye crew · 10",
+        "Maya\nAnyone take my Thu close?",
+        "Sam\nRunning 10 late",
+        "Priya\nOff Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "Damson & Rye Shifts",
+        "Shared with 10",
+        "This week\nThu, Nov 12 to Sun, Nov 15",
+        "Maya Chen\nShift lead",
+        "Leo Ramos\nBarista",
+        "Sam Whitfield\nBarista",
+        "Priya Nair\nFront of house",
+        "Today",
+        "Priya Nair\n6a-1p",
+        "Sam Whitfield\n9a-3p",
+        "In 5:58a",
+        "Check in",
+        "In 9:10a",
+        "Time off",
+        "Priya Nair\nFri, Nov 13 to Mon, Nov 14 · 4 days",
+        "Decline",
+        "Approve",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "offers_and_claims": [],
+      "cta_details": null,
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "Text overlay asking 'Still sorting shifts in the group chat?' with chat interface illustration."
+        },
+        {
+          "range": "00:01–00:05",
+          "description": "A chat input prompt typing 'Create a shared shift schedule with attendance and leave' and submitting."
+        },
+        {
+          "range": "00:06–00:08",
+          "description": "Full dashboard view of 'Damson & Rye' team schedule for the week with employees, shifts, check-in, and time-off requests."
+        },
+        {
+          "range": "00:10–00:11",
+          "description": "On-screen text 'One schedule the whole team can see' over the app interface."
+        },
+        {
+          "range": "00:12–00:14",
+          "description": "End screen showing branding 'Build what you need with Lovable'."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "Expecting property name enclosed in double quotes: line 70 column 7 (char 1737)"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.41"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_126",
+      "input_tokens": 2011,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 156.78,
+      "cost_usd": 9.463529411764706e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_126:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3087,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 69,
+      "thinking_level": "high",
+      "latency_ms": 846.27,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_126:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 15002,
+      "cached_input_tokens": 0,
+      "output_tokens": 2167,
+      "thinking_tokens": 4208,
+      "thinking_level": "high",
+      "latency_ms": 14992.13,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_126:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 21437,
+      "cached_input_tokens": 14269,
+      "output_tokens": 2165,
+      "thinking_tokens": 40,
+      "thinking_level": "high",
+      "latency_ms": 4707.72,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 41537,
+  "total_output_tokens": 8699,
+  "total_latency_ms": 32477.79,
+  "total_cost_usd": 9.463529411764706e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_126",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 612
+        }
+      },
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 53,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 558
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_199",
+        "element": "Starter chat prompt text",
+        "proposed_change": "Test an alternative chat prompt input variation while keeping the group-chat problem opening (00:00–00:05.2) and visual framing fixed.",
+        "reference": "ad_199 at timestamp 00:00–00:05.2 (chat input prompt typing 'Create a shared shift schedule with attendance and leave')",
+        "reason": "Ad 199 outperformed Ad 198 ($15.13 vs $20.56 cost per outcome) by leading with the group-chat problem and prompt submission; testing prompt refinements will further optimize first project publication success.",
+        "source_id": "ad_199"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_126",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "portion of video footage played / edit variant"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (Ad 199, playing initial 0-5.2s group-chat problem and prompt entry) achieved a superior primary cost per outcome of $15.13 and secondary failure rate of 6.45% (53 qualifying outcomes), outperforming Arm 01 (Ad 198, playing 6.3-11.5s dashboard view) which had $20.56 cost per outcome and 7.35% failure rate (39 outcomes). Both arms met the <=10% secondary limit.",
+        "decision_rule": "Lowest cost per outcome with secondary post-publish verification failure rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A (Control - ad_199)",
+          "Arm B (Test - refined starter prompt)"
+        ],
+        "varied": [
+          "Starter chat prompt text in the input field"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA",
+          "Group-chat problem opening (00:00–00:05.2)"
+        ],
+        "finding": null,
+        "decision_rule": "Select the arm yielding the lowest cost per verified first published project while maintaining post-publish verification failure rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_126",
+        "detail": "Case budget and parameters"
+      },
+      {
+        "source_id": "scope_1120",
+        "detail": "Northeast mobile iOS 35-44 scope"
+      },
+      {
+        "source_id": "ad-limit_807",
+        "detail": "Active ad limit for ad_199"
+      },
+      {
+        "source_id": "ad-limit_808",
+        "detail": "Active ad limit for ad_198"
+      },
+      {
+        "source_id": "delivery_2015",
+        "detail": "Historical delivery for ad_199"
+      },
+      {
+        "source_id": "delivery_2016",
+        "detail": "Historical delivery for ad_198"
+      },
+      {
+        "source_id": "outcome-report_5230",
+        "detail": "Qualifying outcome report for ad_199"
+      },
+      {
+        "source_id": "outcome-report_5231",
+        "detail": "Qualifying outcome report for ad_198"
+      },
+      {
+        "source_id": "secondary-report_2077",
+        "detail": "Secondary failure rate report for ad_199"
+      },
+      {
+        "source_id": "secondary-report_2078",
+        "detail": "Secondary failure rate report for ad_198"
+      },
+      {
+        "source_id": "ab-test_126",
+        "detail": "Completed A/B test comparing ad_198 and ad_199"
+      },
+      {
+        "source_id": "ad_198",
+        "detail": "Ad variant 198"
+      },
+      {
+        "source_id": "ad_199",
+        "detail": "Ad variant 199"
+      },
+      {
+        "source_id": "video-segment_546",
+        "detail": "Video segment for ad_199 (00:00–00:01.7)"
+      },
+      {
+        "source_id": "video-segment_547",
+        "detail": "Video segment for ad_199 (00:01.7–00:03.7)"
+      },
+      {
+        "source_id": "video-segment_548",
+        "detail": "Video segment for ad_199 (00:03.7–00:05.2)"
+      }
+    ],
+    "rationale": "Ad 199 is allocated the full USD 145.0 budget on scope_1120 as it achieved a superior cost per verified first published project ($15.13 vs $20.56) and a lower post-publish verification failure rate (6.45% vs 7.35%) compared to Ad 198 in completed A/B test ab-test_126. The readout confirms that leading with the initial group-chat problem and prompt submission (timestamps 00:00–00:05.2 in delivery_2015) drives higher engagement and conversion than the later dashboard view. A follow-up test on ad_199 is proposed to refine the starter chat prompt while keeping the approved cue, audience, placement, offer, destination, and CTA fixed."
+  }
+}
