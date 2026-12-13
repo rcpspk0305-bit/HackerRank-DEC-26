@@ -1,0 +1,345 @@
+{
+  "case_id": "case_330",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "retrieved_source_ids": [
+    "ad-limit_278",
+    "ad-limit_279",
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "case_330",
+    "delivery_1613",
+    "delivery_1614",
+    "delivery_1615",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_3391",
+    "outcome-report_3392",
+    "outcome-report_3393",
+    "outcome-report_3394",
+    "outcome-report_3395",
+    "outcome-report_3396",
+    "outcome-report_3397",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_263",
+    "scope_264",
+    "scope_848",
+    "scope_849",
+    "secondary-report_1682",
+    "secondary-report_1683",
+    "secondary-report_1684",
+    "secondary-report_588",
+    "secondary-report_589"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.12999004125595093,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.6556788682937622,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.204411581158638,
+      "fund_and_test": 0.2272031605243683,
+      "test_only": 0.16529397666454315,
+      "hold_unallocated": 0.40309128165245056
+    },
+    "action_confidence": 0.40309128165245056,
+    "experiment_relevant_p": 0.6933415532112122,
+    "holdback_p": 0.7145253419876099,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.12999004125595093
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6933415532112122
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7145253419876099
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.20412170886993408,
+        "probabilities": {
+          "fund": 0.204411581158638,
+          "fund_and_test": 0.2272031605243683,
+          "test_only": 0.16529397666454315,
+          "hold_unallocated": 0.40309128165245056
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.6556788682937622
+      }
+    },
+    "input_tokens": 1761
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1056 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3755 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.88
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_330",
+      "input_tokens": 1761,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 172.4,
+      "cost_usd": 8.287058823529412e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_330:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2687,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 314,
+      "thinking_level": "high",
+      "latency_ms": 1842.23,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_330:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9180,
+      "cached_input_tokens": 0,
+      "output_tokens": 1359,
+      "thinking_tokens": 2092,
+      "thinking_level": "high",
+      "latency_ms": 8915.38,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13628,
+  "total_output_tokens": 3803,
+  "total_latency_ms": 20332.11,
+  "total_cost_usd": 8.287058823529412e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_330",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 490
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 760
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "spend_usd": 962.1,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_330",
+        "detail": "Campaign case identification"
+      },
+      {
+        "source_id": "scope_848",
+        "detail": "Scope identification for Greater London"
+      },
+      {
+        "source_id": "scope_849",
+        "detail": "Scope identification for West Midlands"
+      },
+      {
+        "source_id": "ad-limit_278",
+        "detail": "Ad limit for ad_21 in scope_848"
+      },
+      {
+        "source_id": "ad-limit_279",
+        "detail": "Ad limit for ad_23 in scope_848"
+      },
+      {
+        "source_id": "outcome-report_3392",
+        "detail": "Outcome report for ad_21"
+      },
+      {
+        "source_id": "outcome-report_3394",
+        "detail": "Outcome report for ad_23"
+      },
+      {
+        "source_id": "outcome-report_3396",
+        "detail": "Outcome report for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1682",
+        "detail": "Secondary report for ad_21"
+      },
+      {
+        "source_id": "secondary-report_1683",
+        "detail": "Secondary report for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1684",
+        "detail": "Secondary report for ad_23"
+      }
+    ],
+    "rationale": "Ad ad_21 is the highest-performing creative for confirmed gift claims in Greater London (scope_848) at a cost per outcome of $6.47 and a rejected area claim rate of 4.08%. Due to the placement limit on ad_21, we allocate the remaining budget by prioritizing the next most effective option, ad_23 in West Midlands (scope_849), up to its placement limit. Peer ads were determined to be incomparable to this objective."
+  }
+}

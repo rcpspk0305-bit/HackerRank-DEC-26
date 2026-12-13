@@ -1,0 +1,294 @@
+{
+  "case_id": "case_329",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_329",
+    "delivery_1066",
+    "delivery_1067",
+    "delivery_1068",
+    "outcome-report_2208",
+    "outcome-report_2209",
+    "outcome-report_2210",
+    "outcome-report_2211",
+    "outcome-report_2213",
+    "outcome-report_2214",
+    "scope_493",
+    "scope_494",
+    "scope_495",
+    "secondary-report_1135",
+    "secondary-report_1136",
+    "secondary-report_1137"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.27109336853027344,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.25357308983802795,
+      "fund_and_test": 0.3045530617237091,
+      "test_only": 0.2729860544204712,
+      "hold_unallocated": 0.16888776421546936
+    },
+    "action_confidence": 0.3045530617237091,
+    "experiment_relevant_p": 0.17449817061424255,
+    "holdback_p": 0.818975567817688,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.27109336853027344
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.17449817061424255
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.818975567817688
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.07273741563161214,
+        "probabilities": {
+          "fund": 0.25357308983802795,
+          "fund_and_test": 0.3045530617237091,
+          "test_only": 0.2729860544204712,
+          "hold_unallocated": 0.16888776421546936
+        }
+      }
+    },
+    "input_tokens": 961
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2787 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.47
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 31.541216859s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '31s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_329",
+      "input_tokens": 961,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 86.97,
+      "cost_usd": 4.522352941176471e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_329:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_329:or_med:t0",
+      "input_tokens": 2402,
+      "cached_input_tokens": 1652,
+      "output_tokens": 97,
+      "thinking_tokens": 41,
+      "thinking_level": "medium",
+      "latency_ms": 2379.81,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_329:or_med:t1",
+      "input_tokens": 5355,
+      "cached_input_tokens": 2292,
+      "output_tokens": 964,
+      "thinking_tokens": 754,
+      "thinking_level": "medium",
+      "latency_ms": 9936.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8718,
+  "total_output_tokens": 1856,
+  "total_latency_ms": 12535.27,
+  "total_cost_usd": 4.522352941176471e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_329",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_494"
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 325
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_329",
+        "detail": "Case case_329, budget USD 150, objective cost_per_outcome, cutoff 2026-05-21"
+      },
+      {
+        "source_id": "scope_493",
+        "detail": "Allocated eligible Parbhani scope_493 with USD 150 maximum spend"
+      },
+      {
+        "source_id": "scope_494",
+        "detail": "Compared eligible Nashik scope_494"
+      },
+      {
+        "source_id": "delivery_1066",
+        "detail": "Parbhani delivery for ad_72, spend USD 335.76"
+      },
+      {
+        "source_id": "delivery_1067",
+        "detail": "Nashik delivery for ad_71, spend USD 335.76"
+      },
+      {
+        "source_id": "outcome-report_2208",
+        "detail": "325 parlour directions taps for delivery_1066"
+      },
+      {
+        "source_id": "outcome-report_2209",
+        "detail": "120 verified eligible in-store purchases for delivery_1066"
+      },
+      {
+        "source_id": "outcome-report_2210",
+        "detail": "450 parlour directions taps for delivery_1067"
+      },
+      {
+        "source_id": "outcome-report_2211",
+        "detail": "84 verified eligible in-store purchases for delivery_1067"
+      },
+      {
+        "source_id": "secondary-report_1135",
+        "detail": "Invalid campaign code rate 26/325 = 8.0% for delivery_1066"
+      },
+      {
+        "source_id": "secondary-report_1136",
+        "detail": "Invalid campaign code rate 30/450 = 6.67% for delivery_1067"
+      }
+    ],
+    "rationale": "Directions taps are a funnel signal, not the verified purchase outcome: Nashik ad_71 had 450 taps but only 84 verified purchases (18.7%, USD 4.00 per outcome), while Parbhani ad_72 had 325 taps and 120 verified purchases (36.9%, USD 2.80 per outcome) on the same USD 335.76 spend. Both invalid-code rates pass the <=10% limit (6.67% Nashik, 8.0% Parbhani), so downstream tap-to-receipt conversion, not the secondary guardrail, explains the disagreement. Under lowest cost_per_outcome ranking, allocate the full USD 150 to ad_72 in scope_493, subject to its USD 150 cap, and USD 0 to ad_71."
+  }
+}

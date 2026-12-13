@@ -1,0 +1,267 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_326",
+    "delivery_2181",
+    "delivery_2182",
+    "delivery_2183",
+    "outcome-report_4581",
+    "outcome-report_4582",
+    "outcome-report_4583",
+    "outcome-report_4584",
+    "outcome-report_4585",
+    "outcome-report_4586",
+    "scope_1240",
+    "scope_1241",
+    "secondary-report_2218",
+    "secondary-report_2219",
+    "secondary-report_2220"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.1459711790084839,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.15285316109657288,
+      "fund_and_test": 0.15098650753498077,
+      "test_only": 0.15775999426841736,
+      "hold_unallocated": 0.5384003520011902
+    },
+    "action_confidence": 0.5384003520011902,
+    "experiment_relevant_p": 0.058899495750665665,
+    "holdback_p": 0.92255699634552,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.1459711790084839
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.058899495750665665
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.92255699634552
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.3845338026682536,
+        "probabilities": {
+          "fund": 0.15285316109657288,
+          "fund_and_test": 0.15098650753498077,
+          "test_only": 0.15775999426841736,
+          "hold_unallocated": 0.5384003520011902
+        }
+      }
+    },
+    "input_tokens": 945
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3088 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.02
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.54"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_326",
+      "input_tokens": 945,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 132.74,
+      "cost_usd": 4.447058823529412e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_326:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2264,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 221,
+      "thinking_level": "high",
+      "latency_ms": 1193.66,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_326:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5265,
+      "cached_input_tokens": 0,
+      "output_tokens": 1031,
+      "thinking_tokens": 2295,
+      "thinking_level": "high",
+      "latency_ms": 7374.72,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8474,
+  "total_output_tokens": 3569,
+  "total_latency_ms": 22570.19,
+  "total_cost_usd": 4.447058823529412e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_326",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "Ad copy and placement wording",
+        "proposed_change": "Keep ad_61 visible as it incorporates the required scheduled-post preview wording and scheduling checklist.",
+        "reference": "ad_61",
+        "reason": "Placement approval explicitly requires the shipped creative to use scheduled-post preview wording with checklist.",
+        "source_id": "ad_61"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_326",
+        "detail": "Case ID for campaign_13 evaluation."
+      },
+      {
+        "source_id": "scope_1240",
+        "detail": "Eligible scope for desktop macOS users in US Eastern."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad variant featuring scheduled-post preview wording and scheduling checklist."
+      },
+      {
+        "source_id": "delivery_2182",
+        "detail": "Historical delivery record for ad_61 on scope_1240."
+      },
+      {
+        "source_id": "outcome-report_4584",
+        "detail": "Confirmed first confirmed cross-post outcome report for ad_61."
+      },
+      {
+        "source_id": "secondary-report_2219",
+        "detail": "Confirmed secondary metric failure rate report for ad_61."
+      }
+    ],
+    "rationale": "Fund ad_61 on scope_1240 with the full USD 135 budget as it meets all primary and secondary performance thresholds and satisfies the placement approval requirement for scheduled-post preview wording with checklist. Ad_58 lacks the required checklist wording. Both ads achieved a confirmed cost per outcome of USD 4.81 while keeping publication failure rates well below the 12% limit."
+  }
+}
