@@ -1,0 +1,479 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "retrieved_source_ids": [
+    "ad-limit_63",
+    "ad-limit_64",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_446",
+    "delivery_740",
+    "delivery_741",
+    "delivery_804",
+    "delivery_805",
+    "delivery_806",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1607",
+    "outcome-report_1608",
+    "outcome-report_1609",
+    "outcome-report_1610",
+    "outcome-report_1611",
+    "outcome-report_1612",
+    "scope_277",
+    "scope_278",
+    "scope_323",
+    "scope_324",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_873",
+    "secondary-report_874",
+    "secondary-report_875"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.22812022268772125,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.10747040063142776,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.0603383332490921,
+      "fund_and_test": 0.8894635438919067,
+      "test_only": 0.02697673626244068,
+      "hold_unallocated": 0.02322136051952839
+    },
+    "action_confidence": 0.8894635438919067,
+    "experiment_relevant_p": 0.962207555770874,
+    "holdback_p": 0.5281854867935181,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.22812022268772125
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.962207555770874
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5281854867935181
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.8526180585225424,
+        "probabilities": {
+          "fund": 0.0603383332490921,
+          "fund_and_test": 0.8894635438919067,
+          "test_only": 0.02697673626244068,
+          "hold_unallocated": 0.02322136051952839
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.10747040063142776
+      }
+    },
+    "input_tokens": 1568
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3840 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.75
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3868 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.68
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3994 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 1.13
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4534 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.41
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_324 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_324 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_CASE_CITATION",
+          "severity": "error",
+          "message": "evidence_refs must cite case_446"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "verifier_failed_after_primary_retries"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_446",
+      "input_tokens": 1568,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 121.97,
+      "cost_usd": 7.378823529411764e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_446:free_medium:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2758,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 405,
+      "thinking_level": "medium",
+      "latency_ms": 1953.15,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_446:free_medium:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8127,
+      "cached_input_tokens": 0,
+      "output_tokens": 1343,
+      "thinking_tokens": 157,
+      "thinking_level": "medium",
+      "latency_ms": 4689.37,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_446:free_medium:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9684,
+      "cached_input_tokens": 6088,
+      "output_tokens": 1355,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 3587.1,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_446:free_medium:gemini-3.1-flash-lite:t3",
+      "input_tokens": 11096,
+      "cached_input_tokens": 8120,
+      "output_tokens": 1395,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 3725.81,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_446:free_esc:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2815,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 171,
+      "thinking_level": "high",
+      "latency_ms": 1185.31,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_446:free_esc:gemini-3.5-flash-lite:t1",
+      "input_tokens": 7950,
+      "cached_input_tokens": 0,
+      "output_tokens": 1553,
+      "thinking_tokens": 4261,
+      "thinking_level": "high",
+      "latency_ms": 12558.06,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 43998,
+  "total_output_tokens": 10716,
+  "total_latency_ms": 61525.03,
+  "total_cost_usd": 7.378823529411764e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_446",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "allocation_usd": 51.0
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 54.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "Product crop and framing",
+        "proposed_change": "Test a larger product crop and framing to assess whether clearer visual presentation increases oolong tiramisu order completion.",
+        "reference": "ad_102",
+        "reason": "Mature rollout evidence confirms strong secondary safety metrics and reliable order fulfillment.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_101",
+          "ad_102"
+        ],
+        "varied": [
+          "product crop and image framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "scope",
+          "channel",
+          "budget per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant yielding lower cost per fulfilled oolong tiramisu order while maintaining paid pickup cancellation rate <= 8.0%.",
+        "estimated_cost_usd": 54.0,
+        "available_for_test_usd": 54.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_446",
+        "detail": "Client marketing request parameters and campaign brief for case_446."
+      },
+      {
+        "source_id": "scope_323",
+        "detail": "Los Angeles mobile iOS rollout scope."
+      },
+      {
+        "source_id": "scope_324",
+        "detail": "Orange County mobile Android rollout scope."
+      },
+      {
+        "source_id": "ad-limit_64",
+        "detail": "Signed placement clearance cap for ad_102 on scope_323 ($51)."
+      },
+      {
+        "source_id": "delivery_804",
+        "detail": "Delivery report for ad_102 on scope_323."
+      },
+      {
+        "source_id": "delivery_805",
+        "detail": "Delivery report for ad_101 on scope_324."
+      },
+      {
+        "source_id": "delivery_806",
+        "detail": "Delivery report for ad_101 on scope_323."
+      }
+    ],
+    "rationale": "Mature evidence funds approved rollout placements for ad_102 in Los Angeles up to its $51 active cap and ad_101 in Orange County up to its $71 cap. The remaining $54 balance fully supports a two-arm product crop test in Los Angeles at $27 per arm, meeting the minimum media threshold. Switching is justified if the variant achieves lower cost per fulfilled oolong tiramisu order while keeping paid pickup cancellation rate <= 8.0% by the July 24 deadline."
+  }
+}

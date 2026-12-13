@@ -1,0 +1,285 @@
+{
+  "case_id": "case_443",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "retrieved_source_ids": [
+    "ad-limit_346",
+    "ad-limit_347",
+    "ad-limit_348",
+    "ad-limit_349",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_443",
+    "delivery_1725",
+    "delivery_1726",
+    "outcome-report_3625",
+    "outcome-report_3626",
+    "outcome-report_3627",
+    "outcome-report_3628",
+    "scope_923",
+    "scope_924",
+    "secondary-report_1794",
+    "secondary-report_1795"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.037108730524778366,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.12466941773891449,
+      "fund_and_test": 0.14980630576610565,
+      "test_only": 0.3239407241344452,
+      "hold_unallocated": 0.40158358216285706
+    },
+    "action_confidence": 0.40158358216285706,
+    "experiment_relevant_p": 0.026806611567735672,
+    "holdback_p": 0.2538566589355469,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.037108730524778366
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.026806611567735672
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2538566589355469
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.20211144288380942,
+        "probabilities": {
+          "fund": 0.12466941773891449,
+          "fund_and_test": 0.14980630576610565,
+          "test_only": 0.3239407241344452,
+          "hold_unallocated": 0.40158358216285706
+        }
+      }
+    },
+    "input_tokens": 1158
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=666 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3609 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.67
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_443",
+      "input_tokens": 1158,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 168.13,
+      "cost_usd": 5.449411764705882e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_443:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2238,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 96,
+      "thinking_level": "high",
+      "latency_ms": 851.24,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_443:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5232,
+      "cached_input_tokens": 0,
+      "output_tokens": 1264,
+      "thinking_tokens": 3071,
+      "thinking_level": "high",
+      "latency_ms": 8825.77,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8628,
+  "total_output_tokens": 4453,
+  "total_latency_ms": 22307.41,
+  "total_cost_usd": 5.449411764705882e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_443",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 708
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_924"
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 936
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_443",
+        "detail": "Case ID for campaign 14 budget allocation."
+      },
+      {
+        "source_id": "scope_923",
+        "detail": "Eligible scope in designated area A for iOS mobile."
+      },
+      {
+        "source_id": "scope_924",
+        "detail": "Eligible scope in designated area B for Android mobile."
+      },
+      {
+        "source_id": "ad-limit_347",
+        "detail": "Active ad limit for ad_63 on scope_923 with max spend $140."
+      },
+      {
+        "source_id": "ad-limit_349",
+        "detail": "Active ad limit for ad_64 on scope_924 with max spend $70."
+      },
+      {
+        "source_id": "delivery_1725",
+        "detail": "Delivery record for ad_63 on scope_923."
+      },
+      {
+        "source_id": "delivery_1726",
+        "detail": "Delivery record for ad_64 on scope_924."
+      },
+      {
+        "source_id": "outcome-report_3625",
+        "detail": "Eligible app install report for delivery_1725."
+      },
+      {
+        "source_id": "outcome-report_3626",
+        "detail": "Eligible attributed first app open outcome report for delivery_1725."
+      },
+      {
+        "source_id": "outcome-report_3627",
+        "detail": "Eligible app install report for delivery_1726."
+      },
+      {
+        "source_id": "outcome-report_3628",
+        "detail": "Eligible attributed first app open outcome report for delivery_1726."
+      },
+      {
+        "source_id": "secondary-report_1794",
+        "detail": "Secondary metric install eligibility rejection rate report for delivery_1725."
+      },
+      {
+        "source_id": "secondary-report_1795",
+        "detail": "Secondary metric install eligibility rejection rate report for delivery_1726."
+      }
+    ],
+    "rationale": "We allocate the full $140.00 budget to ad_63 in scope_923, which achieved the lowest confirmed cost per outcome ($4.27) while satisfying the secondary install eligibility rejection rate limit. Ad_64 in scope_924 is constrained by its $70.00 ad cap and higher cost ($5.98), leaving $0.00 unallocated given the total $140.00 budget limit. Active delivery and reporting confirm eligibility across these scopes under current operating limits."
+  }
+}
