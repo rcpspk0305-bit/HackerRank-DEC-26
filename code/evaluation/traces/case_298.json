@@ -1,0 +1,265 @@
+{
+  "case_id": "case_298",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "retrieved_source_ids": [
+    "ad-limit_101",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_298",
+    "delivery_1040",
+    "delivery_1041",
+    "outcome-report_2149",
+    "outcome-report_2150",
+    "outcome-report_2151",
+    "outcome-report_2152",
+    "scope_477",
+    "secondary-report_1109",
+    "secondary-report_1110"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.20053443312644958,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.1048739105463028,
+      "fund_and_test": 0.24198126792907715,
+      "test_only": 0.12955981492996216,
+      "hold_unallocated": 0.5235850214958191
+    },
+    "action_confidence": 0.5235850214958191,
+    "experiment_relevant_p": 0.16083772480487823,
+    "holdback_p": 0.8406712412834167,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.20053443312644958
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.16083772480487823
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8406712412834167
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.3647800286610921,
+        "probabilities": {
+          "fund": 0.1048739105463028,
+          "fund_and_test": 0.24198126792907715,
+          "test_only": 0.12955981492996216,
+          "hold_unallocated": 0.5235850214958191
+        }
+      }
+    },
+    "input_tokens": 1266
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3206 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.8
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_298",
+      "input_tokens": 1266,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 123.47,
+      "cost_usd": 5.95764705882353e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_298:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2263,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 150,
+      "thinking_level": "high",
+      "latency_ms": 986.07,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_298:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5685,
+      "cached_input_tokens": 0,
+      "output_tokens": 1105,
+      "thinking_tokens": 3677,
+      "thinking_level": "high",
+      "latency_ms": 9869.09,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9214,
+  "total_output_tokens": 4954,
+  "total_latency_ms": 14452.69,
+  "total_cost_usd": 5.95764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_298",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_477"
+        },
+        "spend_usd": 115.66,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_298",
+        "detail": "Client marketing request case ID for Stack Leatherette iPhone cases campaign."
+      },
+      {
+        "source_id": "scope_477",
+        "detail": "Eligible scope in Mumbai, iOS mobile."
+      },
+      {
+        "source_id": "ad-limit_101",
+        "detail": "Active ad limit capping ad_34 at scope_477 to max_spend_usd 75."
+      },
+      {
+        "source_id": "delivery_1040",
+        "detail": "Delivery record for ad_33 on scope_477 with pending primary outcome."
+      },
+      {
+        "source_id": "delivery_1041",
+        "detail": "Delivery record for ad_34 on scope_477 with 13 confirmed qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_2151",
+        "detail": "Outcome report confirming 13 retained eligible stack case orders for ad_34."
+      },
+      {
+        "source_id": "outcome-report_2152",
+        "detail": "Outcome report showing qualification review still open (pending) for ad_33."
+      },
+      {
+        "source_id": "secondary-report_1109",
+        "detail": "Secondary report confirming 7.41% return rate for ad_33."
+      },
+      {
+        "source_id": "secondary-report_1110",
+        "detail": "Secondary report confirming 8.0% return rate for ad_34."
+      }
+    ],
+    "rationale": "We can commit $75 of the $150 budget to ad_34 on scope_477, which has achieved 13 confirmed qualifying outcomes (exceeding the 11 required threshold) at a confirmed $8.90 cost per outcome and 8% return rate within limit. Ad_33 remains pending with review open and zero confirmed outcomes, so it cannot be funded per the client rule requiring 11 confirmed outcomes before funding unproven options. The remaining $75 is left unallocated due to ad_34's $75 active spend cap constraint."
+  }
+}
