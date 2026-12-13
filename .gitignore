@@ -1,0 +1,27 @@
+# Local environment secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Python caches & local caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+code/.media_cache.json
+
+# Challenge transcript, staged traces, and generated submissions (per AGENTS.md / SUBMISSION.md)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+tasks/
+code/evaluation/.judge_cache.json
+code/evaluation/sample_run_output.csv
+code/evaluation/usage_report_sample.md
+code/evaluation/evaluation_sample.md
+code/evaluation/subset_run_output.csv
+code/evaluation/usage_report_subset.md
+code/evaluation/traces_sample/
