@@ -1,0 +1,636 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "retrieved_source_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "case_229",
+    "delivery_2050",
+    "delivery_2093",
+    "delivery_2094",
+    "delivery_2095",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4396",
+    "outcome-report_4397",
+    "outcome-report_4398",
+    "outcome-report_4399",
+    "outcome-report_4400",
+    "outcome-report_4401",
+    "outcome-report_4402",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_1177",
+    "scope_1178",
+    "scope_263",
+    "scope_264",
+    "secondary-report_2143",
+    "secondary-report_2144",
+    "secondary-report_2145",
+    "secondary-report_588",
+    "secondary-report_589"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.4579319953918457,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.6564690470695496,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.032791681587696075,
+      "fund_and_test": 0.09550467133522034,
+      "test_only": 0.6309611201286316,
+      "hold_unallocated": 0.2407425343990326
+    },
+    "action_confidence": 0.6309611201286316,
+    "experiment_relevant_p": 0.9310498237609863,
+    "holdback_p": 0.9133407473564148,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.4579319953918457
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9310498237609863
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9133407473564148
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.5079481601715088,
+        "probabilities": {
+          "fund": 0.032791681587696075,
+          "fund_and_test": 0.09550467133522034,
+          "test_only": 0.6309611201286316,
+          "hold_unallocated": 0.2407425343990326
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.6564690470695496
+      }
+    },
+    "input_tokens": 1551
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=1056 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=8, media_calls=0",
+      "latency_ms": 0.5
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4782 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.98
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4779 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.76
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_147",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical ad framed as a purple 'Cadbury Secret Santa Postal Service' service window with a Santa face logo at the top. A purple shutter rolls up to reveal a smiling man in a purple collared shirt and dark grey vest standing in front of shelves of purple parcels and a lit Christmas tree. He holds up a purple rectangular card reading 'Send a free gift secretly' while speaking to the camera, before the shutter pulls back down to display the 'Cadbury Secret Santa' logo. Small white T&C text runs along the bottom throughout.",
+      "audio_transcript": "[Shutter rolling up sound] Man: 'Send a free gift secretly to someone special.' [Shutter rolling down sound]",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/p mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs & privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special",
+        "Max 1 bar per person/mobile number",
+        "Daily redemption cap applies",
+        "UK 18+ only"
+      ],
+      "cta_details": "Learn More (ad CTA); on-screen instructions state 'Scan QR code' and 'Visit - www.cadbury.co.uk/terms-and-conditions'",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A purple shutter rolls up inside the 'Cadbury Secret Santa Postal Service' window frame, revealing a man in a postal vest in front of parcel shelves and a lit Christmas tree."
+        },
+        {
+          "range": "00:01–00:04",
+          "description": "The man holds a purple card reading 'Send a free gift secretly' and says, 'Send a free gift secretly to someone special.'"
+        },
+        {
+          "range": "00:04–00:05",
+          "description": "The purple shutter pulls down with a rolling sound, displaying the 'Cadbury Secret Santa' logo."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_148",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical ad framed as a purple 'Cadbury Secret Santa Postal Service' service window with a Santa face logo at the top. A purple shutter rolls up to reveal a smiling man in a purple collared shirt and dark grey vest standing in front of shelves of purple parcels and a lit Christmas tree. He holds up a purple rectangular card reading 'Send a free gift secretly' while speaking to the camera, before the shutter pulls back down to display the 'Cadbury Secret Santa' logo. Small white T&C text runs along the bottom throughout.",
+      "audio_transcript": "[Shutter rolling up sound] Man: 'Send a free gift secretly to someone special.' [Shutter rolling down sound]",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/p mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs & privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special",
+        "Max 1 bar per person/mobile number",
+        "Daily redemption cap applies",
+        "UK 18+ only"
+      ],
+      "cta_details": "Learn More (ad CTA); on-screen instructions state 'Scan QR code' and 'Visit - www.cadbury.co.uk/terms-and-conditions'",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A purple shutter rolls up inside the 'Cadbury Secret Santa Postal Service' window frame, revealing a man in a postal vest in front of parcel shelves and a lit Christmas tree."
+        },
+        {
+          "range": "00:01–00:04",
+          "description": "The man holds a purple card reading 'Send a free gift secretly' and says, 'Send a free gift secretly to someone special.'"
+        },
+        {
+          "range": "00:04–00:05",
+          "description": "The purple shutter pulls down with a rolling sound, displaying the 'Cadbury Secret Santa' logo."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_18",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical ad framed as a purple 'Cadbury Secret Santa Postal Service' service window with a Santa face logo at the top. A purple shutter rolls up to reveal a smiling man in a purple collared shirt and dark grey vest standing in front of shelves of purple parcels and a lit Christmas tree. He holds up a purple rectangular card reading 'Send a free gift secretly' while speaking to the camera, before the shutter pulls back down to display the 'Cadbury Secret Santa' logo. Small white T&C text runs along the bottom throughout.",
+      "audio_transcript": "[Shutter rolling up sound] Man: 'Send a free gift secretly to someone special.' [Shutter rolling down sound]",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/p mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs & privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special",
+        "Max 1 bar per person/mobile number",
+        "Daily redemption cap applies",
+        "UK 18+ only"
+      ],
+      "cta_details": "Learn More (ad CTA); on-screen instructions state 'Scan QR code' and 'Visit - www.cadbury.co.uk/terms-and-conditions'",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A purple shutter rolls up inside the 'Cadbury Secret Santa Postal Service' window frame, revealing a man in a postal vest in front of parcel shelves and a lit Christmas tree."
+        },
+        {
+          "range": "00:01–00:04",
+          "description": "The man holds a purple card reading 'Send a free gift secretly' and says, 'Send a free gift secretly to someone special.'"
+        },
+        {
+          "range": "00:04–00:05",
+          "description": "The purple shutter pulls down with a rolling sound, displaying the 'Cadbury Secret Santa' logo."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_19",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical ad framed as a purple 'Cadbury Secret Santa Postal Service' service window with a Santa face logo at the top. A purple shutter rolls up to reveal a smiling man in a purple collared shirt and dark grey vest standing in front of shelves of purple parcels and a lit Christmas tree. He holds up a purple rectangular card reading 'Send a free gift secretly' while speaking to the camera, before the shutter pulls back down to display the 'Cadbury Secret Santa' logo. Small white T&C text runs along the bottom throughout.",
+      "audio_transcript": "[Shutter rolling up sound] Man: 'Send a free gift secretly to someone special.' [Shutter rolling down sound]",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/p mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs & privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special",
+        "Max 1 bar per person/mobile number",
+        "Daily redemption cap applies",
+        "UK 18+ only"
+      ],
+      "cta_details": "Learn More (ad CTA); on-screen instructions state 'Scan QR code' and 'Visit - www.cadbury.co.uk/terms-and-conditions'",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A purple shutter rolls up inside the 'Cadbury Secret Santa Postal Service' window frame, revealing a man in a postal vest in front of parcel shelves and a lit Christmas tree."
+        },
+        {
+          "range": "00:01–00:04",
+          "description": "The man holds a purple card reading 'Send a free gift secretly' and says, 'Send a free gift secretly to someone special.'"
+        },
+        {
+          "range": "00:04–00:05",
+          "description": "The purple shutter pulls down with a rolling sound, displaying the 'Cadbury Secret Santa' logo."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_20",
+      "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+      "media_type": "image",
+      "visual_summary": "A festive Christmas scene featuring a decorated Christmas tree with a gold star on top, wrapped in a red ribbon bearing the Lindt logo. The tree is surrounded by wrapped presents in red and green boxes with ribbons, set against a red background with curtains and wood paneling. The Lindt logo appears in large gold script at the top, along with text overlays in the center.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Lindt",
+        "Chocolate Gifts",
+        "Delivered",
+        "to your Door"
+      ],
+      "offers_and_claims": [
+        "Chocolate Gifts Delivered to your Door"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_21",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video",
+      "visual_summary": "A vertical ad framed as a purple 'Cadbury Secret Santa Postal Service' service window with a Santa face logo at the top. A purple shutter rolls up to reveal a smiling man in a purple collared shirt and dark grey vest standing in front of shelves of purple parcels and a lit Christmas tree. He holds up a purple rectangular card reading 'Send a free gift secretly' while speaking to the camera, before the shutter pulls back down to display the 'Cadbury Secret Santa' logo. Small white T&C text runs along the bottom throughout.",
+      "audio_transcript": "[Shutter rolling up sound] Man: 'Send a free gift secretly to someone special.' [Shutter rolling down sound]",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/p mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs & privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special",
+        "Max 1 bar per person/mobile number",
+        "Daily redemption cap applies",
+        "UK 18+ only"
+      ],
+      "cta_details": "Learn More (ad CTA); on-screen instructions state 'Scan QR code' and 'Visit - www.cadbury.co.uk/terms-and-conditions'",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01",
+          "description": "A purple shutter rolls up inside the 'Cadbury Secret Santa Postal Service' window frame, revealing a man in a postal vest in front of parcel shelves and a lit Christmas tree."
+        },
+        {
+          "range": "00:01–00:04",
+          "description": "The man holds a purple card reading 'Send a free gift secretly' and says, 'Send a free gift secretly to someone special.'"
+        },
+        {
+          "range": "00:04–00:05",
+          "description": "The purple shutter pulls down with a rolling sound, displaying the 'Cadbury Secret Santa' logo."
+        }
+      ],
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "ad_id": "ad_22",
+      "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media_type": "video",
+      "visual_summary": "A man in a post office themed purple booth presents purple placards promoting Cadbury Secret Santa.",
+      "audio_transcript": "Send a free gift secretly to someone special. Look out for posters where you live.",
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "Look out for posters where you live",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/ mobile number. Visit www.cadbury.co.uk/terms and conditions for full T&Cs + privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.1",
+          "description": "An empty Cadbury Secret Santa postal service booth is shown."
+        },
+        {
+          "range": "00:01.1–00:07.9",
+          "description": "A man appears in the booth holding up placards with messages about sending a free gift and looking out for posters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_23",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "media_type": "video",
+      "visual_summary": "A festive purple background with falling snow. The ad features a cute, paper-craft style cartoon Santa Claus popping out from the right side of the screen and eventually moving to the center to make a 'shush' gesture with his finger.",
+      "audio_transcript": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+      "on_screen_text": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2020. Daily redemption cap applies. Scan QR code. Max 1 bar p mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "offers_and_claims": [
+        "Send a free gift secretly to someone special"
+      ],
+      "cta_details": "Search Cadbury Secret Santa",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.2",
+          "description": "Purple background with falling snow and Cadbury Secret Santa text."
+        },
+        {
+          "range": "00:01.2–00:04",
+          "description": "Santa Claus peeks out from the right side of the frame."
+        },
+        {
+          "range": "00:01.2–00:04.2",
+          "description": "Santa moves to the center."
+        },
+        {
+          "range": "00:04–00:10.0",
+          "description": "Santa in center making a shushing motion while the Cadbury Secret Santa branding is displayed."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_AVAILABLE_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "available_for_test_usd=135.0 != unallocated_budget_usd=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.63"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_229",
+      "input_tokens": 1551,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 225.05,
+      "cost_usd": 7.298823529411765e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_229:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3019,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 243,
+      "thinking_level": "high",
+      "latency_ms": 1282.65,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_229:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 13342,
+      "cached_input_tokens": 2034,
+      "output_tokens": 1527,
+      "thinking_tokens": 4206,
+      "thinking_level": "high",
+      "latency_ms": 13326.2,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_229:free_high:gemini-3.5-flash-lite:t2",
+      "input_tokens": 19142,
+      "cached_input_tokens": 12224,
+      "output_tokens": 1520,
+      "thinking_tokens": 743,
+      "thinking_level": "high",
+      "latency_ms": 5889.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 37054,
+  "total_output_tokens": 8289,
+  "total_latency_ms": 24992.25,
+  "total_cost_usd": 7.298823529411765e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_229",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 468
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "Visual intro / packaging imagery",
+        "proposed_change": "Introduce wrapped gift box visuals and ribbon motifs at the start of the video ad, inspired by the Lindt peer creative.",
+        "reference": "Lindt ad_20 image showing red and green wrapped presents and ribbon decoration under a Christmas tree ('Wrapped, ready and delivered straight to their door').",
+        "reason": "Peer creative packaging visuals can enhance holiday appeal and drive higher initial engagement interactions.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Ad 21 (Baseline Postal Window)",
+          "Proposed Gift-Box Intro Ad (Ad 21 + Lindt-inspired wrapped gift visuals)"
+        ],
+        "varied": [
+          "Initial visual framing (adding wrapped gift boxes / ribbon intro)"
+        ],
+        "held_fixed": [
+          "Targeting (Greater London iOS mobile), CTA ('Learn More'), and core offer (free Cadbury Secret Santa bar)"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the new creative variant if cost per confirmed eligible gift claim is lower than USD 8.03 and rejected claim rate remains <= 8%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": null,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_229",
+        "detail": "Case marketing parameters and constraints for campaign_04."
+      },
+      {
+        "source_id": "scope_1177",
+        "detail": "Eligible scope in Greater London for mobile iOS users."
+      },
+      {
+        "source_id": "delivery_2093",
+        "detail": "Historical delivery record for ad_21 showing spend of USD 1011.24."
+      },
+      {
+        "source_id": "delivery_2094",
+        "detail": "Historical delivery record for ad_23 showing spend of USD 1011.24."
+      },
+      {
+        "source_id": "delivery_2096",
+        "detail": "Reference Lindt peer delivery extract showing engagement and fulfillment metrics."
+      },
+      {
+        "source_id": "outcome-report_4397",
+        "detail": "Confirmed eligible gift claims for ad_21 (126 claims)."
+      },
+      {
+        "source_id": "outcome-report_4399",
+        "detail": "Confirmed eligible gift claims for ad_23 (90 claims)."
+      },
+      {
+        "source_id": "secondary-report_2143",
+        "detail": "Secondary metric rejection rate for ad_21 (4.0%)."
+      },
+      {
+        "source_id": "secondary-report_2144",
+        "detail": "Secondary metric rejection rate for ad_23 (5.77%)."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Lindt peer creative featuring wrapped gift presentation."
+      }
+    ],
+    "rationale": "Lindt cannot directly set a strict engagement target for Cadbury's free-gift claims because Lindt's delivery (delivery_2096) measures paid chocolate orders rather than free promotional claims. Client spend of USD 135.0 should be allocated entirely to ad_21 in Greater London (scope_1177), which achieves the lowest cost per confirmed gift claim at USD 8.03 while maintaining a 4.0% rejection rate below the 8.0% limit. Inspired by the wrapped gift box and ribbon presentation in peer creative ad_20, a future creative test should incorporate festive gift-boxing visuals to boost initial engagement."
+  }
+}
