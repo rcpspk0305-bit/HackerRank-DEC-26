@@ -1,0 +1,275 @@
+{
+  "case_id": "case_247",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "retrieved_source_ids": [
+    "ad-limit_731",
+    "ad-limit_732",
+    "ad-limit_733",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_247",
+    "delivery_1000",
+    "delivery_1001",
+    "delivery_1002",
+    "outcome-report_2055",
+    "outcome-report_2056",
+    "outcome-report_2057",
+    "outcome-report_2058",
+    "outcome-report_2060",
+    "outcome-report_2061",
+    "scope_451",
+    "scope_452",
+    "secondary-report_1069",
+    "secondary-report_1070",
+    "secondary-report_1071"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03381909802556038,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.4356570541858673,
+      "fund_and_test": 0.3971547484397888,
+      "test_only": 0.02812640182673931,
+      "hold_unallocated": 0.13906176388263702
+    },
+    "action_confidence": 0.4356570541858673,
+    "experiment_relevant_p": 0.030969345942139626,
+    "holdback_p": 0.2603519856929779,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03381909802556038
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.030969345942139626
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.2603519856929779
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.24754273891448975,
+        "probabilities": {
+          "fund": 0.4356570541858673,
+          "fund_and_test": 0.3971547484397888,
+          "test_only": 0.02812640182673931,
+          "hold_unallocated": 0.13906176388263702
+        }
+      }
+    },
+    "input_tokens": 1215
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3212 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.52
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.44"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_247",
+      "input_tokens": 1215,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 123.6,
+      "cost_usd": 5.717647058823529e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_247:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2308,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 83,
+      "thinking_level": "high",
+      "latency_ms": 1121.09,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_247:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5522,
+      "cached_input_tokens": 0,
+      "output_tokens": 1133,
+      "thinking_tokens": 3350,
+      "thinking_level": "high",
+      "latency_ms": 10036.67,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 9045,
+  "total_output_tokens": 4588,
+  "total_latency_ms": 20427.86,
+  "total_cost_usd": 5.717647058823529e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_247",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 107.0
+      }
+    ],
+    "unallocated_budget_usd": 13.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 140,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_247",
+        "detail": "Case marketing request parameters for case_247 in Texas."
+      },
+      {
+        "source_id": "scope_451",
+        "detail": "Eligible scope in Texas for LinkedIn Campaign Manager exercise."
+      },
+      {
+        "source_id": "ad-limit_733",
+        "detail": "Signed indivisible booking for ad_132 at $107 total block price."
+      },
+      {
+        "source_id": "ad-limit_731",
+        "detail": "Signed indivisible booking for ad_131 at $53 total block price."
+      },
+      {
+        "source_id": "delivery_1000",
+        "detail": "Historical delivery for ad_131 with spend $590.1 and 140 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1001",
+        "detail": "Historical delivery for ad_132 with spend $590.1 and 98 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_2056",
+        "detail": "Confirmed qualifying outcomes for delivery_1000 (140)."
+      },
+      {
+        "source_id": "outcome-report_2058",
+        "detail": "Confirmed qualifying outcomes for delivery_1001 (98)."
+      },
+      {
+        "source_id": "secondary-report_1069",
+        "detail": "Settled secondary rate for ad_131 (7.92% failure rate)."
+      },
+      {
+        "source_id": "secondary-report_1070",
+        "detail": "Settled secondary rate for ad_132 (7.04% failure rate)."
+      }
+    ],
+    "rationale": "LinkedIn should reserve the Texas placement block for ad_132 at $107, as it projects 17 verified first sandbox publishes compared to 12 for ad_131, successfully maximizing confirmed outcomes within the $120 budget. Both blocks meet the secondary failure rate limit of 10% with confirmed settled rates under 8%. The remaining $13 is left unallocated."
+  }
+}
