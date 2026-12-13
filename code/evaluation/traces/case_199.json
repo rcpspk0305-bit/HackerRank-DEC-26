@@ -1,0 +1,272 @@
+{
+  "case_id": "case_199",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_199",
+    "delivery_952",
+    "delivery_953",
+    "delivery_954",
+    "outcome-report_1944",
+    "outcome-report_1946",
+    "outcome-report_1947",
+    "outcome-report_1948",
+    "outcome-report_1949",
+    "outcome-report_1950",
+    "scope_419",
+    "scope_420",
+    "secondary-report_1021",
+    "secondary-report_1022",
+    "secondary-report_1023"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.08066358417272568,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.15928348898887634,
+      "fund_and_test": 0.1886652559041977,
+      "test_only": 0.22190208733081818,
+      "hold_unallocated": 0.430149108171463
+    },
+    "action_confidence": 0.430149108171463,
+    "experiment_relevant_p": 0.14112412929534912,
+    "holdback_p": 0.5539276003837585,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.08066358417272568
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.14112412929534912
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5539276003837585
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.24019881089528403,
+        "probabilities": {
+          "fund": 0.15928348898887634,
+          "fund_and_test": 0.1886652559041977,
+          "test_only": 0.22190208733081818,
+          "hold_unallocated": 0.430149108171463
+        }
+      }
+    },
+    "input_tokens": 1013
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.09
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3195 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.54
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_199",
+      "input_tokens": 1013,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 156.01,
+      "cost_usd": 4.7670588235294116e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_199:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2243,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 125,
+      "thinking_level": "high",
+      "latency_ms": 1031.42,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_199:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5265,
+      "cached_input_tokens": 0,
+      "output_tokens": 1113,
+      "thinking_tokens": 2313,
+      "thinking_level": "high",
+      "latency_ms": 7879.83,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8521,
+  "total_output_tokens": 3573,
+  "total_latency_ms": 12484.76,
+  "total_cost_usd": 4.7670588235294116e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_199",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "spend_usd": 909.5,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 3250.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 786
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "spend_usd": 909.5,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 4290.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 675
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_199",
+        "detail": "Campaign request for case_199 with $125 budget."
+      },
+      {
+        "source_id": "scope_419",
+        "detail": "Eligible target scope in US Northeast mobile iOS."
+      },
+      {
+        "source_id": "delivery_952",
+        "detail": "Historical delivery for ad_50 showing spend $909.5 and orders placed vs retained."
+      },
+      {
+        "source_id": "delivery_953",
+        "detail": "Historical delivery for ad_51 showing spend $909.5 and higher net contribution."
+      },
+      {
+        "source_id": "outcome-report_1944",
+        "detail": "Playset order placed count for ad_50."
+      },
+      {
+        "source_id": "outcome-report_1946",
+        "detail": "Playset order placed count for ad_51."
+      },
+      {
+        "source_id": "outcome-report_1947",
+        "detail": "Retained eligible playset order count for ad_51."
+      },
+      {
+        "source_id": "outcome-report_1948",
+        "detail": "Retained eligible playset order count for ad_50 with measurement definition exclusions."
+      },
+      {
+        "source_id": "secondary-report_1021",
+        "detail": "Late gift delivery rate report for delivery_952 meeting limit <= 8%."
+      },
+      {
+        "source_id": "secondary-report_1022",
+        "detail": "Late gift delivery rate report for delivery_953 meeting limit <= 8%."
+      }
+    ],
+    "rationale": "The discrepancy between initial playset orders placed and final retained orders is due to returns, wrong SKUs fulfilled, or customers not keeping playsets through the return window. The remaining $125 budget should be allocated entirely to ad_51 in scope_419, as it generates superior net contribution ($4,290.5 vs $3,250.5) while fully satisfying the late gift delivery rate limit."
+  }
+}

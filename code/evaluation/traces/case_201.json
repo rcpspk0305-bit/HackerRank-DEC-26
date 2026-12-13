@@ -1,0 +1,350 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "retrieved_source_ids": [
+    "ad-limit_208",
+    "ad-limit_209",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_201",
+    "delivery_1476",
+    "delivery_1477",
+    "delivery_1478",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3104",
+    "outcome-report_3105",
+    "outcome-report_3106",
+    "outcome-report_3107",
+    "outcome-report_3108",
+    "outcome-report_3109",
+    "outcome-report_3110",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "scope_760",
+    "scope_761",
+    "secondary-report_1545",
+    "secondary-report_1546",
+    "secondary-report_1547",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.16262197494506836,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.521109402179718,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.36025387048721313,
+      "fund_and_test": 0.3189676105976105,
+      "test_only": 0.1177191436290741,
+      "hold_unallocated": 0.20305931568145752
+    },
+    "action_confidence": 0.36025387048721313,
+    "experiment_relevant_p": 0.5639221668243408,
+    "holdback_p": 0.5676389336585999,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.16262197494506836
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.5639221668243408
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5676389336585999
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.14700516064961752,
+        "probabilities": {
+          "fund": 0.36025387048721313,
+          "fund_and_test": 0.3189676105976105,
+          "test_only": 0.1177191436290741,
+          "hold_unallocated": 0.20305931568145752
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.521109402179718
+      }
+    },
+    "input_tokens": 1638
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4404 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.66
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.36"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_201",
+      "input_tokens": 1638,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 183.9,
+      "cost_usd": 7.708235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_201:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2692,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 138,
+      "thinking_level": "high",
+      "latency_ms": 1117.84,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_201:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8880,
+      "cached_input_tokens": 0,
+      "output_tokens": 1603,
+      "thinking_tokens": 6669,
+      "thinking_level": "high",
+      "latency_ms": 18244.98,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13210,
+  "total_output_tokens": 8448,
+  "total_latency_ms": 28735.77,
+  "total_cost_usd": 7.708235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_201",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 45.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1190
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 1024
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "spend_usd": 1320.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 1035
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "messaging",
+        "proposed_change": "Prioritize ad_41 (group chat continuity) over ad_42 (Quick Share) as supported by actual delivery performance.",
+        "reference": "ad_41",
+        "reason": "ad_41 achieved a lower cost per retained switcher order ($5.55) compared to ad_42 ($9.71 in CA and $16.50 in TX), correcting the misattribution in the planning deck.",
+        "source_id": "outcome-report_3105"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_201",
+        "detail": "Case context and budget constraints for campaign_09."
+      },
+      {
+        "source_id": "scope_760",
+        "detail": "Approved market scope in California for mobile iOS users."
+      },
+      {
+        "source_id": "scope_761",
+        "detail": "Approved market scope in Texas for mobile Android users."
+      },
+      {
+        "source_id": "ad-limit_208",
+        "detail": "Active ad limit of $80 for ad_41 on scope_760."
+      },
+      {
+        "source_id": "ad-limit_209",
+        "detail": "Active ad limit of $80 for ad_42 on scope_760."
+      },
+      {
+        "source_id": "delivery_1476",
+        "detail": "Delivery record for ad_41 on scope_760 with 224 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1477",
+        "detail": "Delivery record for ad_42 on scope_760 with 128 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1478",
+        "detail": "Delivery record for ad_42 on scope_761 with 80 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_3105",
+        "detail": "Outcome report confirming 224 retained switcher orders for ad_41."
+      },
+      {
+        "source_id": "secondary-report_1545",
+        "detail": "Secondary report confirming return rate of 7.06% for ad_41."
+      }
+    ],
+    "rationale": "Fund ad_41 with $80.00 in California (scope_760) where it achieves a superior cost per retained outcome of $5.55 (return rate 7.06%), and fund ad_42 with $35.00 in Texas (scope_761) where it delivers at $16.50 (return rate 7.25%). This corrects the planning deck's misattribution of ad_42 and utilizes available market caps up to the $115.00 approved placement maximum, leaving $45.00 unallocated from the $160.00 budget."
+  }
+}

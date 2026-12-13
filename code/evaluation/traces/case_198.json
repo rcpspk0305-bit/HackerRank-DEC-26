@@ -1,0 +1,323 @@
+{
+  "case_id": "case_198",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "retrieved_source_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_198",
+    "delivery_2079",
+    "delivery_2080",
+    "delivery_2081",
+    "delivery_2082",
+    "outcome-report_4367",
+    "outcome-report_4368",
+    "outcome-report_4369",
+    "outcome-report_4370",
+    "outcome-report_4371",
+    "outcome-report_4372",
+    "outcome-report_4373",
+    "outcome-report_4374",
+    "outcome-report_4375",
+    "scope_1166",
+    "scope_1167",
+    "scope_1168",
+    "secondary-report_2131",
+    "secondary-report_2132",
+    "secondary-report_2133"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.05302662402391434,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.25165536999702454,
+      "fund_and_test": 0.29737094044685364,
+      "test_only": 0.2088446170091629,
+      "hold_unallocated": 0.2421291172504425
+    },
+    "action_confidence": 0.29737094044685364,
+    "experiment_relevant_p": 0.5988988280296326,
+    "holdback_p": 0.7855156660079956,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.05302662402391434
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.5988988280296326
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7855156660079956
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.06316125392913818,
+        "probabilities": {
+          "fund": 0.25165536999702454,
+          "fund_and_test": 0.29737094044685364,
+          "test_only": 0.2088446170091629,
+          "hold_unallocated": 0.2421291172504425
+        }
+      }
+    },
+    "input_tokens": 1009
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=636 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3103 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.58
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3207 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.55
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_1167 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_198",
+      "input_tokens": 1009,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 89.64,
+      "cost_usd": 4.748235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_198:free_medium:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2660,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 351,
+      "thinking_level": "medium",
+      "latency_ms": 4362.51,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_198:free_medium:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6653,
+      "cached_input_tokens": 0,
+      "output_tokens": 1083,
+      "thinking_tokens": 276,
+      "thinking_level": "medium",
+      "latency_ms": 6284.26,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_198:free_medium:gemini-3.1-flash-lite:t2",
+      "input_tokens": 8070,
+      "cached_input_tokens": 4051,
+      "output_tokens": 1119,
+      "thinking_tokens": 20,
+      "thinking_level": "medium",
+      "latency_ms": 4339.45,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 18392,
+  "total_output_tokens": 2887,
+  "total_latency_ms": 25389.82,
+  "total_cost_usd": 4.748235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_198",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 255,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 945
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_83",
+        "element": "ad_copy",
+        "proposed_change": "Test against ad_81 to leverage the strong video creative with a discount-focused hook.",
+        "reference": "ad_81",
+        "reason": "ad_81 is currently the most efficient performer; ad_83 shares the same video but provides a unique 'under $5' value proposition.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_81",
+          "ad_83"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "video_creative"
+        ],
+        "finding": null,
+        "decision_rule": "Highest qualifying outcomes at lowest cost per outcome, while maintaining substitution_rate <= 10%.",
+        "estimated_cost_usd": 320.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_198",
+        "detail": "Primary case file for campaign_18."
+      },
+      {
+        "source_id": "scope_1167",
+        "detail": "Target scope in Atlanta for mobile/iOS."
+      },
+      {
+        "source_id": "delivery_2082",
+        "detail": "Reference extract provided does not contain fulfilled order outcomes, making it unsuitable for benchmarking."
+      },
+      {
+        "source_id": "outcome-report_4368",
+        "detail": "Outcome report for ad_81 confirmed 315 fulfilled orders."
+      }
+    ],
+    "rationale": "Delivery_2082 is an unreliable benchmark as it contains landing sessions but lacks fulfilled order outcomes. Ad_81 is the clear top performer in scope_1167 with a cost-per-outcome of $3.99 and a substitution rate of 6.25%, well within the 10% limit. All available budget is allocated to ad_81."
+  }
+}
