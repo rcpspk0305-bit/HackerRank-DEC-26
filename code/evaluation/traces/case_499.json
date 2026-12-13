@@ -1,0 +1,341 @@
+{
+  "case_id": "case_499",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "retrieved_source_ids": [
+    "ad-limit_392",
+    "ad-limit_393",
+    "ad-limit_394",
+    "ad-limit_395",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_499",
+    "delivery_1792",
+    "delivery_1793",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3764",
+    "outcome-report_3765",
+    "outcome-report_3766",
+    "outcome-report_3767",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "scope_970",
+    "scope_971",
+    "secondary-report_1861",
+    "secondary-report_1862",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.046050991863012314,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.2988205850124359,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.1743725836277008,
+      "fund_and_test": 0.19670037925243378,
+      "test_only": 0.29666757583618164,
+      "hold_unallocated": 0.33225953578948975
+    },
+    "action_confidence": 0.33225953578948975,
+    "experiment_relevant_p": 0.08691864460706711,
+    "holdback_p": 0.3232499063014984,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.046050991863012314
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.08691864460706711
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.3232499063014984
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.109679381052653,
+        "probabilities": {
+          "fund": 0.1743725836277008,
+          "fund_and_test": 0.19670037925243378,
+          "test_only": 0.29666757583618164,
+          "hold_unallocated": 0.33225953578948975
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.2988205850124359
+      }
+    },
+    "input_tokens": 1594
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2999 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.81
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2998 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.73
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=False inconsistent with available=0.0 vs est=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_499",
+      "input_tokens": 1594,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 144.52,
+      "cost_usd": 7.501176470588236e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_499:free_medium:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2671,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 879.46,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_499:free_medium:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8251,
+      "cached_input_tokens": 0,
+      "output_tokens": 1079,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 4872.43,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_499:free_medium:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9392,
+      "cached_input_tokens": 6086,
+      "output_tokens": 1079,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 3056.42,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 21908,
+  "total_output_tokens": 2196,
+  "total_latency_ms": 33633.06,
+  "total_cost_usd": 7.501176470588236e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_499",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 819
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_971"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 533
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate more social proof regarding group chat migration smoothness.",
+        "reference": null,
+        "reason": "Ad 41 is the top performer in cost per retained order ($4.44 vs $6.22).",
+        "source_id": "case_499"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_41",
+          "ad_42"
+        ],
+        "varied": [
+          "creative_assets"
+        ],
+        "held_fixed": [
+          "scope"
+        ],
+        "finding": null,
+        "decision_rule": "Test whether creative for ad_41 can improve performance in the scope 971 region, targeting lower CPA.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_499",
+        "detail": "Case ID for current budget allocation"
+      },
+      {
+        "source_id": "ad-limit_393",
+        "detail": "Binding limit on scope 970 for ad 41"
+      },
+      {
+        "source_id": "scope_970",
+        "detail": "Eligible scope for budget allocation"
+      },
+      {
+        "source_id": "outcome-report_3765",
+        "detail": "Verified outcomes for ad 41"
+      }
+    ],
+    "rationale": "Ad 41 in scope 970 is the most cost-efficient performer with a CPA of $4.44 and satisfies the 10% return rate limit. Given the binding limit on inventory, the full additional budget of $160 is allocated to ad 41 in scope 970 to maximize retained orders."
+  }
+}
