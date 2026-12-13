@@ -1,0 +1,371 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "retrieved_source_ids": [
+    "ad-limit_358",
+    "ad-limit_359",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_463",
+    "delivery_1753",
+    "delivery_1754",
+    "delivery_1755",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_3683",
+    "outcome-report_3684",
+    "outcome-report_3685",
+    "outcome-report_3686",
+    "outcome-report_3687",
+    "outcome-report_3688",
+    "outcome-report_3689",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_940",
+    "scope_941",
+    "secondary-report_1822",
+    "secondary-report_1823",
+    "secondary-report_1824"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.18577519059181213,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.321654736995697,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.3022534251213074,
+      "fund_and_test": 0.25815656781196594,
+      "test_only": 0.18525925278663635,
+      "hold_unallocated": 0.25433075428009033
+    },
+    "action_confidence": 0.3022534251213074,
+    "experiment_relevant_p": 0.7413303256034851,
+    "holdback_p": 0.41818636655807495,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.18577519059181213
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.7413303256034851
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.41818636655807495
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.06967123349507649,
+        "probabilities": {
+          "fund": 0.3022534251213074,
+          "fund_and_test": 0.25815656781196594,
+          "test_only": 0.18525925278663635,
+          "hold_unallocated": 0.25433075428009033
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.321654736995697
+      }
+    },
+    "input_tokens": 1633
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.14
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3311 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.49
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 35.65383049s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '35s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_463",
+      "input_tokens": 1633,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 121.64,
+      "cost_usd": 7.684705882352941e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_463:gem_med:gemini-3.5-flash-lite:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_463:or_med:t0",
+      "input_tokens": 2825,
+      "cached_input_tokens": 244,
+      "output_tokens": 140,
+      "thinking_tokens": 47,
+      "thinking_level": "medium",
+      "latency_ms": 2259.66,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_463:or_med:t1",
+      "input_tokens": 8301,
+      "cached_input_tokens": 2804,
+      "output_tokens": 1174,
+      "thinking_tokens": 526,
+      "thinking_level": "medium",
+      "latency_ms": 70618.36,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12759,
+  "total_output_tokens": 1887,
+  "total_latency_ms": 73142.62,
+  "total_cost_usd": 7.684705882352941e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_463",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 440
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "spend_usd": 703.7,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 189
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_463",
+        "detail": "Case and budget USD 125 as of 2026-09-24"
+      },
+      {
+        "source_id": "scope_940",
+        "detail": "Eligible California scope capped at USD 62"
+      },
+      {
+        "source_id": "scope_941",
+        "detail": "Eligible New York scope capped at USD 35"
+      },
+      {
+        "source_id": "ad-limit_358",
+        "detail": "Active cap USD 62 for ad_92 in scope_940"
+      },
+      {
+        "source_id": "ad-limit_359",
+        "detail": "Active cap USD 62 for ad_93 in scope_940"
+      },
+      {
+        "source_id": "delivery_1753",
+        "detail": "Delivery for ad_92 in scope_940"
+      },
+      {
+        "source_id": "delivery_1754",
+        "detail": "Delivery for ad_93 in scope_940"
+      },
+      {
+        "source_id": "delivery_1755",
+        "detail": "Delivery for ad_93 in scope_941"
+      },
+      {
+        "source_id": "outcome-report_3684",
+        "detail": "200 retained eligible orders for ad_92 scope_940"
+      },
+      {
+        "source_id": "outcome-report_3686",
+        "detail": "140 retained eligible orders for ad_93 scope_940"
+      },
+      {
+        "source_id": "outcome-report_3688",
+        "detail": "110 retained eligible orders for ad_93 scope_941"
+      },
+      {
+        "source_id": "secondary-report_1822",
+        "detail": "16/240 return rate for ad_92 scope_940"
+      },
+      {
+        "source_id": "secondary-report_1823",
+        "detail": "33/440 return rate for ad_93 scope_940"
+      },
+      {
+        "source_id": "secondary-report_1824",
+        "detail": "9/189 return rate for ad_93 scope_941"
+      }
+    ],
+    "rationale": "The planning deck credit to ad_93 is not supported by delivery-level retained outcomes: ad_92 in California delivered 200 retained orders at USD 3.31 cost per outcome versus ad_93 at USD 4.73 in California and USD 6.40 in New York, and all pass the 10% return-rate limit. Fund ad_92 in scope_940 to its USD 62 cap, then ad_93 in scope_941 to its USD 35 cap. The remaining USD 28 stays unallocated because the California scope cap is exhausted and no other passing eligible room remains."
+  }
+}
