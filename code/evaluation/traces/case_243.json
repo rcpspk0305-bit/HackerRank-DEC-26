@@ -1,0 +1,264 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_243",
+    "delivery_994",
+    "delivery_995",
+    "delivery_996",
+    "outcome-report_2042",
+    "outcome-report_2043",
+    "outcome-report_2044",
+    "outcome-report_2045",
+    "outcome-report_2046",
+    "outcome-report_2047",
+    "scope_447",
+    "scope_448",
+    "secondary-report_1063",
+    "secondary-report_1064",
+    "secondary-report_1065"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.15388961136341095,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.24946652352809906,
+      "fund_and_test": 0.2635645568370819,
+      "test_only": 0.19017258286476135,
+      "hold_unallocated": 0.2967962920665741
+    },
+    "action_confidence": 0.2967962920665741,
+    "experiment_relevant_p": 0.21611879765987396,
+    "holdback_p": 0.7234873175621033,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.15388961136341095
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.21611879765987396
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.7234873175621033
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.062395056088765465,
+        "probabilities": {
+          "fund": 0.24946652352809906,
+          "fund_and_test": 0.2635645568370819,
+          "test_only": 0.19017258286476135,
+          "hold_unallocated": 0.2967962920665741
+        }
+      }
+    },
+    "input_tokens": 951
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2126 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.26
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "OpenRouter free pool failed: nvidia/nemotron-3.5-lightning:free -> HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_243",
+      "input_tokens": 951,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 88.87,
+      "cost_usd": 4.475294117647059e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "meta/muse-ember-1.1:free",
+      "purpose": "agent:case_243:or_med:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_243:gem_med:gemini-3.1-flash-lite:t0",
+      "input_tokens": 1992,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 4003.37,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_243:gem_med:gemini-3.1-flash-lite:t1",
+      "input_tokens": 4785,
+      "cached_input_tokens": 0,
+      "output_tokens": 818,
+      "thinking_tokens": 0,
+      "thinking_level": "medium",
+      "latency_ms": 2572.04,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7728,
+  "total_output_tokens": 840,
+  "total_latency_ms": 6746.07,
+  "total_cost_usd": 4.475294117647059e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_243",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 7094.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 575
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 4574.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_243",
+        "detail": "Campaign strategy and constraints."
+      },
+      {
+        "source_id": "scope_447",
+        "detail": "Allocated scope"
+      },
+      {
+        "source_id": "outcome-report_2043",
+        "detail": "Outcomes for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1063",
+        "detail": "Return rate for ad_123"
+      }
+    ],
+    "rationale": "Ad_123 yields a higher net_value (7094.28 USD) compared to ad_124 (4574.28 USD) while remaining within the coastal_collection_return_rate limit of 8%. Therefore, the full remaining budget of 155.0 USD is allocated to ad_123 in scope_447."
+  }
+}
