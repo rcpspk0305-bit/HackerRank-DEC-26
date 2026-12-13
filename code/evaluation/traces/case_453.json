@@ -1,0 +1,347 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "retrieved_source_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_453",
+    "delivery_1163",
+    "delivery_1164",
+    "delivery_1165",
+    "outcome-report_2430",
+    "outcome-report_2431",
+    "outcome-report_2432",
+    "outcome-report_2433",
+    "outcome-report_2434",
+    "outcome-report_2435",
+    "scope_558",
+    "scope_559",
+    "secondary-report_1232",
+    "secondary-report_1233",
+    "secondary-report_1234"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.1233615055680275,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.4787101745605469,
+      "fund_and_test": 0.47069913148880005,
+      "test_only": 0.020094243809580803,
+      "hold_unallocated": 0.030496401712298393
+    },
+    "action_confidence": 0.4787101745605469,
+    "experiment_relevant_p": 0.1719653308391571,
+    "holdback_p": 0.4461553394794464,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.1233615055680275
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.1719653308391571
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4461553394794464
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.3049468994140625,
+        "probabilities": {
+          "fund": 0.4787101745605469,
+          "fund_and_test": 0.47069913148880005,
+          "test_only": 0.020094243809580803,
+          "hold_unallocated": 0.030496401712298393
+        }
+      }
+    },
+    "input_tokens": 969
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=681 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2495 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.53
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2491 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.56
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2491 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.55
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, proposed comparisons require comparison_id=None and non-empty decision_rule [type=value_error, input_value={'status': 'proposed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=True inconsistent with available=0.0 vs est=130.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.48"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_453",
+      "input_tokens": 969,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 145.47,
+      "cost_usd": 4.5600000000000004e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_453:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2252,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 475,
+      "thinking_level": "high",
+      "latency_ms": 2325.15,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_453:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5466,
+      "cached_input_tokens": 0,
+      "output_tokens": 903,
+      "thinking_tokens": 2661,
+      "thinking_level": "high",
+      "latency_ms": 9085.49,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_453:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9157,
+      "cached_input_tokens": 4066,
+      "output_tokens": 900,
+      "thinking_tokens": 103,
+      "thinking_level": "high",
+      "latency_ms": 2832.27,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_453:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 10224,
+      "cached_input_tokens": 0,
+      "output_tokens": 892,
+      "thinking_tokens": 1079,
+      "thinking_level": "high",
+      "latency_ms": 5585.67,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 28068,
+  "total_output_tokens": 7035,
+  "total_latency_ms": 32412.53,
+  "total_cost_usd": 4.5600000000000004e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_453",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 66,
+          "denominator": 600
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 575
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "proposed_change": "Improve ad copy to reduce uninstall rate while maintaining cost efficiency.",
+        "reference": "secondary-report_1232",
+        "reason": "Current uninstall rate of 11% exceeds the 10% limit.",
+        "source_id": "secondary-report_1232"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_98"
+        ],
+        "varied": [
+          "ad_variant_id"
+        ],
+        "held_fixed": [
+          "scope_id"
+        ],
+        "finding": "ad_98 is the only eligible variant meeting the 10% uninstall rate constraint.",
+        "decision_rule": "Allocate to highest performing eligible ad.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_453",
+        "detail": "Case context"
+      },
+      {
+        "source_id": "scope_558",
+        "detail": "Scope 558"
+      },
+      {
+        "source_id": "delivery_1163",
+        "detail": "Delivery for ad_97"
+      },
+      {
+        "source_id": "delivery_1164",
+        "detail": "Delivery for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1232",
+        "detail": "Uninstall rate report ad_97"
+      },
+      {
+        "source_id": "secondary-report_1233",
+        "detail": "Uninstall rate report ad_98"
+      }
+    ],
+    "rationale": "Ad 98 is the only creative that complies with the 10% seven-day uninstall rate limit (8%), making it the only candidate for the $130 budget allocation. Ad 97 was excluded because its uninstall rate of 11% violates the threshold."
+  }
+}

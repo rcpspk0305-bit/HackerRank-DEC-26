@@ -1,0 +1,482 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_451",
+    "delivery_2256",
+    "delivery_2257",
+    "delivery_2258",
+    "outcome-report_4740",
+    "outcome-report_4741",
+    "outcome-report_4742",
+    "outcome-report_4743",
+    "outcome-report_4744",
+    "outcome-report_4745",
+    "scope_1294",
+    "scope_1295",
+    "secondary-report_2281",
+    "secondary-report_2282",
+    "secondary-report_2283"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7660216689109802,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.18121205270290375,
+      "fund_and_test": 0.16660764813423157,
+      "test_only": 0.2485317587852478,
+      "hold_unallocated": 0.4036485552787781
+    },
+    "action_confidence": 0.4036485552787781,
+    "experiment_relevant_p": 0.2203621119260788,
+    "holdback_p": 0.29054662585258484,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7660216689109802
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.2203621119260788
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.29054662585258484
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.2048647403717041,
+        "probabilities": {
+          "fund": 0.18121205270290375,
+          "fund_and_test": 0.16660764813423157,
+          "test_only": 0.2485317587852478,
+          "hold_unallocated": 0.4036485552787781
+        }
+      }
+    },
+    "input_tokens": 1039
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.08
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.28
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3502 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.94
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3478 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.74
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3476 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.58
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_159",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_50",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_51",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring Calico Critters toys, showing a dollhouse (Red Roof Country Home), miniature animal figures, children playing with the toys, holiday-themed decorations, and packaging.",
+      "audio_transcript": "Calico Critters. Come and see, it's holiday time. Everyone is full of joy, waiting for the party to begin. Families and friends are arriving, singing and dancing, happy moments in love. It's a magical night, sharing laughter, warmth, and heartfelt moments together. Best wishes from Red Roof Country Home Secret Attic Playroom.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Each set sold separately.",
+        "Batteries not included.",
+        "Dramatization used for advertising purpose.",
+        "Red Roof Country Home Gift Set - Secret Attic Playroom"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.1",
+          "description": "Introductory shot of the Calico Critters dollhouse with a snowy holiday border."
+        },
+        {
+          "range": "00:03.1–00:05.1",
+          "description": "The dollhouse opens up to reveal interior rooms filled with miniature figures and furniture."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_52",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "media_type": "video",
+      "visual_summary": "A video advertisement for Calico Critters, featuring a dollhouse playset called Red Roof Cozy Cottage Starter House. Children are shown playing with the dollhouse and toy figures, and product packaging is displayed.",
+      "audio_transcript": "Calico Critters! Hi, I'm Freya. Red Roof Cozy Cottage is a lovely two-story doll house. So many fun things to do at the house! Enjoy playing with Freya and with your friends. Calico Critters, Red Roof Cozy Cottage Starter House.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Red Roof Cozy Cottage Starter House"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:01.6",
+          "description": "Title card with Calico Critters logo and illustration of characters and dollhouse."
+        },
+        {
+          "range": "00:01.6–00:05.1",
+          "description": "Children playing with the Calico Critters dollhouse and characters."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_53",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media_type": "video",
+      "visual_summary": "A video featuring Calico Critters toys, showing a dollhouse (Red Roof Country Home), miniature animal figures, children playing with the toys, holiday-themed decorations, and packaging.",
+      "audio_transcript": "Calico Critters. Come and see, it's holiday time. Everyone is full of joy, waiting for the party to begin. Families and friends are arriving, singing and dancing, happy moments in love. It's a magical night, sharing laughter, warmth, and heartfelt moments together. Best wishes from Red Roof Country Home Secret Attic Playroom.",
+      "on_screen_text": [
+        "Calico Critters",
+        "Each set sold separately.",
+        "Batteries not included.",
+        "Dramatization used for advertising purpose.",
+        "Red Roof Country Home Gift Set - Secret Attic Playroom"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:03.1",
+          "description": "Introductory shot of the Calico Critters dollhouse with a snowy holiday border."
+        },
+        {
+          "range": "00:03.1–00:05.1",
+          "description": "The dollhouse opens up to reveal interior rooms filled with miniature figures and furniture."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, proposed comparisons require comparison_id=None and non-empty decision_rule [type=value_error, input_value={'status': 'proposed', 'c..., 'fits_deadline': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_AVAILABLE_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "available_for_test_usd=125.0 != unallocated_budget_usd=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.40"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_451",
+      "input_tokens": 1039,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 134.21,
+      "cost_usd": 4.889411764705882e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_451:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2587,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 596,
+      "thinking_level": "high",
+      "latency_ms": 7748.28,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_451:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 8201,
+      "cached_input_tokens": 0,
+      "output_tokens": 1190,
+      "thinking_tokens": 2822,
+      "thinking_level": "high",
+      "latency_ms": 10204.66,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_451:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 12340,
+      "cached_input_tokens": 0,
+      "output_tokens": 1183,
+      "thinking_tokens": 386,
+      "thinking_level": "high",
+      "latency_ms": 4177.68,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_451:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 13976,
+      "cached_input_tokens": 10175,
+      "output_tokens": 1181,
+      "thinking_tokens": 460,
+      "thinking_level": "high",
+      "latency_ms": 4047.35,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 38143,
+  "total_output_tokens": 7852,
+  "total_latency_ms": 35656.61,
+  "total_cost_usd": 4.889411764705882e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_451",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "copy",
+        "proposed_change": "Add an explicit delivery promise date callout (e.g., 'Order by [Date] for guaranteed delivery').",
+        "reference": "ad_50 copy: ...check delivery before you order.",
+        "reason": "Explicit delivery dates reduce late gift purchase anxiety and directly address the needs of late shoppers, which may improve conversion for the primary metric.",
+        "source_id": "ad_50"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_ad_50",
+          "new_ad_50_with_date"
+        ],
+        "varied": [
+          "copy_callout"
+        ],
+        "held_fixed": [
+          "creative_visual",
+          "target_audience",
+          "channel"
+        ],
+        "finding": null,
+        "decision_rule": "Test whether explicit delivery dates increase retained_eligible_playset_order outcomes.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_451",
+        "detail": "Case context and requirements."
+      },
+      {
+        "source_id": "scope_1294",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad 50 matches gift-focused copy requirements."
+      },
+      {
+        "source_id": "secondary-report_2281",
+        "detail": "Ad 50 secondary metric confirmation."
+      },
+      {
+        "source_id": "delivery_2256",
+        "detail": "Ad 50 historical performance."
+      }
+    ],
+    "rationale": "Ad 50 is the optimal choice for funding, as it adheres to the gift-focused copy requirement ('Shopping for a Calico Critters fan?') and maintains a `late_gift_delivery_rate` (5.77%) within the 8% limit. While Ad 51 performs similarly, it lacks explicit gift-focused messaging. We recommend testing a more specific delivery date callout in the copy to further assist late shoppers and improve the primary `net_value` objective."
+  }
+}
