@@ -1,0 +1,284 @@
+{
+  "case_id": "case_273",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_273",
+    "delivery_2125",
+    "delivery_2126",
+    "delivery_2127",
+    "delivery_2128",
+    "outcome-report_4462",
+    "outcome-report_4463",
+    "outcome-report_4464",
+    "outcome-report_4465",
+    "outcome-report_4466",
+    "outcome-report_4467",
+    "outcome-report_4468",
+    "outcome-report_4469",
+    "outcome-report_4470",
+    "scope_1198",
+    "scope_1199",
+    "scope_1200",
+    "secondary-report_2173",
+    "secondary-report_2174",
+    "secondary-report_2175"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.0526965968310833,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.25610801577568054,
+      "fund_and_test": 0.12800242006778717,
+      "test_only": 0.09267835319042206,
+      "hold_unallocated": 0.5232111811637878
+    },
+    "action_confidence": 0.5232111811637878,
+    "experiment_relevant_p": 0.2685560882091522,
+    "holdback_p": 0.5478184223175049,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.0526965968310833
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.2685560882091522
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5478184223175049
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.3642815748850505,
+        "probabilities": {
+          "fund": 0.25610801577568054,
+          "fund_and_test": 0.12800242006778717,
+          "test_only": 0.09267835319042206,
+          "hold_unallocated": 0.5232111811637878
+        }
+      }
+    },
+    "input_tokens": 1080
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=809 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2841 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.72
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2187 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.53
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id delivery_2128_vs_current not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.52"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_273",
+      "input_tokens": 1080,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 149.18,
+      "cost_usd": 5.08235294117647e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_273:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2263,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 1190.5,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_273:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5762,
+      "cached_input_tokens": 0,
+      "output_tokens": 1021,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3912.95,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_273:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 6837,
+      "cached_input_tokens": 0,
+      "output_tokens": 804,
+      "thinking_tokens": 0,
+      "thinking_level": "high",
+      "latency_ms": 3444.91,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 15942,
+  "total_output_tokens": 1847,
+  "total_latency_ms": 12495.4,
+  "total_cost_usd": 5.08235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_273",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "net_value",
+          "value": 5450.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 720
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 3786.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 736
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_273",
+        "detail": "Case ID for campaign_11."
+      },
+      {
+        "source_id": "scope_1199",
+        "detail": "Only eligible scope for campaign_11."
+      },
+      {
+        "source_id": "delivery_2125",
+        "detail": "Data source for ad_50 performance."
+      },
+      {
+        "source_id": "delivery_2126",
+        "detail": "Data source for ad_51 performance."
+      }
+    ],
+    "rationale": "Ad 50 outperforms ad 51 in net contribution and efficiency within the only eligible scope, scope_1199. Delivery 2128 from November is less relevant than recent December deliveries for benchmarking current campaign performance. Allocate the full budget to ad 50 to maximize net value."
+  }
+}

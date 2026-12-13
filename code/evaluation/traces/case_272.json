@@ -1,0 +1,305 @@
+{
+  "case_id": "case_272",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "retrieved_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_272",
+    "delivery_1019",
+    "delivery_1020",
+    "delivery_1021",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_2101",
+    "outcome-report_2103",
+    "outcome-report_2104",
+    "outcome-report_2105",
+    "outcome-report_2106",
+    "outcome-report_2107",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "scope_463",
+    "scope_464",
+    "secondary-report_1088",
+    "secondary-report_1089",
+    "secondary-report_1090",
+    "secondary-report_584",
+    "secondary-report_585"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.056487519294023514,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.08273671567440033,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.6336833834648132,
+      "fund_and_test": 0.31950753927230835,
+      "test_only": 0.02535836026072502,
+      "hold_unallocated": 0.02145070768892765
+    },
+    "action_confidence": 0.6336833834648132,
+    "experiment_relevant_p": 0.08880547434091568,
+    "holdback_p": 0.22804836928844452,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.056487519294023514
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.08880547434091568
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.22804836928844452
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.511577844619751,
+        "probabilities": {
+          "fund": 0.6336833834648132,
+          "fund_and_test": 0.31950753927230835,
+          "test_only": 0.02535836026072502,
+          "hold_unallocated": 0.02145070768892765
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.08273671567440033
+      }
+    },
+    "input_tokens": 1496
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=903 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3225 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.71
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.63"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_272",
+      "input_tokens": 1496,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 206.02,
+      "cost_usd": 7.04e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_272:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2669,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 170,
+      "thinking_level": "high",
+      "latency_ms": 1152.85,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_272:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8178,
+      "cached_input_tokens": 0,
+      "output_tokens": 1089,
+      "thinking_tokens": 2867,
+      "thinking_level": "high",
+      "latency_ms": 9473.38,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12343,
+  "total_output_tokens": 4164,
+  "total_latency_ms": 14133.96,
+  "total_cost_usd": 7.04e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_272",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "spend_usd": 1718.73,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 143,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 624
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "spend_usd": 1718.73,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 195,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 936
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_272",
+        "detail": "Marketing case ID and parameters."
+      },
+      {
+        "source_id": "scope_463",
+        "detail": "Eligible target scope in Twin Cities tablet for Apple gift shoppers."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Top-performing campaign ad for AirPods Max sound waves."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Campaign ad for Apple Watch Series 12."
+      },
+      {
+        "source_id": "delivery_1019",
+        "detail": "Historical delivery record for ad_09."
+      },
+      {
+        "source_id": "delivery_1020",
+        "detail": "Historical delivery record for ad_11."
+      },
+      {
+        "source_id": "outcome-report_2104",
+        "detail": "Confirmed outcome report for net fulfilled units on ad_11."
+      },
+      {
+        "source_id": "outcome-report_2105",
+        "detail": "Confirmed outcome report for net fulfilled units on ad_09."
+      },
+      {
+        "source_id": "secondary-report_1088",
+        "detail": "Secondary metric report for late gift fulfillment rate on ad_09."
+      },
+      {
+        "source_id": "secondary-report_1089",
+        "detail": "Secondary metric report for late gift fulfillment rate on ad_11."
+      }
+    ],
+    "rationale": "Checkout starts and gross orders (`featured_units_ordered`) exceed final results (`net_fulfilled_featured_apple_unit`) because preliminary funnel counts record initial intent before cancellations, returns, and missed pickup promises settle. The next $125 budget allocation should go entirely to ad_11 in scope_463 (Twin Cities tablet), as it delivered a higher confirmed volume of 195 units at a lower cost per outcome while successfully meeting the late gift fulfillment limit of 4.17% <= 6%."
+  }
+}
