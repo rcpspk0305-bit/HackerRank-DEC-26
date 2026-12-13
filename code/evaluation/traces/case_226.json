@@ -1,0 +1,357 @@
+{
+  "case_id": "case_226",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "retrieved_source_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_226",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "delivery_972",
+    "delivery_973",
+    "delivery_974",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1991",
+    "outcome-report_1992",
+    "outcome-report_1993",
+    "outcome-report_1994",
+    "outcome-report_1995",
+    "outcome-report_1996",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "scope_433",
+    "scope_434",
+    "secondary-report_1041",
+    "secondary-report_1042",
+    "secondary-report_1043",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.15857604146003723,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.4062674343585968,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.3424028158187866,
+      "fund_and_test": 0.5432067513465881,
+      "test_only": 0.034964777529239655,
+      "hold_unallocated": 0.07942565530538559
+    },
+    "action_confidence": 0.5432067513465881,
+    "experiment_relevant_p": 0.27182212471961975,
+    "holdback_p": 0.4286705553531647,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.15857604146003723
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.27182212471961975
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4286705553531647
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.3909423351287842,
+        "probabilities": {
+          "fund": 0.3424028158187866,
+          "fund_and_test": 0.5432067513465881,
+          "test_only": 0.034964777529239655,
+          "hold_unallocated": 0.07942565530538559
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.4062674343585968
+      }
+    },
+    "input_tokens": 1554
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=660 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=5, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2399 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.76
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2398 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.6
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "TEST_FITS_BUDGET_MISMATCH",
+          "severity": "error",
+          "message": "fits_budget=False inconsistent with available=0.0 vs est=0.0"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.54"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_226",
+      "input_tokens": 1554,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 158.57,
+      "cost_usd": 7.312941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_226:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2687,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 456,
+      "thinking_level": "high",
+      "latency_ms": 2536.26,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_226:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 9039,
+      "cached_input_tokens": 0,
+      "output_tokens": 855,
+      "thinking_tokens": 2494,
+      "thinking_level": "high",
+      "latency_ms": 8163.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_226:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 12450,
+      "cached_input_tokens": 0,
+      "output_tokens": 855,
+      "thinking_tokens": 166,
+      "thinking_level": "high",
+      "latency_ms": 3983.84,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 25730,
+  "total_output_tokens": 4864,
+  "total_latency_ms": 26368.85,
+  "total_cost_usd": 7.312941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_226",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 19.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 95,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 68,
+          "denominator": 425
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "cta",
+        "proposed_change": "Test alternative CTA to improve test drive conversion while maintaining low no-show rate.",
+        "reference": "ad_168",
+        "reason": "ad_76 meets no-show constraint, but has higher cost_per_outcome than ad_75.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_76",
+          "ad_168"
+        ],
+        "varied": [
+          "cta"
+        ],
+        "held_fixed": [
+          "media_path"
+        ],
+        "finding": null,
+        "decision_rule": "Primary: cost_per_outcome, Secondary: dealer_no_show_rate <= 18%",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_226",
+        "detail": "Primary case ID"
+      },
+      {
+        "source_id": "scope_433",
+        "detail": "Eligible scope ID"
+      },
+      {
+        "source_id": "outcome-report_1992",
+        "detail": "Outcome report for ad_75"
+      },
+      {
+        "source_id": "outcome-report_1994",
+        "detail": "Outcome report for ad_76"
+      },
+      {
+        "source_id": "secondary-report_1041",
+        "detail": "Secondary report for ad_75"
+      },
+      {
+        "source_id": "secondary-report_1042",
+        "detail": "Secondary report for ad_76"
+      }
+    ],
+    "rationale": "Ad_76 is the only creative that satisfies the 18% dealer no-show rate constraint while being eligible for the target Kangoo E-Tech test drive campaign. Ad_75, while more efficient in cost-per-outcome, fails the required secondary limit of 18%. The full $155 budget is therefore allocated to ad_76."
+  }
+}
