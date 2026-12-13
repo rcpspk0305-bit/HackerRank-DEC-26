@@ -1,0 +1,376 @@
+{
+  "case_id": "case_414",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "retrieved_source_ids": [
+    "ad-limit_60",
+    "ad-limit_61",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_414",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_801",
+    "delivery_802",
+    "delivery_803",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1601",
+    "outcome-report_1602",
+    "outcome-report_1603",
+    "outcome-report_1604",
+    "outcome-report_1605",
+    "outcome-report_1606",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_321",
+    "scope_322",
+    "secondary-report_870",
+    "secondary-report_871",
+    "secondary-report_872"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.2739414870738983,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.13560278713703156,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.036113206297159195,
+      "fund_and_test": 0.9144940376281738,
+      "test_only": 0.024300074204802513,
+      "hold_unallocated": 0.025092681869864464
+    },
+    "action_confidence": 0.9144940376281738,
+    "experiment_relevant_p": 0.9773643612861633,
+    "holdback_p": 0.5448694825172424,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.2739414870738983
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9773643612861633
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5448694825172424
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.8859920501708984,
+        "probabilities": {
+          "fund": 0.036113206297159195,
+          "fund_and_test": 0.9144940376281738,
+          "test_only": 0.024300074204802513,
+          "hold_unallocated": 0.025092681869864464
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.13560278713703156
+      }
+    },
+    "input_tokens": 1624
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=1",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5108 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.55
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_414",
+      "input_tokens": 1624,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 156.36,
+      "cost_usd": 7.642352941176471e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_414:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2357,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 297,
+      "thinking_level": "medium",
+      "latency_ms": 1480.78,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_414:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8199,
+      "cached_input_tokens": 0,
+      "output_tokens": 1809,
+      "thinking_tokens": 2452,
+      "thinking_level": "medium",
+      "latency_ms": 8939.45,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12180,
+  "total_output_tokens": 4596,
+  "total_latency_ms": 10581.28,
+  "total_cost_usd": 7.642352941176471e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_414",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "allocation_usd": 73.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 41.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "ad_copy and media",
+        "proposed_change": "Introduce early size cue creative in California rollout placements.",
+        "reference": "ad_173",
+        "reason": "Gives buyers size information earlier to reduce return rates.",
+        "source_id": "ad_173"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_173",
+          "ad_218"
+        ],
+        "varied": [
+          "early size cue creative"
+        ],
+        "held_fixed": [
+          "scope_321",
+          "channel",
+          "budget"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant yielding lower cost per retained order with return rate <= 10%.",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 41.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_414",
+        "detail": "Campaign request parameters and brief."
+      },
+      {
+        "source_id": "scope_321",
+        "detail": "California rollout placement."
+      },
+      {
+        "source_id": "scope_322",
+        "detail": "New York rollout placement."
+      },
+      {
+        "source_id": "ad-limit_61",
+        "detail": "Active ad spending limit for ad_92 on scope_321."
+      },
+      {
+        "source_id": "delivery_801",
+        "detail": "Delivery and return performance for ad_92 on scope_321."
+      },
+      {
+        "source_id": "delivery_802",
+        "detail": "Delivery and return performance for ad_93 on scope_322."
+      },
+      {
+        "source_id": "delivery_803",
+        "detail": "Delivery and return performance for ad_93 on scope_321."
+      },
+      {
+        "source_id": "outcome-report_1601",
+        "detail": "Retained orders report for ad_92 on scope_321."
+      },
+      {
+        "source_id": "outcome-report_1603",
+        "detail": "Retained orders report for ad_93 on scope_322."
+      },
+      {
+        "source_id": "outcome-report_1605",
+        "detail": "Retained orders report for ad_93 on scope_321."
+      },
+      {
+        "source_id": "secondary-report_870",
+        "detail": "Return rate report for ad_92 on scope_321."
+      },
+      {
+        "source_id": "secondary-report_871",
+        "detail": "Return rate report for ad_93 on scope_322."
+      },
+      {
+        "source_id": "secondary-report_872",
+        "detail": "Return rate report for ad_93 on scope_321."
+      }
+    ],
+    "rationale": "Rollout placements are funded up to their applicable caps using mature evidence that meets the secondary return rate limit of <=10% (ad_92 in California funded at $73 per ad-limit_61, and ad_93 in New York funded at $70). Ad_93 in California is excluded from rollout funding because its return rate of 13.11% exceeds the 10% limit. The remaining balance of $41.0 is insufficient to support the proposed California test slot, which requires an estimated $60.0 ($27 per arm across two arms plus a $6 setup fee)."
+  }
+}

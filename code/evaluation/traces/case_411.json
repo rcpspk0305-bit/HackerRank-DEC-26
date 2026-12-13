@@ -1,0 +1,635 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "retrieved_source_ids": [
+    "ab-test_411",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_411",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_637",
+    "delivery_638",
+    "delivery_639",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_1329",
+    "outcome-report_1330",
+    "outcome-report_1331",
+    "outcome-report_1332",
+    "outcome-report_1333",
+    "outcome-report_1334",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_202",
+    "scope_203",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599",
+    "secondary-report_731",
+    "secondary-report_732",
+    "secondary-report_733"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7615107893943787,
+    "ab_isolated_p": 0.9466444849967957,
+    "peer_comparable_p": 0.3623555302619934,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.14913004636764526,
+      "fund_and_test": 0.3653210997581482,
+      "test_only": 0.324622243642807,
+      "hold_unallocated": 0.16092664003372192
+    },
+    "action_confidence": 0.3653210997581482,
+    "experiment_relevant_p": 0.9297953248023987,
+    "holdback_p": 0.350577712059021,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7615107893943787
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9297953248023987
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.350577712059021
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.1537614663441976,
+        "probabilities": {
+          "fund": 0.14913004636764526,
+          "fund_and_test": 0.3653210997581482,
+          "test_only": 0.324622243642807,
+          "hold_unallocated": 0.16092664003372192
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9466444849967957
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.3623555302619934
+      }
+    },
+    "input_tokens": 2010
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=652 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=13, media_calls=0",
+      "latency_ms": 0.88
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=6, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3321 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.61
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_171",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_172",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_189",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_190",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_216",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_217",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_85",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_86",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media_type": "image",
+      "visual_summary": "A red circular plastic waist twisting disc sits on a white base. The surface of the disc is covered in small textured bumps and features two outlined foot-shaped patterns. Within these patterns, several small, round, grey magnetic points are embedded for acupressure.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "First-order offer available in the Flipkart app"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a red acupressure waist twisting disc against a white background."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_87",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_88",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "media_type": "image",
+      "visual_summary": "A bunch of metallic purple and gold balloons clustered together against a white background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "s-100891401"
+      ],
+      "offers_and_claims": [
+        "Prices too good to scroll away",
+        "starting at just Rs.99",
+        "COD",
+        "Easy returns"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:05",
+          "description": "Image of metallic purple and gold balloons displayed for Meesho shopping ad."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_89",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black male model is shown from the waist up, wearing a black short-sleeved Nike polo shirt with a small white logo on the left chest. He is also wearing dark patterned trousers and is posed looking off-center against a plain, light-colored background.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Check delivery for your PIN code before browsing the first-order offer.",
+        "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      ],
+      "offers_and_claims": [
+        "First-order offer available for new Flipkart users.",
+        "Users can check delivery availability based on their PIN code."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of a male model wearing a black Nike polo shirt."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_90",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media_type": "image",
+      "visual_summary": "A red circular plastic waist twisting disc sits on a white base. The surface of the disc is covered in small textured bumps and features two outlined foot-shaped patterns. Within these patterns, several small, round, grey magnetic points are embedded for acupressure.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "First-order offer available in the Flipkart app"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a red acupressure waist twisting disc against a white background."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_91",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "media_type": "image",
+      "visual_summary": "A studio product shot of a traditional Indian children's ethnic outfit laid out on a white background. The set includes a red short-sleeve top embellished with a gold floral patch design, a cream-colored lehenga skirt with a wide golden and red border at the hem with two hanging tassels, and a matching folded shawl/dupatta featuring a golden border.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Get up to 35% off on your first order",
+        "Free Delivery",
+        "Cash-on-delivery",
+        "Easy returns"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.37"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_411",
+      "input_tokens": 2010,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 280.8,
+      "cost_usd": 9.458823529411766e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_411:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3018,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 297,
+      "thinking_level": "high",
+      "latency_ms": 1638.83,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_411:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 15448,
+      "cached_input_tokens": 0,
+      "output_tokens": 1159,
+      "thinking_tokens": 2382,
+      "thinking_level": "high",
+      "latency_ms": 8112.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 20476,
+  "total_output_tokens": 3888,
+  "total_latency_ms": 19470.94,
+  "total_cost_usd": 9.458823529411766e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_411",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 726
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate the 'Check delivery for your PIN code before browsing the first-order offer.' opening line.",
+        "reference": "ad_171",
+        "reason": "The delivery check hook significantly improved performance in ab-test_411.",
+        "source_id": "ad_171"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_411",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media_asset"
+        ],
+        "finding": "Arm B (ad_171) with the delivery-focused hook achieved a 50% lower cost per outcome ($3.81) compared to Arm A (ad_85, $7.63), both within delivery failure rate limits.",
+        "decision_rule": "Scale the winning ad variant (ad_171).",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_411",
+        "detail": "General case evidence."
+      },
+      {
+        "source_id": "scope_202",
+        "detail": "Eligible scope for Hyderabad mobile iOS."
+      },
+      {
+        "source_id": "ab-test_411",
+        "detail": "A/B test validating the creative edit."
+      },
+      {
+        "source_id": "ad_171",
+        "detail": "Winning ad variant."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Control ad variant."
+      }
+    ],
+    "rationale": "We can claim that adding a delivery PIN-code verification hook to our creative significantly improved cost-per-outcome efficiency, as validated by ab-test_411 where ad_171 (with the hook) outperformed ad_85 by 50%. We recommend repeating this successful edit by updating the copy of all remaining creatives in the campaign to include the same delivery-focused call-to-action."
+  }
+}
