@@ -1,0 +1,462 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "retrieved_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_131",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1125",
+    "scope_1126",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085",
+    "secondary-report_584",
+    "secondary-report_585"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6792252063751221,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.16054242849349976,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.14899134635925293,
+      "fund_and_test": 0.2759925425052643,
+      "test_only": 0.15645283460617065,
+      "hold_unallocated": 0.4185633063316345
+    },
+    "action_confidence": 0.4185633063316345,
+    "experiment_relevant_p": 0.9157695174217224,
+    "holdback_p": 0.5867763161659241,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6792252063751221
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.9157695174217224
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5867763161659241
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.22475107510884604,
+        "probabilities": {
+          "fund": 0.14899134635925293,
+          "fund_and_test": 0.2759925425052643,
+          "test_only": 0.15645283460617065,
+          "hold_unallocated": 0.4185633063316345
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.16054242849349976
+      }
+    },
+    "input_tokens": 1520
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=903 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 0.37
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4417 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.65
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_06",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media_type": "image",
+      "visual_summary": "A Target marketing creative asset displaying various Apple products against a light beige background with dark green rectangular inset boxes. At the top, three iPhones in different colored cases (orange, black, and light yellow) are shown side-by-side. Below them, two dark green panels display an iPad with a white keyboard attachment on the left and an Apple AirTag on the right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Give the gift of whoa!"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_07",
+      "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media_type": "image",
+      "visual_summary": "Static product shot on a plain white background showing two white wireless earbuds with short stems and black mesh speaker grilles. The right earbud is in the foreground, angled to show its speaker opening and an 'R' marking on the stem, with the left earbud partially behind it. No people, props, scenery, or additional graphics are present.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "R"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "None visible in the image",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of two white wireless earbuds on a plain white background with no movement, speech, CTA, or additional text overlays besides the 'R' marking on the right earbud stem."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_08",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media_type": "image",
+      "visual_summary": "A Target marketing creative asset displaying various Apple products against a light beige background with dark green rectangular inset boxes. At the top, three iPhones in different colored cases (orange, black, and light yellow) are shown side-by-side. Below them, two dark green panels display an iPad with a white keyboard attachment on the left and an Apple AirTag on the right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Give the gift of whoa!"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_09",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for the Apple Watch Series 12 featuring two brown smartwatches with Milanese loop bands against a white background. The watch on the right displays a red heart rate interface showing 62 bpm, while the watch on the left displays the green sensor lights on the back case. A red 'New' badge appears at the top center.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "New",
+        "The most accurate heart rate sensing in a wearable.",
+        "62 bpm",
+        "WATCH SERIES 12",
+        "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+      ],
+      "offers_and_claims": [
+        "The most accurate heart rate sensing in a wearable."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_10",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for a Garmin fēnix 8 smartwatch against a blue background decorated with subtle line art patterns and hanging yellow holiday ornaments. A large yellow price tag labeled 'Save $250' sits behind the smartwatch product shot, which occupies the center foreground.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Save $250"
+      ],
+      "offers_and_claims": [
+        "Save $250"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displaying Garmin fēnix 8 smartwatch on a yellow tag with 'Save $250' headline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_11",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image showcasing multiple stacked Apple AirPods Max 2 headphones in various pastel colors (cream, orange, light purple, dark grey/blue, black) arranged in a nested, concentric arch layout against a clean white background. Above the headphones, the Apple logo and text 'AirPods Max 2' are displayed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AirPods Max 2"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_145",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for the Apple Watch Series 12 featuring two brown smartwatches with Milanese loop bands against a white background. The watch on the right displays a red heart rate interface showing 62 bpm, while the watch on the left displays the green sensor lights on the back case. A red 'New' badge appears at the top center.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "New",
+        "The most accurate heart rate sensing in a wearable.",
+        "62 bpm",
+        "WATCH SERIES 12",
+        "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+      ],
+      "offers_and_claims": [
+        "The most accurate heart rate sensing in a wearable."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.42"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_131",
+      "input_tokens": 1520,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 146.17,
+      "cost_usd": 7.152941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_131:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 3024,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 64,
+      "thinking_level": "high",
+      "latency_ms": 784.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_131:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 10721,
+      "cached_input_tokens": 0,
+      "output_tokens": 1424,
+      "thinking_tokens": 4725,
+      "thinking_level": "high",
+      "latency_ms": 14534.7,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 15265,
+  "total_output_tokens": 6263,
+  "total_latency_ms": 23581.63,
+  "total_cost_usd": 7.152941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_131",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 200,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 160,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "promotional savings callout tag",
+        "proposed_change": "Add a high-contrast yellow holiday savings/discount tag to the product creative",
+        "reference": "The prominent yellow price tag reading 'Save $250' in Best Buy's Garmin ad (ad_10)",
+        "reason": "Highlighting tangible dollar or percentage savings directly on the visual creates immediate conversion urgency for gift buyers.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_09 (Standard Target Apple Watch)",
+          "ad_09 with Savings Tag (Inspired by Best Buy)"
+        ],
+        "varied": [
+          "Creative visual savings tag"
+        ],
+        "held_fixed": [
+          "Target audience (Twin Cities iOS mobile)",
+          "Offer (Target Circle Card 5%)",
+          "Budget ($125)"
+        ],
+        "finding": null,
+        "decision_rule": "Primary metric (net_fulfilled_featured_apple_unit) must increase by at least 10% while secondary metric (late_gift_fulfillment_rate) remains <= 6.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_131",
+        "detail": "Case review parameters and campaign constraints."
+      },
+      {
+        "source_id": "scope_1125",
+        "detail": "Eligible scope for Target Apple campaign in Twin Cities mobile iOS."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Top-performing campaign ad for Apple Watch Series 12."
+      },
+      {
+        "source_id": "ad_10",
+        "detail": "Peer Best Buy Garmin ad featuring 'Save $250' yellow price tag."
+      },
+      {
+        "source_id": "delivery_2021",
+        "detail": "Historical delivery and spend for ad_09 in scope_1125."
+      },
+      {
+        "source_id": "delivery_2024",
+        "detail": "Reference peer delivery extract for Best Buy ad_10."
+      },
+      {
+        "source_id": "outcome-report_4246",
+        "detail": "Confirmed net fulfilled units for ad_09."
+      },
+      {
+        "source_id": "secondary-report_2083",
+        "detail": "Late gift fulfillment rate report for ad_09 meeting the 6% limit."
+      }
+    ],
+    "rationale": "We cannot directly use Best Buy's peer engagement or fulfillment metrics (referenced in delivery_2024) to set Target's creative engagement targets because Best Buy promotes Garmin smartwatches to different audiences under disparate fulfillment windows and higher late rates. Client spend of $125.0 should be fully allocated to ad_09 (Apple Watch Series 12) in scope_1125, which delivered 200 confirmed net fulfilled units at a 2.7% late fulfillment rate and the most efficient cost per outcome. Inspired by Best Buy's prominent 'Save $250' yellow tag in ad_10, we recommend adding a high-contrast promotional savings tag to future Apple product creatives to drive conversion urgency."
+  }
+}
