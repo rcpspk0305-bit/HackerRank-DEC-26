@@ -1,0 +1,349 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "retrieved_source_ids": [
+    "ad-limit_452",
+    "ad-limit_453",
+    "ad-limit_454",
+    "ad-limit_455",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_576",
+    "delivery_1880",
+    "delivery_1881",
+    "outcome-report_3952",
+    "outcome-report_3953",
+    "outcome-report_3954",
+    "outcome-report_3955",
+    "scope_1031",
+    "scope_1032",
+    "secondary-report_1949",
+    "secondary-report_1950"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.031857680529356,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.12715192139148712,
+      "fund_and_test": 0.20353572070598602,
+      "test_only": 0.35028842091560364,
+      "hold_unallocated": 0.319023996591568
+    },
+    "action_confidence": 0.35028842091560364,
+    "experiment_relevant_p": 0.03231425955891609,
+    "holdback_p": 0.8215401768684387,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.031857680529356
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.03231425955891609
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.8215401768684387
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.13371789455413818,
+        "probabilities": {
+          "fund": 0.12715192139148712,
+          "fund_and_test": 0.20353572070598602,
+          "test_only": 0.35028842091560364,
+          "hold_unallocated": 0.319023996591568
+        }
+      }
+    },
+    "input_tokens": 1121
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=2, limits=2",
+      "latency_ms": 0.22
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3562 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.74
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3553 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.56
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3149 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.53
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id comp_576_01 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "SCHEMA_VALIDATION",
+          "severity": "error",
+          "message": "1 validation error for CampaignPlanOutput\ncomparisons.0\n  Value error, analyzed comparisons require non-empty comparison_id and finding [type=value_error, input_value={'status': 'analyzed', 'c..., 'fits_deadline': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 2,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.35"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_576",
+      "input_tokens": 1121,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 110.52,
+      "cost_usd": 5.2752941176470587e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_576:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2239,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 478,
+      "thinking_level": "high",
+      "latency_ms": 2639.37,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_576:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 5483,
+      "cached_input_tokens": 0,
+      "output_tokens": 1325,
+      "thinking_tokens": 2708,
+      "thinking_level": "high",
+      "latency_ms": 10897.08,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_576:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 9568,
+      "cached_input_tokens": 4067,
+      "output_tokens": 1317,
+      "thinking_tokens": 241,
+      "thinking_level": "high",
+      "latency_ms": 4191.34,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_576:free_high:gemini-3.1-flash-lite:t3",
+      "input_tokens": 11250,
+      "cached_input_tokens": 8137,
+      "output_tokens": 1177,
+      "thinking_tokens": 101,
+      "thinking_level": "high",
+      "latency_ms": 6607.5,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 29661,
+  "total_output_tokens": 7369,
+  "total_latency_ms": 44220.45,
+  "total_cost_usd": 5.2752941176470587e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_576",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "copy",
+        "proposed_change": "Incorporate the scheduling checklist from ad_59 to further reduce failure rate.",
+        "reference": "ad_59",
+        "reason": "ad_59 includes a checklist, which may help improve the two-channel publication success rate beyond current levels.",
+        "source_id": "ad_59"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_576",
+        "detail": "Case ID"
+      },
+      {
+        "source_id": "scope_1031",
+        "detail": "Scope 1031"
+      },
+      {
+        "source_id": "scope_1032",
+        "detail": "Scope 1032"
+      },
+      {
+        "source_id": "ad-limit_453",
+        "detail": "Limit for ad_58 in scope_1031"
+      },
+      {
+        "source_id": "ad-limit_455",
+        "detail": "Limit for ad_61 in scope_1032"
+      },
+      {
+        "source_id": "delivery_1880",
+        "detail": "Delivery for ad_58"
+      },
+      {
+        "source_id": "delivery_1881",
+        "detail": "Delivery for ad_61"
+      },
+      {
+        "source_id": "outcome-report_3953",
+        "detail": "Outcome report for ad_58"
+      },
+      {
+        "source_id": "outcome-report_3955",
+        "detail": "Outcome report for ad_61"
+      },
+      {
+        "source_id": "secondary-report_1949",
+        "detail": "Secondary report for ad_58"
+      },
+      {
+        "source_id": "secondary-report_1950",
+        "detail": "Secondary report for ad_61"
+      }
+    ],
+    "rationale": "Based on current active budget limits, we can allocate USD 67.0 to ad_61 in scope_1032 (US Pacific) to support first confirmed two-channel cross-posts. ad_58 in scope_1031 (US Eastern) has an active limit of USD 0, making further investment unavailable."
+  }
+}
