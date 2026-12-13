@@ -1,0 +1,364 @@
+{
+  "case_id": "case_81",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "retrieved_source_ids": [
+    "ad-limit_75",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_81",
+    "delivery_853",
+    "delivery_854",
+    "outcome-report_1716",
+    "outcome-report_1717",
+    "outcome-report_1718",
+    "outcome-report_1720",
+    "scope_355",
+    "secondary-report_922",
+    "secondary-report_923"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.10902655124664307,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.45341670513153076,
+      "fund_and_test": 0.34930697083473206,
+      "test_only": 0.06405353546142578,
+      "hold_unallocated": 0.1332228034734726
+    },
+    "action_confidence": 0.45341670513153076,
+    "experiment_relevant_p": 0.17510345578193665,
+    "holdback_p": 0.14704345166683197,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.10902655124664307
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.17510345578193665
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.14704345166683197
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.2712222735087077,
+        "probabilities": {
+          "fund": 0.45341670513153076,
+          "fund_and_test": 0.34930697083473206,
+          "test_only": 0.06405353546142578,
+          "hold_unallocated": 0.1332228034734726
+        }
+      }
+    },
+    "input_tokens": 995
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=706 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/0, metrics=2, limits=1",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5810 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.59
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5175 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.45
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_COMPARISON_ID",
+          "severity": "error",
+          "message": "comparison_id ad_123_vs_ad_124_scope_355 not retrieved"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_81",
+      "input_tokens": 995,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 131.09,
+      "cost_usd": 4.68235294117647e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_81:or_high:t0",
+      "input_tokens": 1992,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 974.52,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_81:or_high:t1",
+      "input_tokens": 2438,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 22,
+      "thinking_level": "high",
+      "latency_ms": 1992.72,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_81:or_high:t2",
+      "input_tokens": 4718,
+      "cached_input_tokens": 0,
+      "output_tokens": 2037,
+      "thinking_tokens": 2696,
+      "thinking_level": "high",
+      "latency_ms": 138673.98,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_81:or_high:t3",
+      "input_tokens": 9525,
+      "cached_input_tokens": 8768,
+      "output_tokens": 1811,
+      "thinking_tokens": 330,
+      "thinking_level": "high",
+      "latency_ms": 35556.66,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 19668,
+  "total_output_tokens": 6949,
+  "total_latency_ms": 177334.19,
+  "total_cost_usd": 4.68235294117647e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_81",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "net_value",
+          "value": 785.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 72
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 407.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_123",
+        "element": "copy",
+        "proposed_change": "Continue using the availability-focused copy for Sport Open Earbuds; it drives the highest net contribution per dollar.",
+        "reference": "ad_123",
+        "reason": "ad_123 delivers $8.17 net value per ad dollar vs $4.24 for ad_124, with 21 confirmed retained orders and 5.56% return rate (under 8% limit).",
+        "source_id": "outcome-report_1720"
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "element": "copy",
+        "proposed_change": "Consider refreshing QuietComfort Headphones creative to improve efficiency; current net value per dollar is half of ad_123.",
+        "reference": "ad_124",
+        "reason": "ad_124 has 12 confirmed retained orders and meets return rate limit (5.83%) but net value per dollar ($4.24) lags ad_123 significantly.",
+        "source_id": "outcome-report_1718"
+      },
+      {
+        "ad_variant_id": "ad_125",
+        "element": "copy",
+        "proposed_change": "Do not fund ad_125 (Sport Open Earbuds 'Shop Now' variant) until it accumulates ≥10 confirmed retained orders in a test.",
+        "reference": "ad_125",
+        "reason": "Client requires ≥10 confirmed outcomes before funding unproven options; ad_125 has zero delivery/outcome data in cutoff evidence.",
+        "source_id": "ad_125"
+      },
+      {
+        "ad_variant_id": "ad_126",
+        "element": "copy",
+        "proposed_change": "Do not fund ad_126 (QuietComfort Headphones 'Shop Now' variant) until it accumulates ≥10 confirmed retained orders in a test.",
+        "reference": "ad_126",
+        "reason": "Client requires ≥10 confirmed outcomes before funding unproven options; ad_126 has zero delivery/outcome data in cutoff evidence.",
+        "source_id": "ad_126"
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "element": "copy",
+        "proposed_change": "Do not fund ad_182 (Sport Open Earbuds longer availability copy) until it accumulates ≥10 confirmed retained orders in a test.",
+        "reference": "ad_182",
+        "reason": "Client requires ≥10 confirmed outcomes before funding unproven options; ad_182 has zero delivery/outcome data in cutoff evidence.",
+        "source_id": "ad_182"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_81",
+        "detail": "Campaign brief and budget parameters"
+      },
+      {
+        "source_id": "scope_355",
+        "detail": "Eligible scope: New York, Instagram, mobile, iOS, age 35-54, max_spend_usd 155"
+      },
+      {
+        "source_id": "ad-limit_75",
+        "detail": "Active limit: ad_124@scope_355 max_spend_usd 77 effective 2026-06-16"
+      },
+      {
+        "source_id": "delivery_853",
+        "detail": "ad_123 delivery: spend 96.14, impressions 5749, clicks 231"
+      },
+      {
+        "source_id": "delivery_854",
+        "detail": "ad_124 delivery: spend 96.14, impressions 7333, clicks 179, video_starts 1914"
+      },
+      {
+        "source_id": "outcome-report_1720",
+        "detail": "ad_123 retained_eligible_coastal_collection_order count 21 reported 2026-06-17"
+      },
+      {
+        "source_id": "outcome-report_1718",
+        "detail": "ad_124 retained_eligible_coastal_collection_order count 12 reported 2026-06-14"
+      },
+      {
+        "source_id": "secondary-report_922",
+        "detail": "ad_123 coastal_collection_return_rate 4/72 = 5.56% (meets ≤8% limit)"
+      },
+      {
+        "source_id": "secondary-report_923",
+        "detail": "ad_124 coastal_collection_return_rate 6/103 = 5.83% (meets ≤8% limit)"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Sport Open Earbuds creative with availability-focused copy"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "QuietComfort Headphones creative with limited-edition messaging"
+      },
+      {
+        "source_id": "ad_125",
+        "detail": "Unproven Sport Open Earbuds 'Shop Now' variant"
+      },
+      {
+        "source_id": "ad_126",
+        "detail": "Unproven QuietComfort Headphones 'Shop Now' variant"
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Unproven Sport Open Earbuds longer availability copy variant"
+      }
+    ],
+    "rationale": "Allocate the full $155 to ad_123@scope_355. ad_123 delivers confirmed net_value of $785.86 on $96.14 spend ($8.17/$1) with 21 retained orders and 5.56% return rate (under 8% limit). ad_124 also qualifies (12 orders, 5.83% return rate) but yields only $4.24/$1. Under the net_value objective, the greedy cap-aware algorithm fills the scope cap ($155) with the highest net_value-per-dollar option first: ad_123's effective cap is $155 (scope cap), ad_124's is $77 (ad-limit_75). The remaining $0 budget is unallocated. Unproven ads (ad_125, ad_126, ad_182) have zero confirmed outcomes and are correctly excluded per the ≥10-outcome rule."
+  }
+}
