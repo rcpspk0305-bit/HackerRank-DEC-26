@@ -1,0 +1,520 @@
+{
+  "case_id": "case_393",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "retrieved_source_ids": [
+    "ab-test_393",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_393",
+    "delivery_526",
+    "delivery_527",
+    "delivery_528",
+    "outcome-report_1107",
+    "outcome-report_1108",
+    "outcome-report_1109",
+    "outcome-report_1110",
+    "outcome-report_1111",
+    "outcome-report_1112",
+    "scope_129",
+    "scope_130",
+    "secondary-report_615",
+    "secondary-report_616",
+    "secondary-report_617"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7834245562553406,
+    "ab_isolated_p": 0.5536919236183167,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.1536465287208557,
+      "fund_and_test": 0.28824007511138916,
+      "test_only": 0.44645366072654724,
+      "hold_unallocated": 0.11165972799062729
+    },
+    "action_confidence": 0.44645366072654724,
+    "experiment_relevant_p": 0.8312201499938965,
+    "holdback_p": 0.5794246196746826,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7834245562553406
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.8312201499938965
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5794246196746826
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.261938214302063,
+        "probabilities": {
+          "fund": 0.1536465287208557,
+          "fund_and_test": 0.28824007511138916,
+          "test_only": 0.44645366072654724,
+          "hold_unallocated": 0.11165972799062729
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.5536919236183167
+      }
+    },
+    "input_tokens": 1380
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=643 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=9, media_calls=0",
+      "latency_ms": 0.51
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4490 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.61
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_01",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black woman stands in the right foreground against a plain light-gray studio background, wearing a red cardigan over a blue floral top and mauve pants, with her arms crossed holding a black cordless drill to her chest and looking at the camera. In the left background, a toddler with curly hair in a brown striped shirt and blue pants sits on the floor playing with colorful toy blocks. Behind the child is a white four-drawer dresser with a lit round lamp on top. White text appears in the upper left.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Free replacement wall anchoring kit for owners of eligible IKEA dressers"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a woman holding a drill in the foreground, a child playing with blocks and a white dresser in the background, with the text 'Anchoring furniture keeps homes safer' in the upper left."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_02",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black woman stands in the right foreground against a plain light-gray studio background, wearing a red cardigan over a blue floral top and mauve pants, with her arms crossed holding a black cordless drill to her chest and looking at the camera. In the left background, a toddler with curly hair in a brown striped shirt and blue pants sits on the floor playing with colorful toy blocks. Behind the child is a white four-drawer dresser with a lit round lamp on top. White text appears in the upper left.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Free replacement wall anchoring kit for owners of eligible IKEA dressers"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a woman holding a drill in the foreground, a child playing with blocks and a white dresser in the background, with the text 'Anchoring furniture keeps homes safer' in the upper left."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_03",
+      "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman in a red cardigan and purple top stands next to a tipping white dresser with open drawers and items falling off, demonstrating the danger of unanchored furniture against a grey background. Text appears at the top.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:05",
+          "description": "Woman standing next to a tipping white chest of drawers with open drawers and items on top."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_04",
+      "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman stands next to a tilted white dresser with multiple open drawers, holding up a finger in warning. On top of the dresser are a lamp, a picture frame, a stuffed animal, and decorative plants. The background is a plain gray studio setting.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture",
+        "keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_05",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman stands next to a tipping white dresser with open drawers and items spilling out, demonstrating an unstable piece of furniture against a plain background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Make your home safer",
+        "Safer homes start here"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_143",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black woman stands in the right foreground against a plain light-gray studio background, wearing a red cardigan over a blue floral top and mauve pants, with her arms crossed holding a black cordless drill to her chest and looking at the camera. In the left background, a toddler with curly hair in a brown striped shirt and blue pants sits on the floor playing with colorful toy blocks. Behind the child is a white four-drawer dresser with a lit round lamp on top. White text appears in the upper left.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Free replacement wall anchoring kit for owners of eligible IKEA dressers"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a woman holding a drill in the foreground, a child playing with blocks and a white dresser in the background, with the text 'Anchoring furniture keeps homes safer' in the upper left."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_144",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black woman stands in the right foreground against a plain light-gray studio background, wearing a red cardigan over a blue floral top and mauve pants, with her arms crossed holding a black cordless drill to her chest and looking at the camera. In the left background, a toddler with curly hair in a brown striped shirt and blue pants sits on the floor playing with colorful toy blocks. Behind the child is a white four-drawer dresser with a lit round lamp on top. White text appears in the upper left.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Free replacement wall anchoring kit for owners of eligible IKEA dressers"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a woman holding a drill in the foreground, a child playing with blocks and a white dresser in the background, with the text 'Anchoring furniture keeps homes safer' in the upper left."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_212",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "media_type": "image",
+      "visual_summary": "A woman stands next to a tipping white dresser with open drawers and items spilling out, demonstrating an unstable piece of furniture against a plain background.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Make your home safer",
+        "Safer homes start here"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_213",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image",
+      "visual_summary": "A Black woman stands in the right foreground against a plain light-gray studio background, wearing a red cardigan over a blue floral top and mauve pants, with her arms crossed holding a black cordless drill to her chest and looking at the camera. In the left background, a toddler with curly hair in a brown striped shirt and blue pants sits on the floor playing with colorful toy blocks. Behind the child is a white four-drawer dresser with a lit round lamp on top. White text appears in the upper left.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "offers_and_claims": [
+        "Anchoring furniture keeps homes safer",
+        "Free replacement wall anchoring kit for owners of eligible IKEA dressers"
+      ],
+      "cta_details": "Learn More",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image showing a woman holding a drill in the foreground, a child playing with blocks and a white dresser in the background, with the text 'Anchoring furniture keeps homes safer' in the upper left."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_393",
+      "input_tokens": 1380,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 211.18,
+      "cost_usd": 6.494117647058824e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_393:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2989,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 80,
+      "thinking_level": "high",
+      "latency_ms": 989.15,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_393:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 9989,
+      "cached_input_tokens": 0,
+      "output_tokens": 1529,
+      "thinking_tokens": 3150,
+      "thinking_level": "high",
+      "latency_ms": 10240.61,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 14358,
+  "total_output_tokens": 4809,
+  "total_latency_ms": 19001.47,
+  "total_cost_usd": 6.494117647058824e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_393",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 505
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+          "ad_01",
+          "ad_144"
+        ],
+        "varied": [
+          "Added opening line ('Check your dresser model before requesting the free anchoring kit.')",
+          "CTA changed from 'Learn More' to 'See Details'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 2 (ad_144) reduced cost per outcome from $7.74 to $3.57 and more than doubled confirmed qualifying outcomes (130 vs 60) while maintaining a rejection rate of 10.89% (well below the 12% limit).",
+        "decision_rule": "Select ad variant with lowest cost per outcome meeting secondary rejection rate limit.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_393",
+        "detail": "Case context and budget parameters."
+      },
+      {
+        "source_id": "scope_129",
+        "detail": "Eligible iOS mobile audience in New York City."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Control ad variant in A/B test."
+      },
+      {
+        "source_id": "ad_144",
+        "detail": "Winning treatment ad variant with pre-check copy and 'See Details' CTA."
+      },
+      {
+        "source_id": "delivery_526",
+        "detail": "Delivery metrics for ad_01."
+      },
+      {
+        "source_id": "delivery_527",
+        "detail": "Delivery metrics for ad_144."
+      },
+      {
+        "source_id": "outcome-report_1107",
+        "detail": "Funnel report for ad_01."
+      },
+      {
+        "source_id": "outcome-report_1108",
+        "detail": "Confirmed eligible kit requests for ad_01 (60 outcomes)."
+      },
+      {
+        "source_id": "outcome-report_1109",
+        "detail": "Funnel report for ad_144."
+      },
+      {
+        "source_id": "outcome-report_1110",
+        "detail": "Confirmed eligible kit requests for ad_144 (130 outcomes)."
+      },
+      {
+        "source_id": "secondary-report_615",
+        "detail": "Rejection rate report for ad_01 (10.71%)."
+      },
+      {
+        "source_id": "secondary-report_616",
+        "detail": "Rejection rate report for ad_144 (10.89%)."
+      },
+      {
+        "source_id": "ab-test_393",
+        "detail": "Completed A/B test confirming creative edit performance."
+      }
+    ],
+    "rationale": "We can claim that adding the pre-check copy ('Check your dresser model before requesting the free anchoring kit.') and updating the CTA to 'See Details' successfully reduced the cost per confirmed eligible kit request from $7.74 to $3.57, while more than doubling qualifying outcomes from 60 to 130 and keeping the rejection rate well within the 12% limit (10.89%). This creative edit can be repeated in matching eligible iOS mobile audiences (such as New York City, scope_129), whereas Chicago (scope_130) is ineligible."
+  }
+}
