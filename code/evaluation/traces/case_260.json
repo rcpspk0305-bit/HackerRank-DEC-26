@@ -1,0 +1,264 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "retrieved_source_ids": [
+    "ad-limit_98",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_260",
+    "delivery_1010",
+    "delivery_1011",
+    "delivery_1012",
+    "outcome-report_2079",
+    "outcome-report_2080",
+    "outcome-report_2081",
+    "outcome-report_2082",
+    "outcome-report_2084",
+    "outcome-report_2085",
+    "outcome-report_2086",
+    "scope_457",
+    "scope_458",
+    "secondary-report_1079",
+    "secondary-report_1080",
+    "secondary-report_1081"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.30077606439590454,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "test_only",
+    "action_probabilities": {
+      "fund": 0.13341644406318665,
+      "fund_and_test": 0.3193250298500061,
+      "test_only": 0.3858221173286438,
+      "hold_unallocated": 0.16143636405467987
+    },
+    "action_confidence": 0.3858221173286438,
+    "experiment_relevant_p": 0.6769887208938599,
+    "holdback_p": 0.9470755457878113,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.30077606439590454
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6769887208938599
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9470755457878113
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "test_only",
+        "confidence": 0.18109615643819174,
+        "probabilities": {
+          "fund": 0.13341644406318665,
+          "fund_and_test": 0.3193250298500061,
+          "test_only": 0.3858221173286438,
+          "hold_unallocated": 0.16143636405467987
+        }
+      }
+    },
+    "input_tokens": 1046
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=687 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=1",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<1888 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.62
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_260",
+      "input_tokens": 1046,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 135.75,
+      "cost_usd": 4.922352941176471e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_260:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2685,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 588,
+      "thinking_level": "high",
+      "latency_ms": 3119.25,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_260:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 6523,
+      "cached_input_tokens": 0,
+      "output_tokens": 691,
+      "thinking_tokens": 3781,
+      "thinking_level": "high",
+      "latency_ms": 11947.93,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 10254,
+  "total_output_tokens": 5098,
+  "total_latency_ms": 17927.09,
+  "total_cost_usd": 4.922352941176471e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_260",
+    "allocations": [],
+    "unallocated_budget_usd": 120.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_260",
+        "detail": "campaign_10 evaluation"
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "eligible scope"
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "ad limit for ad_47"
+      },
+      {
+        "source_id": "delivery_1010",
+        "detail": "spend_usd for ad_46"
+      },
+      {
+        "source_id": "delivery_1011",
+        "detail": "spend_usd for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1079",
+        "detail": "secondary metric for ad_46"
+      },
+      {
+        "source_id": "secondary-report_1080",
+        "detail": "secondary metric for ad_47"
+      }
+    ],
+    "rationale": "The campaign currently has no eligible ads for further allocation, as ad_47 has reached its effective cap and ad_46 remains in a pending state with unsettled outcomes. Consequently, no creative test is recommended for ad_46, as the cohort has not reached a settled count of zero."
+  }
+}
