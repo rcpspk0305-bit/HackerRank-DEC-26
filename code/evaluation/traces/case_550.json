@@ -1,0 +1,490 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "retrieved_source_ids": [
+    "ab-test_550",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_550",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_529",
+    "delivery_530",
+    "delivery_531",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1113",
+    "outcome-report_1114",
+    "outcome-report_1115",
+    "outcome-report_1116",
+    "outcome-report_1117",
+    "outcome-report_1118",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_131",
+    "scope_1317",
+    "scope_132",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585",
+    "secondary-report_618",
+    "secondary-report_619",
+    "secondary-report_620"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8005105257034302,
+    "ab_isolated_p": 0.8977940678596497,
+    "peer_comparable_p": 0.10411027818918228,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.09135233610868454,
+      "fund_and_test": 0.6732203364372253,
+      "test_only": 0.2012925148010254,
+      "hold_unallocated": 0.03413483127951622
+    },
+    "action_confidence": 0.6732203364372253,
+    "experiment_relevant_p": 0.6465682983398438,
+    "holdback_p": 0.13569849729537964,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8005105257034302
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6465682983398438
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.13569849729537964
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.5642937819163004,
+        "probabilities": {
+          "fund": 0.09135233610868454,
+          "fund_and_test": 0.6732203364372253,
+          "test_only": 0.2012925148010254,
+          "hold_unallocated": 0.03413483127951622
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.8977940678596497
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.10411027818918228
+      }
+    },
+    "input_tokens": 1873
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=903 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=7, media_calls=0",
+      "latency_ms": 0.46
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=4, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3637 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.88
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3732 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 1.15
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_06",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media_type": "image",
+      "visual_summary": "A Target marketing creative asset displaying various Apple products against a light beige background with dark green rectangular inset boxes. At the top, three iPhones in different colored cases (orange, black, and light yellow) are shown side-by-side. Below them, two dark green panels display an iPad with a white keyboard attachment on the left and an Apple AirTag on the right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Give the gift of whoa!"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_07",
+      "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media_type": "image",
+      "visual_summary": "Static product shot on a plain white background showing two white wireless earbuds with short stems and black mesh speaker grilles. The right earbud is in the foreground, angled to show its speaker opening and an 'R' marking on the stem, with the left earbud partially behind it. No people, props, scenery, or additional graphics are present.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "R"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "None visible in the image",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image of two white wireless earbuds on a plain white background with no movement, speech, CTA, or additional text overlays besides the 'R' marking on the right earbud stem."
+        }
+      ],
+      "model": "meta/muse-ember-1.1:free"
+    },
+    {
+      "ad_id": "ad_08",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media_type": "image",
+      "visual_summary": "A Target marketing creative asset displaying various Apple products against a light beige background with dark green rectangular inset boxes. At the top, three iPhones in different colored cases (orange, black, and light yellow) are shown side-by-side. Below them, two dark green panels display an iPad with a white keyboard attachment on the left and an Apple AirTag on the right.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Give the gift of whoa!"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_09",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for the Apple Watch Series 12 featuring two brown smartwatches with Milanese loop bands against a white background. The watch on the right displays a red heart rate interface showing 62 bpm, while the watch on the left displays the green sensor lights on the back case. A red 'New' badge appears at the top center.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "New",
+        "The most accurate heart rate sensing in a wearable.",
+        "62 bpm",
+        "WATCH SERIES 12",
+        "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+      ],
+      "offers_and_claims": [
+        "The most accurate heart rate sensing in a wearable."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_10",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for a Garmin fēnix 8 smartwatch against a blue background decorated with subtle line art patterns and hanging yellow holiday ornaments. A large yellow price tag labeled 'Save $250' sits behind the smartwatch product shot, which occupies the center foreground.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Save $250"
+      ],
+      "offers_and_claims": [
+        "Save $250"
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image displaying Garmin fēnix 8 smartwatch on a yellow tag with 'Save $250' headline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_11",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image showcasing multiple stacked Apple AirPods Max 2 headphones in various pastel colors (cream, orange, light purple, dark grey/blue, black) arranged in a nested, concentric arch layout against a clean white background. Above the headphones, the Apple logo and text 'AirPods Max 2' are displayed.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "AirPods Max 2"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_145",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "media_type": "image",
+      "visual_summary": "A promotional image for the Apple Watch Series 12 featuring two brown smartwatches with Milanese loop bands against a white background. The watch on the right displays a red heart rate interface showing 62 bpm, while the watch on the left displays the green sensor lights on the back case. A red 'New' badge appears at the top center.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "New",
+        "The most accurate heart rate sensing in a wearable.",
+        "62 bpm",
+        "WATCH SERIES 12",
+        "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+      ],
+      "offers_and_claims": [
+        "The most accurate heart rate sensing in a wearable."
+      ],
+      "cta_details": "Shop Now",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "MISSING_ALLOCATED_SCOPE_CITATION",
+          "severity": "error",
+          "message": "Allocated scope scope_131 is not cited in evidence_refs"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.67"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_550",
+      "input_tokens": 1873,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 200.89,
+      "cost_usd": 8.814117647058823e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_550:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 3014,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 516,
+      "thinking_level": "high",
+      "latency_ms": 5119.98,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_550:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 11646,
+      "cached_input_tokens": 0,
+      "output_tokens": 1252,
+      "thinking_tokens": 1849,
+      "thinking_level": "high",
+      "latency_ms": 6929.88,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_550:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 14804,
+      "cached_input_tokens": 10178,
+      "output_tokens": 1284,
+      "thinking_tokens": 206,
+      "thinking_level": "high",
+      "latency_ms": 3377.51,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 31337,
+  "total_output_tokens": 5157,
+  "total_latency_ms": 39599.85,
+  "total_cost_usd": 8.814117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_550",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "caption",
+        "proposed_change": "Maintain the use of the opening line: 'Check holiday pickup availability for this Apple Watch before you order.'",
+        "reference": "ab-test_550",
+        "reason": "The treatment arm (ad_145) outperformed the control (ad_09) in net fulfilled units (154 vs 91) while maintaining a late gift fulfillment rate of 5.36% (within the 6% limit).",
+        "source_id": "ad_145"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media",
+          "offer",
+          "original body",
+          "CTA"
+        ],
+        "finding": "Treatment arm (ad_145) generated 154 outcomes compared to 91 in control (ad_09), while both met the 6% late fulfillment rate limit.",
+        "decision_rule": "Select arm with highest net fulfilled units meeting secondary metric limit.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_550",
+        "detail": "campaign_02 objective: max_confirmed_outcomes"
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "allocated scope for Twin Cities"
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "ab-test_550 comparison of ad_09 and ad_145 in Twin Cities"
+      },
+      {
+        "source_id": "delivery_529",
+        "detail": "historical spend for ad_09"
+      },
+      {
+        "source_id": "delivery_530",
+        "detail": "historical spend for ad_145"
+      }
+    ],
+    "rationale": "The A/B test (ab-test_550) demonstrates that the proposed creative edit in ad_145 successfully increased net fulfilled units to 154 compared to 91 for the control (ad_09), while maintaining a late gift fulfillment rate of 5.36%, which is within the 6% limit. Consequently, the team should proceed with applying this edit for the next flight in Twin Cities. The remaining budget of $125 is allocated entirely to ad_145 to maximize confirmed outcomes."
+  }
+}
