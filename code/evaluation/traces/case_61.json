@@ -1,0 +1,501 @@
+{
+  "case_id": "case_61",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "retrieved_source_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_61",
+    "delivery_1968",
+    "delivery_1969",
+    "delivery_1970",
+    "outcome-report_4135",
+    "outcome-report_4136",
+    "outcome-report_4137",
+    "outcome-report_4138",
+    "outcome-report_4139",
+    "outcome-report_4140",
+    "scope_1087",
+    "scope_1088",
+    "secondary-report_2035",
+    "secondary-report_2036",
+    "secondary-report_2037"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8450774550437927,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.22926512360572815,
+      "fund_and_test": 0.38824158906936646,
+      "test_only": 0.2014593482017517,
+      "hold_unallocated": 0.1810339391231537
+    },
+    "action_confidence": 0.38824158906936646,
+    "experiment_relevant_p": 0.16005925834178925,
+    "holdback_p": 0.4286472201347351,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8450774550437927
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.16005925834178925
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.4286472201347351
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.18432211875915527,
+        "probabilities": {
+          "fund": 0.22926512360572815,
+          "fund_and_test": 0.38824158906936646,
+          "test_only": 0.2014593482017517,
+          "hold_unallocated": 0.1810339391231537
+        }
+      }
+    },
+    "input_tokens": 955
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=666 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {
+        "ad_ids": [
+          "ad_63",
+          "ad_64",
+          "ad_65",
+          "ad_66",
+          "ad_164",
+          "ad_165"
+        ]
+      },
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 0.49
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3047 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.43
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_164",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media_type": "image",
+      "visual_summary": "A dark, textured background resembling overlapping dragon scales or metallic armor serves as the backdrop. At the top, a horizontal orange banner features the word 'INTRODUCING'. Centered is the stylized text 'BATTLE ROYALE' in large, bold white font with black outlines, accompanied by an orange crown icon above 'BATTLE' and orange corner bracket accents. The bottom section contains small white legal disclaimer text on the left and the DraftKings and NFL logos on the right, identifying DraftKings as the 'Official Daily Fantasy Partner of the NFL'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "INTRODUCING",
+        "BATTLE ROYALE",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "offers_and_claims": [
+        "Introducing Battle Royale format",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image introducing the Battle Royale format for DraftKings fantasy sports with legal disclaimers and NFL partnership branding."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_165",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media_type": "image",
+      "visual_summary": "A dark, textured background resembling overlapping dragon scales or metallic armor serves as the backdrop. At the top, a horizontal orange banner features the word 'INTRODUCING'. Centered is the stylized text 'BATTLE ROYALE' in large, bold white font with black outlines, accompanied by an orange crown icon above 'BATTLE' and orange corner bracket accents. The bottom section contains small white legal disclaimer text on the left and the DraftKings and NFL logos on the right, identifying DraftKings as the 'Official Daily Fantasy Partner of the NFL'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "INTRODUCING",
+        "BATTLE ROYALE",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "offers_and_claims": [
+        "Introducing Battle Royale format",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image introducing the Battle Royale format for DraftKings fantasy sports with legal disclaimers and NFL partnership branding."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_63",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media_type": "image",
+      "visual_summary": "A dark, textured background resembling overlapping dragon scales or metallic armor serves as the backdrop. At the top, a horizontal orange banner features the word 'INTRODUCING'. Centered is the stylized text 'BATTLE ROYALE' in large, bold white font with black outlines, accompanied by an orange crown icon above 'BATTLE' and orange corner bracket accents. The bottom section contains small white legal disclaimer text on the left and the DraftKings and NFL logos on the right, identifying DraftKings as the 'Official Daily Fantasy Partner of the NFL'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "INTRODUCING",
+        "BATTLE ROYALE",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "offers_and_claims": [
+        "Introducing Battle Royale format",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image introducing the Battle Royale format for DraftKings fantasy sports with legal disclaimers and NFL partnership branding."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_64",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "media_type": "image",
+      "visual_summary": "The ad features a dark background of an American football field with yard markers. On the left, it displays the DraftKings and NFL logos with text claiming a player won $50,000 from a $3 lineup. On the right, a smartphone graphic shows a 'Winning Lineup!' from an 'NFL $700K Play-Action Contest,' detailing specific players like J. Winston and A. Jones Sr., their positions, costs, and fantasy points totaling 243.64. The bottom contains a detailed gambling problem disclaimer and contest legality information in small white text.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "DRAFT KINGS",
+        "NFL",
+        "Official Daily Fantasy Partner of the NFL",
+        "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+        "Could your lineup be next? Play for BIG weekly prizes.",
+        "Winning lineup for NFL Play-Action contest",
+        "WINNING LINEUP!",
+        "NFL $700K Play-Action Contest",
+        "RANK 1",
+        "WINNING $50,000",
+        "PLAYER",
+        "FPTS",
+        "J. Winston | QB $4,300 29.74",
+        "A. Jones Sr. | RB $6,500 22.70",
+        "D. Swift | RB $6,200 17.30",
+        "C. Watson | WR $5,400 35.30",
+        "M. Nabers | WR $5,300 32.10",
+        "M. Golden | WR $5,700 23.30",
+        "FANTASY POINTS 243.64",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "*Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+      ],
+      "offers_and_claims": [
+        "Win $50,000 with a $3 lineup",
+        "Play for BIG weekly prizes",
+        "NFL $700K Play-Action Contest",
+        "Average net winnings for $3 entry NFL Classic contests is $0.47 (as stated in legal disclaimer)"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_65",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "media_type": "image",
+      "visual_summary": "The ad features a dark background of an American football field with yard markers. On the left, it displays the DraftKings and NFL logos with text claiming a player won $50,000 from a $3 lineup. On the right, a smartphone graphic shows a 'Winning Lineup!' from an 'NFL $700K Play-Action Contest,' detailing specific players like J. Winston and A. Jones Sr., their positions, costs, and fantasy points totaling 243.64. The bottom contains a detailed gambling problem disclaimer and contest legality information in small white text.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "DRAFT KINGS",
+        "NFL",
+        "Official Daily Fantasy Partner of the NFL",
+        "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+        "Could your lineup be next? Play for BIG weekly prizes.",
+        "Winning lineup for NFL Play-Action contest",
+        "WINNING LINEUP!",
+        "NFL $700K Play-Action Contest",
+        "RANK 1",
+        "WINNING $50,000",
+        "PLAYER",
+        "FPTS",
+        "J. Winston | QB $4,300 29.74",
+        "A. Jones Sr. | RB $6,500 22.70",
+        "D. Swift | RB $6,200 17.30",
+        "C. Watson | WR $5,400 35.30",
+        "M. Nabers | WR $5,300 32.10",
+        "M. Golden | WR $5,700 23.30",
+        "FANTASY POINTS 243.64",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "*Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+      ],
+      "offers_and_claims": [
+        "Win $50,000 with a $3 lineup",
+        "Play for BIG weekly prizes",
+        "NFL $700K Play-Action Contest",
+        "Average net winnings for $3 entry NFL Classic contests is $0.47 (as stated in legal disclaimer)"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [],
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "ad_id": "ad_66",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media_type": "image",
+      "visual_summary": "A dark, textured background resembling overlapping dragon scales or metallic armor serves as the backdrop. At the top, a horizontal orange banner features the word 'INTRODUCING'. Centered is the stylized text 'BATTLE ROYALE' in large, bold white font with black outlines, accompanied by an orange crown icon above 'BATTLE' and orange corner bracket accents. The bottom section contains small white legal disclaimer text on the left and the DraftKings and NFL logos on the right, identifying DraftKings as the 'Official Daily Fantasy Partner of the NFL'.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "INTRODUCING",
+        "BATTLE ROYALE",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "offers_and_claims": [
+        "Introducing Battle Royale format",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "cta_details": "Install Now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:00",
+          "description": "Static image introducing the Battle Royale format for DraftKings fantasy sports with legal disclaimers and NFL partnership branding."
+        }
+      ],
+      "model": "gemini-3-flash-preview"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.39"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_61",
+      "input_tokens": 955,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 155.52,
+      "cost_usd": 4.494117647058823e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_61:or_high:t0",
+      "input_tokens": 2334,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 3320.62,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_61:or_high:t1",
+      "input_tokens": 2770,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1337.88,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_61:or_high:t2",
+      "input_tokens": 5604,
+      "cached_input_tokens": 0,
+      "output_tokens": 67,
+      "thinking_tokens": 708,
+      "thinking_level": "high",
+      "latency_ms": 15378.97,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_61:or_high:t3",
+      "input_tokens": 10071,
+      "cached_input_tokens": 0,
+      "output_tokens": 1279,
+      "thinking_tokens": 878,
+      "thinking_level": "high",
+      "latency_ms": 27875.7,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 21734,
+  "total_output_tokens": 3004,
+  "total_latency_ms": 48075.98,
+  "total_cost_usd": 4.494117647058823e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_61",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "smartphone app preview",
+        "proposed_change": "Replace the contest-winning-lineup screenshot with a true first-session onboarding flow (permission prompts, home screen, basic navigation) to match the copy 'see what the first session looks like'.",
+        "reference": "media_extraction visual_summary shows 'smartphone graphic shows a Winning Lineup! from an NFL $700K Play-Action Contest' with player stats",
+        "reason": "Current image shows a contest result, not the first app session experience. Aligning visual with copy would more plainly explain the first session and could improve verified opens.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_61",
+        "detail": "Campaign brief and budget parameters"
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Eligible scope with $140 max spend"
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad with football-season creative and first-session explainer copy"
+      },
+      {
+        "source_id": "delivery_1969",
+        "detail": "Delivery for ad_64 in scope_1087"
+      },
+      {
+        "source_id": "outcome-report_4137",
+        "detail": "78 eligible app installs for ad_64"
+      },
+      {
+        "source_id": "outcome-report_4138",
+        "detail": "78 eligible attributed first app opens for ad_64"
+      },
+      {
+        "source_id": "secondary-report_2036",
+        "detail": "Rejection rate 2.27% (6/264), meets ≤5% limit"
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Alternative ad with same CPO but Battle Royale creative (fails placement approval)"
+      }
+    ],
+    "rationale": "Only ad_64 qualifies for funding: it meets the placement approval requirement (football-season creative with first-app-session explainer copy), has confirmed CPO of $8.14 (tied with ad_63 for lowest), and meets the ≤5% rejection rate limit (2.27%). The full $140 budget is allocated to ad_64@scope_1087 within its $140 effective cap. Creative audit recommends replacing the contest-lineup screenshot in ad_64 with a true first-session onboarding flow to align visual with copy and more plainly explain the first session, which could improve verified opens."
+  }
+}

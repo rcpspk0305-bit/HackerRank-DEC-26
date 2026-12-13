@@ -1,0 +1,333 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_60",
+    "delivery_834",
+    "delivery_835",
+    "delivery_836",
+    "outcome-report_1672",
+    "outcome-report_1673",
+    "outcome-report_1674",
+    "outcome-report_1675",
+    "outcome-report_1676",
+    "outcome-report_1677",
+    "scope_342",
+    "scope_343",
+    "scope_344",
+    "secondary-report_903",
+    "secondary-report_904",
+    "secondary-report_905"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.09586798399686813,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.21316495537757874,
+      "fund_and_test": 0.32864469289779663,
+      "test_only": 0.10687210410833359,
+      "hold_unallocated": 0.35131824016571045
+    },
+    "action_confidence": 0.35131824016571045,
+    "experiment_relevant_p": 0.13037189841270447,
+    "holdback_p": 0.9248352646827698,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.09586798399686813
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.13037189841270447
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9248352646827698
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.13509098688761392,
+        "probabilities": {
+          "fund": 0.21316495537757874,
+          "fund_and_test": 0.32864469289779663,
+          "test_only": 0.10687210410833359,
+          "hold_unallocated": 0.35131824016571045
+        }
+      }
+    },
+    "input_tokens": 972
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3312 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.91
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5h56m27.400568694s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21387s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5h56m27.075762984s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21387s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash-preview is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.35"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_60",
+      "input_tokens": 972,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 268.44,
+      "cost_usd": 4.574117647058824e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash",
+      "purpose": "agent:case_60:gem_high:gemini-3.5-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.6-flash",
+      "purpose": "agent:case_60:gem_high:gemini-3.6-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3-flash-preview",
+      "purpose": "agent:case_60:gem_high:gemini-3-flash-preview:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_60:gem_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1850,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 151,
+      "thinking_level": "high",
+      "latency_ms": 1184.94,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_60:gem_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 4993,
+      "cached_input_tokens": 0,
+      "output_tokens": 1177,
+      "thinking_tokens": 2097,
+      "thinking_level": "high",
+      "latency_ms": 7761.69,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7815,
+  "total_output_tokens": 3447,
+  "total_latency_ms": 10446.06,
+  "total_cost_usd": 4.574117647058824e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_60",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 44,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "targeting_and_copy",
+        "proposed_change": "Allocate the next $150 budget to ad_71 in scope_343 (Nashik) meeting the secondary campaign code rate limit.",
+        "reference": "delivery_835",
+        "reason": "ad_71 meets the 10% invalid campaign-code rate limit (8%), whereas ad_72 exceeds it (11%).",
+        "source_id": "delivery_835"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_60",
+        "detail": "Client marketing request case_60 with USD 150 budget and 10% secondary limit on invalid_campaign_code_rate."
+      },
+      {
+        "source_id": "scope_343",
+        "detail": "Eligible scope in Nashik with max spend USD 150."
+      },
+      {
+        "source_id": "scope_342",
+        "detail": "Eligible scope in Parbhani."
+      },
+      {
+        "source_id": "delivery_835",
+        "detail": "Delivery and performance report for ad_71 in scope_343 showing 8% invalid campaign-code rate."
+      },
+      {
+        "source_id": "delivery_834",
+        "detail": "Delivery and performance report for ad_72 in scope_342 showing 11% invalid campaign-code rate."
+      },
+      {
+        "source_id": "secondary-report_904",
+        "detail": "Secondary metric report confirming 8% invalid campaign-code rate for ad_71."
+      },
+      {
+        "source_id": "secondary-report_903",
+        "detail": "Secondary metric report showing 11% invalid campaign-code rate for ad_72."
+      }
+    ],
+    "rationale": "Ad variant ad_71 in scope_343 earns the next $150 because it satisfies the secondary constraint with an invalid campaign-code rate of 8% (well below the 10% cap). In contrast, ad_72 in scope_342 is disqualified as its invalid campaign-code rate of 11% breaches the client's 10% maximum limit. Therefore, the entire $150 budget is allocated to ad_71."
+  }
+}

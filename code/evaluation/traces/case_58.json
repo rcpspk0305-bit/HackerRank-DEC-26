@@ -1,0 +1,439 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "retrieved_source_ids": [
+    "ab-test_58",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_58",
+    "delivery_697",
+    "delivery_698",
+    "delivery_699",
+    "delivery_700",
+    "outcome-report_1449",
+    "outcome-report_1450",
+    "outcome-report_1451",
+    "outcome-report_1452",
+    "outcome-report_1453",
+    "outcome-report_1454",
+    "outcome-report_1455",
+    "outcome-report_1456",
+    "outcome-report_5213",
+    "outcome-report_5215",
+    "scope_241",
+    "scope_242",
+    "scope_243",
+    "secondary-report_795",
+    "secondary-report_796",
+    "secondary-report_797",
+    "secondary-report_798"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.6646882891654968,
+    "ab_isolated_p": 0.9515149593353271,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.04087672382593155,
+      "fund_and_test": 0.4537901282310486,
+      "test_only": 0.2319413423538208,
+      "hold_unallocated": 0.2733917236328125
+    },
+    "action_confidence": 0.4537901282310486,
+    "experiment_relevant_p": 0.5583477020263672,
+    "holdback_p": 0.9456591010093689,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.6646882891654968
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.5583477020263672
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.9456591010093689
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.27172017097473145,
+        "probabilities": {
+          "fund": 0.04087672382593155,
+          "fund_and_test": 0.4537901282310486,
+          "test_only": 0.2319413423538208,
+          "hold_unallocated": 0.2733917236328125
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9515149593353271
+      }
+    },
+    "input_tokens": 1235
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=677 chars",
+      "latency_ms": 0.07
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/2, metrics=2, limits=0",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {
+        "ad_ids": [
+          "ad_131",
+          "ad_184"
+        ]
+      },
+      "ok": true,
+      "summary": "assets=2, media_calls=0",
+      "latency_ms": 0.27
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4282 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.64
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4183 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.68
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_184",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image",
+      "visual_summary": "A man in an orange sweater and blue pants lounges in an unconventional, wavy green upholstered armchair inside a modern office, typing on a laptop resting on his lap with his feet propped up on the armrest. White promotional text and the LinkedIn logo are overlaid on the left side of the image.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offers_and_claims": [],
+      "cta_details": "Learn More",
+      "timestamped_events": [],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_CITATION",
+          "severity": "error",
+          "message": "Cited source_id effective_caps not in retrieved evidence for case_58"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.45"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_58",
+      "input_tokens": 1235,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 346.69,
+      "cost_usd": 5.811764705882353e-05
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t0",
+      "input_tokens": 2771,
+      "cached_input_tokens": 0,
+      "output_tokens": 16,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1914.64,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t1",
+      "input_tokens": 3217,
+      "cached_input_tokens": 0,
+      "output_tokens": 18,
+      "thinking_tokens": 19,
+      "thinking_level": "high",
+      "latency_ms": 1228.19,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t2",
+      "input_tokens": 6697,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "thinking_tokens": 835,
+      "thinking_level": "high",
+      "latency_ms": 20292.23,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t3",
+      "input_tokens": 8194,
+      "cached_input_tokens": 4384,
+      "output_tokens": 43,
+      "thinking_tokens": 37,
+      "thinking_level": "high",
+      "latency_ms": 1423.88,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t4",
+      "input_tokens": 8832,
+      "cached_input_tokens": 0,
+      "output_tokens": 1450,
+      "thinking_tokens": 728,
+      "thinking_level": "high",
+      "latency_ms": 75927.87,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "OpenRouter (Free)",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "purpose": "agent:case_58:or_high:t5",
+      "input_tokens": 11076,
+      "cached_input_tokens": 8768,
+      "output_tokens": 1402,
+      "thinking_tokens": 41,
+      "thinking_level": "high",
+      "latency_ms": 22170.41,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 42022,
+  "total_output_tokens": 4628,
+  "total_latency_ms": 123313.78,
+  "total_cost_usd": 5.811764705882353e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_58",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy: added 'Create a draft in the sandbox, then publish your first test campaign.' prepended to original sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market (Texas), channel (LinkedIn feed), delivery dates",
+          "mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 01 (ad_131, control) confirmed 55 qualifying outcomes at $11.20 cost/outcome with 8.89% failure rate (meets ≤10% limit). Arm 02 (ad_184, treatment) failure rate 8.77% (meets ≤10% limit) but primary outcome pending (migration reconciliation pending, settles 2026-09-01). Comparison isolated one variable (added instructional prepend to copy).",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_58",
+        "detail": "Case parameters and eligible scope scope_241 (Texas) with $120 cap"
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible Texas scope, max_spend_usd 120.0"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Incumbent control ad with confirmed outcomes"
+      },
+      {
+        "source_id": "ad_184",
+        "detail": "Newer treatment ad with added instructional copy"
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "Completed A/B test comparing ad_131 vs ad_184 in Texas"
+      },
+      {
+        "source_id": "delivery_697",
+        "detail": "Control delivery for ad_131, spend $615.90"
+      },
+      {
+        "source_id": "delivery_698",
+        "detail": "Treatment delivery 1 for ad_184, spend $369.55"
+      },
+      {
+        "source_id": "delivery_699",
+        "detail": "Treatment delivery 2 for ad_184, spend $246.35"
+      },
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "Control verified outcomes: 55 published campaigns"
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "Treatment verified outcomes: pending, migration reconciliation pending, settles 2026-09-01"
+      },
+      {
+        "source_id": "outcome-report_5215",
+        "detail": "Treatment verified outcomes: pending, migration reconciliation pending, settles 2026-09-01"
+      },
+      {
+        "source_id": "secondary-report_795",
+        "detail": "Control failure rate: 28/315 = 8.89% (meets ≤10%)"
+      },
+      {
+        "source_id": "secondary-report_796",
+        "detail": "Treatment failure rate: 50/570 = 8.77% (meets ≤10%)"
+      }
+    ],
+    "rationale": "Texas should not finance the newer LinkedIn sandbox ad (ad_184) for the next enrollment because its primary outcome (verified first sandbox campaign published) remains pending with migration reconciliation unsettled until 2026-09-01, past the 2026-08-31 decision deadline. The A/B test (ab-test_58) isolated one variable — prepending 'Create a draft in the sandbox, then publish your first test campaign.' to the original copy — and confirmed both arms meet the ≤10% failure rate limit (control 8.89%, treatment 8.77%). However, only the control (ad_131) has confirmed qualifying outcomes (55 at $11.20/outcome). Per allocation rules, funding requires primary.status=confirmed, so the full $120 budget is allocated to ad_131@scope_241. To revise the comparison, wait for the publisher check to settle on 2026-09-01 and re-evaluate ad_184's cost per verified outcome."
+  }
+}

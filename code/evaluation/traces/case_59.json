@@ -1,0 +1,355 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "retrieved_source_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_59",
+    "delivery_740",
+    "delivery_741",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_277",
+    "scope_278",
+    "scope_340",
+    "scope_341",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.03674326464533806,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.05472084879875183,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.25398072600364685,
+      "fund_and_test": 0.3011428117752075,
+      "test_only": 0.016493767499923706,
+      "hold_unallocated": 0.42838266491889954
+    },
+    "action_confidence": 0.42838266491889954,
+    "experiment_relevant_p": 0.02510964870452881,
+    "holdback_p": 0.20264650881290436,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.03674326464533806
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.02510964870452881
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.20264650881290436
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.23784355322519937,
+        "probabilities": {
+          "fund": 0.25398072600364685,
+          "fund_and_test": 0.3011428117752075,
+          "test_only": 0.016493767499923706,
+          "hold_unallocated": 0.42838266491889954
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.05472084879875183
+      }
+    },
+    "input_tokens": 1624
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.03
+    },
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3407 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.87
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "API_ERROR",
+          "severity": "error",
+          "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 43.574604827s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '43s'}]}}"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_59",
+      "input_tokens": 1624,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 660.52,
+      "cost_usd": 7.642352941176471e-05
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_59:paid_high:gemini-3.8-flash:t0",
+      "input_tokens": 2774,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 114,
+      "thinking_level": "high",
+      "latency_ms": 11540.2,
+      "cost_usd": 0.0026505
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.8-flash",
+      "purpose": "agent:case_59:paid_high:gemini-3.8-flash:error",
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_59:paid_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2774,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 111,
+      "thinking_level": "high",
+      "latency_ms": 901.41,
+      "cost_usd": 0.0012046999999999997
+    },
+    {
+      "provider": "Google GenAI",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_59:paid_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8095,
+      "cached_input_tokens": 0,
+      "output_tokens": 1198,
+      "thinking_tokens": 3495,
+      "thinking_level": "high",
+      "latency_ms": 10437.47,
+      "cost_usd": 0.014161
+    }
+  ],
+  "total_input_tokens": 15267,
+  "total_output_tokens": 4994,
+  "total_latency_ms": 23728.95,
+  "total_cost_usd": 0.018092623529411763,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_59",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 46.65,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 970
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 26.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 47,
+          "denominator": 799
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_59",
+        "detail": "Case context for CHAGEE tiramisu drinks campaign in Los Angeles."
+      },
+      {
+        "source_id": "scope_340",
+        "detail": "Eligible scope for Los Angeles Instagram feed mobile iOS audience."
+      },
+      {
+        "source_id": "ad-limit_737",
+        "detail": "Signed account finance terms and active limit of $135 for ad_101."
+      },
+      {
+        "source_id": "ad-limit_739",
+        "detail": "Signed account finance terms and active limit of $135 for ad_102."
+      },
+      {
+        "source_id": "delivery_832",
+        "detail": "Historical delivery record for ad_101 in scope_340 with spend of 1024.2 USD."
+      },
+      {
+        "source_id": "delivery_831",
+        "detail": "Historical delivery record for ad_102 in scope_340 with spend of 1024.2 USD."
+      },
+      {
+        "source_id": "outcome-report_1668",
+        "detail": "Historical qualifying outcomes (160) for delivery_832."
+      },
+      {
+        "source_id": "outcome-report_1666",
+        "detail": "Historical qualifying outcomes (220) for delivery_831."
+      },
+      {
+        "source_id": "secondary-report_901",
+        "detail": "Confirmed secondary report for delivery_832 showing 6.19% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "secondary-report_900",
+        "detail": "Confirmed secondary report for delivery_831 showing 5.88% paid pickup cancellation rate."
+      }
+    ],
+    "rationale": "Both ad_101 and ad_102 meet the paid pickup cancellation rate ceiling of 8% with confirmed historical rates of 6.19% and 5.88% respectively in Los Angeles (scope_340). Projecting whole qualifying outcomes and applying the signed contribution terms minus the $0.55 incentive and reservation price yields net values of $46.65 for ad_101 and $26.00 for ad_102. Since both offer positive net value and are full-budget alternatives, the full $135 budget is allocated to ad_101 as the better economic booking."
+  }
+}
