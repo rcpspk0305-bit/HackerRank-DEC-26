@@ -1,0 +1,410 @@
+{
+  "case_id": "case_581",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "retrieved_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_581",
+    "delivery_2325",
+    "delivery_2326",
+    "delivery_2327",
+    "outcome-report_4882",
+    "outcome-report_4883",
+    "outcome-report_4884",
+    "outcome-report_4885",
+    "outcome-report_4886",
+    "outcome-report_4887",
+    "scope_1344",
+    "scope_1345",
+    "secondary-report_2341",
+    "secondary-report_2342",
+    "secondary-report_2343"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.8064944744110107,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.35530009865760803,
+      "fund_and_test": 0.44284993410110474,
+      "test_only": 0.14661413431167603,
+      "hold_unallocated": 0.05523582175374031
+    },
+    "action_confidence": 0.44284993410110474,
+    "experiment_relevant_p": 0.0926201120018959,
+    "holdback_p": 0.1280362755060196,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.8064944744110107
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.0926201120018959
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.1280362755060196
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.25713324546813965,
+        "probabilities": {
+          "fund": 0.35530009865760803,
+          "fund_and_test": 0.44284993410110474,
+          "test_only": 0.14661413431167603,
+          "hold_unallocated": 0.05523582175374031
+        }
+      }
+    },
+    "input_tokens": 976
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=637 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.1
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=5, media_calls=0",
+      "latency_ms": 0.34
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2330 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.58
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_166",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_68",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed commercial featuring two people and two dancing reindeer partying with Red Bull cans. Later, a pink sleigh carries a Red Bull Zero can and a Red Bull The Pink Edition can.",
+      "audio_transcript": "Upbeat holiday music playing throughout.",
+      "on_screen_text": [
+        "RED BULL ZERO",
+        "ZERO CALORIES",
+        "THE PINK EDITION SUGAREFREE",
+        "Forest Fruits",
+        "ENERGY DRINK",
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and dancing reindeer enjoying Red Bull drinks at a party."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Product shot of a pink sleigh carrying Red Bull Zero and Red Bull The Pink Edition cans, ending with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_69",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed ad showing people and reindeer dancing with Red Bull cans, followed by a shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "audio_transcript": "Bring on this Christmas time, it's Christmas time again. Red Bull gives you wiiings.",
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and reindeer dancing with Red Bull cans to music."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Close-up of a reindeer holding a Red Bull can, transitioning to Red Bull Zero and The Pink Edition cans in a sleigh with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "ad_id": "ad_70",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "media_type": "video",
+      "visual_summary": "An animated holiday-themed commercial featuring two people and two dancing reindeer partying with Red Bull cans. Later, a pink sleigh carries a Red Bull Zero can and a Red Bull The Pink Edition can.",
+      "audio_transcript": "Upbeat holiday music playing throughout.",
+      "on_screen_text": [
+        "RED BULL ZERO",
+        "ZERO CALORIES",
+        "THE PINK EDITION SUGAREFREE",
+        "Forest Fruits",
+        "ENERGY DRINK",
+        "Red Bull gives you wiiings."
+      ],
+      "offers_and_claims": [
+        "Red Bull gives you wiiings."
+      ],
+      "cta_details": "Learn more",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.7",
+          "description": "Animated scene of people and dancing reindeer enjoying Red Bull drinks at a party."
+        },
+        {
+          "range": "00:02.7–00:04.3",
+          "description": "Product shot of a pink sleigh carrying Red Bull Zero and Red Bull The Pink Edition cans, ending with the tagline."
+        }
+      ],
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.44"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_581",
+      "input_tokens": 976,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 152.76,
+      "cost_usd": 4.592941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_581:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2579,
+      "cached_input_tokens": 0,
+      "output_tokens": 34,
+      "thinking_tokens": 237,
+      "thinking_level": "high",
+      "latency_ms": 2874.63,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_581:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 7483,
+      "cached_input_tokens": 0,
+      "output_tokens": 827,
+      "thinking_tokens": 917,
+      "thinking_level": "high",
+      "latency_ms": 5305.08,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 11038,
+  "total_output_tokens": 2015,
+  "total_latency_ms": 19926.82,
+  "total_cost_usd": 4.592941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_581",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_68",
+        "element": "copy_order",
+        "proposed_change": "Move retailer availability text to appear before the festive montage.",
+        "reference": "ad_68",
+        "reason": "Prioritizing retailer availability addresses user intent for holiday gatherings and fulfills placement requirements.",
+        "source_id": "ad_68"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_581",
+        "detail": "Campaign case ID"
+      },
+      {
+        "source_id": "scope_1344",
+        "detail": "Allocated scope"
+      },
+      {
+        "source_id": "delivery_2325",
+        "detail": "Performance for ad_67"
+      },
+      {
+        "source_id": "delivery_2326",
+        "detail": "Performance for ad_68"
+      },
+      {
+        "source_id": "secondary-report_2341",
+        "detail": "Cancellation rate for ad_67"
+      },
+      {
+        "source_id": "secondary-report_2342",
+        "detail": "Cancellation rate for ad_68"
+      }
+    ],
+    "rationale": "We recommend funding ad_67, as it shares the same performance as ad_68 but with a lower stock-related cancellation rate (5% vs 6%). We advise editing ad_68 to position retailer availability text before the festive montage to better capture user intent and meet placement requirements."
+  }
+}

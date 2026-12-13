@@ -1,0 +1,266 @@
+{
+  "case_id": "case_580",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "retrieved_source_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_580",
+    "delivery_1281",
+    "delivery_1282",
+    "delivery_1283",
+    "outcome-report_2692",
+    "outcome-report_2693",
+    "outcome-report_2694",
+    "outcome-report_2695",
+    "outcome-report_2696",
+    "outcome-report_2697",
+    "scope_634",
+    "scope_635",
+    "secondary-report_1350",
+    "secondary-report_1351",
+    "secondary-report_1352"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.05745195224881172,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "fund",
+    "action_probabilities": {
+      "fund": 0.4572834074497223,
+      "fund_and_test": 0.4460740089416504,
+      "test_only": 0.04882650822401047,
+      "hold_unallocated": 0.04781603813171387
+    },
+    "action_confidence": 0.4572834074497223,
+    "experiment_relevant_p": 0.08820661157369614,
+    "holdback_p": 0.11065496504306793,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.05745195224881172
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.08820661157369614
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.11065496504306793
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund",
+        "confidence": 0.2763778765996297,
+        "probabilities": {
+          "fund": 0.4572834074497223,
+          "fund_and_test": 0.4460740089416504,
+          "test_only": 0.04882650822401047,
+          "hold_unallocated": 0.04781603813171387
+        }
+      }
+    },
+    "input_tokens": 953
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=636 chars",
+      "latency_ms": 0.04
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.11
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2713 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.66
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.46"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_580",
+      "input_tokens": 953,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 95.16,
+      "cost_usd": 4.484705882352941e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_580:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2236,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 113,
+      "thinking_level": "high",
+      "latency_ms": 893.84,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_580:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 5363,
+      "cached_input_tokens": 0,
+      "output_tokens": 977,
+      "thinking_tokens": 1942,
+      "thinking_level": "high",
+      "latency_ms": 6471.79,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 8552,
+  "total_output_tokens": 3054,
+  "total_latency_ms": 18115.11,
+  "total_cost_usd": 4.484705882352941e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_580",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 121,
+          "denominator": 1100
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 96,
+          "denominator": 1200
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_580",
+        "detail": "Case ID for campaign evaluation."
+      },
+      {
+        "source_id": "scope_634",
+        "detail": "Eligible scope in Atlanta for iOS mobile users."
+      },
+      {
+        "source_id": "delivery_1281",
+        "detail": "Historical delivery record for ad_81."
+      },
+      {
+        "source_id": "delivery_1282",
+        "detail": "Historical delivery record for ad_82."
+      },
+      {
+        "source_id": "outcome-report_2693",
+        "detail": "Qualifying outcome report for ad_81."
+      },
+      {
+        "source_id": "outcome-report_2695",
+        "detail": "Qualifying outcome report for ad_82."
+      },
+      {
+        "source_id": "secondary-report_1350",
+        "detail": "Secondary substitution rate report for ad_81."
+      },
+      {
+        "source_id": "secondary-report_1351",
+        "detail": "Secondary substitution rate report for ad_82."
+      }
+    ],
+    "rationale": "Ad ad_82 is selected to earn the next $160 because it satisfies the client's substitution rate cap of 10% with a rate of 8%. Although ad_81 achieved a lower cost per outcome ($5.88 vs $8.32), it exceeded the substitution limit at 11% and is disqualified. Consequently, the entire $160 budget is allocated to ad_82 in scope scope_634."
+  }
+}

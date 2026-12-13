@@ -1,0 +1,389 @@
+{
+  "case_id": "case_584",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "retrieved_source_ids": [
+    "ad-limit_456",
+    "ad-limit_457",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_584",
+    "delivery_1882",
+    "delivery_1883",
+    "delivery_1884",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3956",
+    "outcome-report_3957",
+    "outcome-report_3958",
+    "outcome-report_3959",
+    "outcome-report_3960",
+    "outcome-report_3961",
+    "outcome-report_3962",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1033",
+    "scope_1034",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_1951",
+    "secondary-report_1952",
+    "secondary-report_1953",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.258404940366745,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.6341186165809631,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.176101416349411,
+      "fund_and_test": 0.2075757384300232,
+      "test_only": 0.1903790682554245,
+      "hold_unallocated": 0.4259437620639801
+    },
+    "action_confidence": 0.4259437620639801,
+    "experiment_relevant_p": 0.6307026743888855,
+    "holdback_p": 0.5191327929496765,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.258404940366745
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.6307026743888855
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5191327929496765
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.23459168275197348,
+        "probabilities": {
+          "fund": 0.176101416349411,
+          "fund_and_test": 0.2075757384300232,
+          "test_only": 0.1903790682554245,
+          "hold_unallocated": 0.4259437620639801
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.6341186165809631
+      }
+    },
+    "input_tokens": 1644
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=748 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=2/0, metrics=3, limits=2",
+      "latency_ms": 0.15
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=4, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<5371 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.89
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_584",
+      "input_tokens": 1644,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 184.48,
+      "cost_usd": 7.736470588235294e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_584:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2693,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 180,
+      "thinking_level": "high",
+      "latency_ms": 1140.75,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_584:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8926,
+      "cached_input_tokens": 0,
+      "output_tokens": 1935,
+      "thinking_tokens": 6833,
+      "thinking_level": "high",
+      "latency_ms": 18370.68,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 13263,
+  "total_output_tokens": 8986,
+  "total_latency_ms": 29665.64,
+  "total_cost_usd": 7.736470588235294e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_584",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 45.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 688
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "spend_usd": 1007.38,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 483
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_42",
+        "element": "Ad copy and video creative",
+        "proposed_change": "Shift spend from ad_41 to ad_42 (Quick Share variant) which achieved a lower cost per retained Fold8 switcher order (USD 6.16 vs USD 10.77).",
+        "reference": "delivery_1883",
+        "reason": "Ad 42 outperforms Ad 41 across California (scope_1033) with 154 qualifying outcomes at USD 6.16 CPA compared to Ad 41's USD 10.77 CPA.",
+        "source_id": "ad_42"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_41",
+          "ad_42"
+        ],
+        "varied": [
+          "ad copy / video (group chat vs Quick Share)"
+        ],
+        "held_fixed": [
+          "target audience",
+          "channel",
+          "geography"
+        ],
+        "finding": null,
+        "decision_rule": "Fund ad variant achieving lower cost per retained Fold8 switcher order while maintaining return rate <= 10.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 45.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_584",
+        "detail": "Client case and campaign requirements for campaign_09."
+      },
+      {
+        "source_id": "scope_1033",
+        "detail": "Eligible scope for California mobile iOS users."
+      },
+      {
+        "source_id": "scope_1034",
+        "detail": "Eligible scope for Texas mobile Android users."
+      },
+      {
+        "source_id": "ad-limit_456",
+        "detail": "Active ad limit for ad_41 on scope_1033."
+      },
+      {
+        "source_id": "ad-limit_457",
+        "detail": "Active ad limit for ad_42 on scope_1033."
+      },
+      {
+        "source_id": "delivery_1882",
+        "detail": "Historical delivery report for ad_41 on scope_1033."
+      },
+      {
+        "source_id": "delivery_1883",
+        "detail": "Historical delivery report for ad_42 on scope_1033."
+      },
+      {
+        "source_id": "delivery_1884",
+        "detail": "Historical delivery report for ad_42 on scope_1034."
+      },
+      {
+        "source_id": "outcome-report_3957",
+        "detail": "Outcome report for ad_41 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_3959",
+        "detail": "Outcome report for ad_42 qualifying outcomes on scope_1033."
+      },
+      {
+        "source_id": "outcome-report_3961",
+        "detail": "Outcome report for ad_42 qualifying outcomes on scope_1034."
+      },
+      {
+        "source_id": "secondary-report_1951",
+        "detail": "Secondary return rate report for ad_41 on scope_1033."
+      },
+      {
+        "source_id": "secondary-report_1952",
+        "detail": "Secondary return rate report for ad_42 on scope_1033."
+      },
+      {
+        "source_id": "secondary-report_1953",
+        "detail": "Secondary return rate report for ad_42 on scope_1034."
+      }
+    ],
+    "rationale": "Although the planning deck incorrectly credited ad_41, delivery-level results demonstrate that ad_42 (Quick Share variant) delivers superior efficiency with a lower cost per retained Fold8 switcher order (USD 6.16 vs USD 10.77) while safely meeting the 10.0% return rate ceiling. We allocate USD 80.00 to ad_42 in scope_1033 (California) and USD 35.00 in scope_1034 (Texas) using available market room, leaving USD 45.00 unallocated."
+  }
+}
