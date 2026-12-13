@@ -1,0 +1,269 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_599",
+    "delivery_2342",
+    "delivery_2343",
+    "delivery_2344",
+    "outcome-report_4917",
+    "outcome-report_4918",
+    "outcome-report_4919",
+    "outcome-report_4920",
+    "outcome-report_4921",
+    "outcome-report_4922",
+    "scope_1358",
+    "scope_1359",
+    "secondary-report_2356",
+    "secondary-report_2357",
+    "secondary-report_2358"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.1808604598045349,
+    "ab_isolated_p": null,
+    "peer_comparable_p": null,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.2907131314277649,
+      "fund_and_test": 0.1853695511817932,
+      "test_only": 0.2268363982439041,
+      "hold_unallocated": 0.2970808744430542
+    },
+    "action_confidence": 0.2970808744430542,
+    "experiment_relevant_p": 0.038656268268823624,
+    "holdback_p": 0.5144136548042297,
+    "active_skills": [
+      "budget_allocation"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.1808604598045349
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.038656268268823624
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.5144136548042297
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.0627744992574056,
+        "probabilities": {
+          "fund": 0.2907131314277649,
+          "fund_and_test": 0.1853695511817932,
+          "test_only": 0.2268363982439041,
+          "hold_unallocated": 0.2970808744430542
+        }
+      }
+    },
+    "input_tokens": 908
+  },
+  "active_skills": [
+    "budget_allocation"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=702 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.12
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3203 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.46
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "medium",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_599",
+      "input_tokens": 908,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 85.72,
+      "cost_usd": 4.272941176470588e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_599:gem_med:gemini-3.5-flash-lite:t0",
+      "input_tokens": 1864,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "thinking_tokens": 34,
+      "thinking_level": "medium",
+      "latency_ms": 799.75,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_599:gem_med:gemini-3.5-flash-lite:t1",
+      "input_tokens": 4688,
+      "cached_input_tokens": 0,
+      "output_tokens": 1092,
+      "thinking_tokens": 2220,
+      "thinking_level": "medium",
+      "latency_ms": 7009.21,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 7460,
+  "total_output_tokens": 3368,
+  "total_latency_ms": 7898.91,
+  "total_cost_usd": 4.272941176470588e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_599",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 434
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 427
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Keep ad_58 visible as it uses calendar-first text proof with no checklist, fulfilling placement approval requirements.",
+        "reference": "ad_58",
+        "reason": "ad_58 satisfies placement requirements for calendar-first text proof without checklists while meeting performance thresholds.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_599",
+        "detail": "Client marketing request case parameters and budget."
+      },
+      {
+        "source_id": "scope_1358",
+        "detail": "Eligible scope in US Eastern workspace prompt."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Funded ad variant satisfying calendar-first text proof with no checklist."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Alternative ad variant included in eligible metrics."
+      },
+      {
+        "source_id": "delivery_2342",
+        "detail": "Delivery record for ad_58 on scope_1358."
+      },
+      {
+        "source_id": "delivery_2343",
+        "detail": "Delivery record for ad_61 on scope_1358."
+      },
+      {
+        "source_id": "outcome-report_4918",
+        "detail": "Confirmed outcome report for ad_58."
+      },
+      {
+        "source_id": "secondary-report_2356",
+        "detail": "Confirmed secondary failure rate report for ad_58."
+      }
+    ],
+    "rationale": "We fund ad_58 under scope_1358 with the full $135.00 budget as it meets all performance thresholds and satisfies the placement approval requirement for calendar-first text proof without checklists. Ad_61 is retained in decision metrics for completeness, but ad_58 is chosen for funding due to creative compliance."
+  }
+}
