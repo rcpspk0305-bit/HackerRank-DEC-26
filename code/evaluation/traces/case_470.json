@@ -1,0 +1,290 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "retrieved_source_ids": [
+    "ad-limit_740",
+    "ad-limit_742",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_470",
+    "delivery_1172",
+    "delivery_1173",
+    "delivery_1174",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_2448",
+    "outcome-report_2450",
+    "outcome-report_2451",
+    "outcome-report_2452",
+    "outcome-report_2453",
+    "outcome-report_2454",
+    "scope_277",
+    "scope_278",
+    "scope_564",
+    "scope_565",
+    "secondary-report_1241",
+    "secondary-report_1242",
+    "secondary-report_1243",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.044951293617486954,
+    "ab_isolated_p": null,
+    "peer_comparable_p": 0.05180947110056877,
+    "action_choice": "hold_unallocated",
+    "action_probabilities": {
+      "fund": 0.04510800540447235,
+      "fund_and_test": 0.04684660583734512,
+      "test_only": 0.05799057334661484,
+      "hold_unallocated": 0.8500548601150513
+    },
+    "action_confidence": 0.8500548601150513,
+    "experiment_relevant_p": 0.028318021446466446,
+    "holdback_p": 0.10502107441425323,
+    "active_skills": [
+      "budget_allocation",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": false,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.044951293617486954
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.028318021446466446
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.10502107441425323
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "hold_unallocated",
+        "confidence": 0.8000731468200684,
+        "probabilities": {
+          "fund": 0.04510800540447235,
+          "fund_and_test": 0.04684660583734512,
+          "test_only": 0.05799057334661484,
+          "hold_unallocated": 0.8500548601150513
+        }
+      },
+      "peer_comparable": {
+        "type": "noul",
+        "noul": 0.05180947110056877
+      }
+    },
+    "input_tokens": 1623
+  },
+  "active_skills": [
+    "budget_allocation",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=676 chars",
+      "latency_ms": 0.06
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=2",
+      "latency_ms": 0.16
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=0, peer=2, segs=0",
+      "latency_ms": 0.02
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<2954 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.57
+    }
+  ],
+  "media_observations": [],
+  "verifier_history": [
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 0,
+  "thinking_level": "high",
+  "escalated_to_neon": false,
+  "escalation_reasons": [],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_470",
+      "input_tokens": 1623,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 161.33,
+      "cost_usd": 7.637647058823529e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_470:free_high:gemini-3.5-flash-lite:t0",
+      "input_tokens": 2774,
+      "cached_input_tokens": 0,
+      "output_tokens": 38,
+      "thinking_tokens": 122,
+      "thinking_level": "high",
+      "latency_ms": 980.93,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent:case_470:free_high:gemini-3.5-flash-lite:t1",
+      "input_tokens": 8164,
+      "cached_input_tokens": 0,
+      "output_tokens": 1080,
+      "thinking_tokens": 3414,
+      "thinking_level": "high",
+      "latency_ms": 9905.03,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 12561,
+  "total_output_tokens": 4654,
+  "total_latency_ms": 25172.55,
+  "total_cost_usd": 7.637647058823529e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_470",
+    "allocations": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": -35.25,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": -44.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_470",
+        "detail": "Case ID for LA CHAGEE pickup campaign evaluation"
+      },
+      {
+        "source_id": "scope_564",
+        "detail": "Eligible scope for LA mobile iOS users"
+      },
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Active ad limit for ad_101 ($135 booking, $5.85 contribution)"
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Active ad limit for ad_102 ($135 booking, $7.10 contribution)"
+      },
+      {
+        "source_id": "delivery_1173",
+        "detail": "Historical delivery for ad_101 with 988.47 spend"
+      },
+      {
+        "source_id": "delivery_1172",
+        "detail": "Historical delivery for ad_102 with 988.47 spend"
+      },
+      {
+        "source_id": "outcome-report_2451",
+        "detail": "Historical qualifying outcomes (144) for ad_101"
+      },
+      {
+        "source_id": "outcome-report_2452",
+        "detail": "Historical qualifying outcomes (108) for ad_102"
+      },
+      {
+        "source_id": "secondary-report_1242",
+        "detail": "Historical secondary cancellation rate (6.19%) for ad_101"
+      },
+      {
+        "source_id": "secondary-report_1241",
+        "detail": "Historical secondary cancellation rate (5.88%) for ad_102"
+      }
+    ],
+    "rationale": "Neither reservation is worth reserving because both bookings yield negative net value (-$35.25 for ad_101 and -$44.00 for ad_102). Projected whole qualifying outcomes (19 for ad_101, 14 for ad_102) multiplied by net contribution per order after incentives fail to cover the $135 reservation price. Therefore, the budget of $135.00 is left entirely unallocated."
+  }
+}

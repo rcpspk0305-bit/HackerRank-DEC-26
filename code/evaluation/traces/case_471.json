@@ -1,0 +1,558 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "retrieved_source_ids": [
+    "ab-test_471",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_471",
+    "delivery_561",
+    "delivery_562",
+    "delivery_563",
+    "outcome-report_1177",
+    "outcome-report_1178",
+    "outcome-report_1179",
+    "outcome-report_1180",
+    "outcome-report_1181",
+    "outcome-report_1182",
+    "scope_152",
+    "scope_153",
+    "secondary-report_651",
+    "secondary-report_652",
+    "secondary-report_653"
+  ],
+  "gate_result": {
+    "provider": "sarvam-prism",
+    "creative_relevant_p": 0.7712880969047546,
+    "ab_isolated_p": 0.9391343593597412,
+    "peer_comparable_p": null,
+    "action_choice": "fund_and_test",
+    "action_probabilities": {
+      "fund": 0.09683406352996826,
+      "fund_and_test": 0.42500054836273193,
+      "test_only": 0.2740066349506378,
+      "hold_unallocated": 0.20415878295898438
+    },
+    "action_confidence": 0.42500054836273193,
+    "experiment_relevant_p": 0.705772340297699,
+    "holdback_p": 0.6564947962760925,
+    "active_skills": [
+      "budget_allocation",
+      "creative_audit",
+      "experiment_design"
+    ],
+    "fallback_reason": null,
+    "borderline": true,
+    "raw_answers": {
+      "creative_audit_skill": {
+        "type": "noul",
+        "noul": 0.7712880969047546
+      },
+      "experiment_design_skill": {
+        "type": "noul",
+        "noul": 0.705772340297699
+      },
+      "holdback_needed": {
+        "type": "noul",
+        "noul": 0.6564947962760925
+      },
+      "action_mode": {
+        "type": "choice",
+        "choice": "fund_and_test",
+        "confidence": 0.23333406448364258,
+        "probabilities": {
+          "fund": 0.09683406352996826,
+          "fund_and_test": 0.42500054836273193,
+          "test_only": 0.2740066349506378,
+          "hold_unallocated": 0.20415878295898438
+        }
+      },
+      "ab_isolated": {
+        "type": "noul",
+        "noul": 0.9391343593597412
+      }
+    },
+    "input_tokens": 1891
+  },
+  "active_skills": [
+    "budget_allocation",
+    "creative_audit",
+    "experiment_design"
+  ],
+  "tool_calls": [
+    {
+      "name": "get_brief",
+      "args": {},
+      "ok": true,
+      "summary": "brief=680 chars",
+      "latency_ms": 0.05
+    },
+    {
+      "name": "query_case_metrics",
+      "args": {},
+      "ok": true,
+      "summary": "scopes=1/1, metrics=2, limits=0",
+      "latency_ms": 0.13
+    },
+    {
+      "name": "inspect_creative_media",
+      "args": {},
+      "ok": true,
+      "summary": "assets=6, media_calls=0",
+      "latency_ms": 2.31
+    },
+    {
+      "name": "get_ab_and_peer_context",
+      "args": {},
+      "ok": true,
+      "summary": "ab=1, peer=0, segs=0",
+      "latency_ms": 0.01
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<4147 chars>"
+      },
+      "ok": false,
+      "summary": "failed (1 issues)",
+      "latency_ms": 0.92
+    },
+    {
+      "name": "verify_candidate_plan",
+      "args": {
+        "plan_json": "<3963 chars>"
+      },
+      "ok": true,
+      "summary": "passed",
+      "latency_ms": 0.83
+    }
+  ],
+  "media_observations": [
+    {
+      "ad_id": "ad_153",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (stack-leatherette-fit-and-finish-2566306807184176-01.jpg): A marketing image displaying multiple smartphone cases in various colors (black, blue, red, beige). The cases are arranged in a diagonal stack, showing the camera cutouts and the backs of the devices. The background is a plain, light-colored surface. | Slide 2 (stack-leatherette-fit-and-finish-2566306807184176-02.jpg): A close-up product shot of a dark blue, textured leatherette phone case on an iPhone. The phone is shown at an angle, displaying the camera module and side buttons, with a blurred side view of the case structure in the background. The background is a clean, solid light grey. | Slide 3 (stack-leatherette-fit-and-finish-2566306807184176-03.jpg): A close-up shot of a person wearing a black blazer and dark shirt holding a maroon, leather-textured iPhone case. The case has three circular design elements near the bottom-left corner with a small brand logo. The person is wearing a wristwatch with a brown leather strap. The background is neutral and professional. | Slide 4 (stack-leatherette-fit-and-finish-2566306807184176-04.jpg): A close-up, high-angle studio product shot of a beige leatherette phone case on an iPhone. The focus is on the back camera module, highlighting the raised protective bezel around the three camera lenses. The background is a clean, minimalist white. | Slide 5 (stack-leatherette-fit-and-finish-2566306807184176-05.jpg): The image is an exploded-view diagram showcasing the multi-layer construction of a camera button or control mechanism on a phone case. The layers are presented in a diagonal stack, including a matte glass top, a metal frame, a silicone layer, a printed circuit board, and a silicone coating, all in shades of dusty pink. The background is a clean, off-white, and the overall aesthetic is minimalist and technical. | Slide 6 (stack-leatherette-fit-and-finish-2566306807184176-06.jpg): A person is sitting down wearing a tan blazer, brown trousers, and black leather boots. They are holding a black smartphone with a specific camera lens cutout in their right hand. The background is a plain, light grey studio setting. | Slide 7 (stack-leatherette-fit-and-finish-2566306807184176-07.jpg): A studio product shot features several 'Stack' series phone cases in navy blue, red, tan, and black against a light grey background. The cases are shown with various modular accessories: a navy blue case with a blue kickstand, a red case with a textured back, a tan case suspended by a mint green patterned lanyard, a black case with an orange circular grip, and a black case with an open wallet attachment revealing a credit card. The DailyObjects 'DA' logo is visible in the upper right and on the products. | Slide 8 (stack-leatherette-fit-and-finish-2566306807184176-08.jpg): Three iPhone cases in navy blue, burgundy, and black are arranged on a circular red pedestal table against a plain off-white background. Each case, identified as the Stack Leatherette model, features a contrasting camera module area and four circular embossed patterns near the bottom edge with a small logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Matte Glass",
+        "Metal Frame",
+        "Silicone",
+        "Printed Circuit Board",
+        "Silicone Coating",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!",
+        "DA"
+      ],
+      "offers_and_claims": [
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "The Stack Leatherette case is available in multiple colors.",
+        "Customers are advised to check their iPhone model before purchasing.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Promotes a modular 'Stack' system for phones",
+        "Encourages personalization: 'Mix. Match. Make It Yours!'",
+        "Claims versatility: 'Do More With Stack'",
+        "Features 'Stack Leatherette' material cases as per ad copy",
+        "Check your iPhone model before choosing a Stack Leatherette color.",
+        "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_32",
+      "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "media_type": "video",
+      "visual_summary": "The video features the 'Stack Leatherette' smartphone case line by DailyObjects. It showcases different colors of the case (burgundy, black, tan, dark blue) from various angles, highlighting its design, texture, and compatibility with accessories like stands, grips, and lanyards. The video frequently emphasizes the camera control cutout feature and ends with a rotating display of the product range.",
+      "audio_transcript": "The audio consists of upbeat, rhythmic instrumental music with a subtle electronic sound design, syncopated with the visual animations of the phone cases assembling and rotating.",
+      "on_screen_text": [
+        "Daily Objects",
+        "Stack Leatherette"
+      ],
+      "offers_and_claims": [
+        "Product features a specific cutout for iPhone Camera Control",
+        "Compatible with a range of accessories like phone stands and lanyards"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.1",
+          "description": "A close-up of a burgundy phone case emerging from a dust-like particle effect, focusing on the Camera Control cutout."
+        },
+        {
+          "range": "00:02.1–00:05.4",
+          "description": "The case fully forms, displaying the brand logo and the camera lens opening."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_33",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (stack-leatherette-fit-and-finish-2566306807184176-01.jpg): A marketing image displaying multiple smartphone cases in various colors (black, blue, red, beige). The cases are arranged in a diagonal stack, showing the camera cutouts and the backs of the devices. The background is a plain, light-colored surface. | Slide 2 (stack-leatherette-fit-and-finish-2566306807184176-02.jpg): A close-up product shot of a dark blue, textured leatherette phone case on an iPhone. The phone is shown at an angle, displaying the camera module and side buttons, with a blurred side view of the case structure in the background. The background is a clean, solid light grey. | Slide 3 (stack-leatherette-fit-and-finish-2566306807184176-03.jpg): A close-up shot of a person wearing a black blazer and dark shirt holding a maroon, leather-textured iPhone case. The case has three circular design elements near the bottom-left corner with a small brand logo. The person is wearing a wristwatch with a brown leather strap. The background is neutral and professional. | Slide 4 (stack-leatherette-fit-and-finish-2566306807184176-04.jpg): A close-up, high-angle studio product shot of a beige leatherette phone case on an iPhone. The focus is on the back camera module, highlighting the raised protective bezel around the three camera lenses. The background is a clean, minimalist white. | Slide 5 (stack-leatherette-fit-and-finish-2566306807184176-05.jpg): The image is an exploded-view diagram showcasing the multi-layer construction of a camera button or control mechanism on a phone case. The layers are presented in a diagonal stack, including a matte glass top, a metal frame, a silicone layer, a printed circuit board, and a silicone coating, all in shades of dusty pink. The background is a clean, off-white, and the overall aesthetic is minimalist and technical. | Slide 6 (stack-leatherette-fit-and-finish-2566306807184176-06.jpg): A person is sitting down wearing a tan blazer, brown trousers, and black leather boots. They are holding a black smartphone with a specific camera lens cutout in their right hand. The background is a plain, light grey studio setting. | Slide 7 (stack-leatherette-fit-and-finish-2566306807184176-07.jpg): A studio product shot features several 'Stack' series phone cases in navy blue, red, tan, and black against a light grey background. The cases are shown with various modular accessories: a navy blue case with a blue kickstand, a red case with a textured back, a tan case suspended by a mint green patterned lanyard, a black case with an orange circular grip, and a black case with an open wallet attachment revealing a credit card. The DailyObjects 'DA' logo is visible in the upper right and on the products. | Slide 8 (stack-leatherette-fit-and-finish-2566306807184176-08.jpg): Three iPhone cases in navy blue, burgundy, and black are arranged on a circular red pedestal table against a plain off-white background. Each case, identified as the Stack Leatherette model, features a contrasting camera module area and four circular embossed patterns near the bottom edge with a small logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Matte Glass",
+        "Metal Frame",
+        "Silicone",
+        "Printed Circuit Board",
+        "Silicone Coating",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!",
+        "DA"
+      ],
+      "offers_and_claims": [
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "The Stack Leatherette case is available in multiple colors.",
+        "Customers are advised to check their iPhone model before purchasing.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Promotes a modular 'Stack' system for phones",
+        "Encourages personalization: 'Mix. Match. Make It Yours!'",
+        "Claims versatility: 'Do More With Stack'",
+        "Features 'Stack Leatherette' material cases as per ad copy",
+        "Check your iPhone model before choosing a Stack Leatherette color.",
+        "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_34",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "media_type": "image",
+      "visual_summary": "A close-up shot of a person wearing a black blazer and dark shirt holding a maroon, leather-textured iPhone case. The case has three circular design elements near the bottom-left corner with a small brand logo. The person is wearing a wristwatch with a brown leather strap. The background is neutral and professional.",
+      "audio_transcript": null,
+      "on_screen_text": [],
+      "offers_and_claims": [
+        "The Stack Leatherette case is available in multiple colors.",
+        "Customers are advised to check their iPhone model before purchasing."
+      ],
+      "cta_details": "No explicit CTA button visible, though the context implies visiting the website to find a product.",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_35",
+      "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "media_type": "video",
+      "visual_summary": "The video features the 'Stack Leatherette' smartphone case line by DailyObjects. It showcases different colors of the case (burgundy, black, tan, dark blue) from various angles, highlighting its design, texture, and compatibility with accessories like stands, grips, and lanyards. The video frequently emphasizes the camera control cutout feature and ends with a rotating display of the product range.",
+      "audio_transcript": "The audio consists of upbeat, rhythmic instrumental music with a subtle electronic sound design, syncopated with the visual animations of the phone cases assembling and rotating.",
+      "on_screen_text": [
+        "Daily Objects",
+        "Stack Leatherette"
+      ],
+      "offers_and_claims": [
+        "Product features a specific cutout for iPhone Camera Control",
+        "Compatible with a range of accessories like phone stands and lanyards"
+      ],
+      "cta_details": "Shop now",
+      "timestamped_events": [
+        {
+          "range": "00:00–00:02.1",
+          "description": "A close-up of a burgundy phone case emerging from a dust-like particle effect, focusing on the Camera Control cutout."
+        },
+        {
+          "range": "00:02.1–00:05.4",
+          "description": "The case fully forms, displaying the brand logo and the camera lens opening."
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    {
+      "ad_id": "ad_36",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "media_type": "image",
+      "visual_summary": "Slide 1 (stack-leatherette-fit-and-finish-2566306807184176-01.jpg): A marketing image displaying multiple smartphone cases in various colors (black, blue, red, beige). The cases are arranged in a diagonal stack, showing the camera cutouts and the backs of the devices. The background is a plain, light-colored surface. | Slide 2 (stack-leatherette-fit-and-finish-2566306807184176-02.jpg): A close-up product shot of a dark blue, textured leatherette phone case on an iPhone. The phone is shown at an angle, displaying the camera module and side buttons, with a blurred side view of the case structure in the background. The background is a clean, solid light grey. | Slide 3 (stack-leatherette-fit-and-finish-2566306807184176-03.jpg): A close-up shot of a person wearing a black blazer and dark shirt holding a maroon, leather-textured iPhone case. The case has three circular design elements near the bottom-left corner with a small brand logo. The person is wearing a wristwatch with a brown leather strap. The background is neutral and professional. | Slide 4 (stack-leatherette-fit-and-finish-2566306807184176-04.jpg): A close-up, high-angle studio product shot of a beige leatherette phone case on an iPhone. The focus is on the back camera module, highlighting the raised protective bezel around the three camera lenses. The background is a clean, minimalist white. | Slide 5 (stack-leatherette-fit-and-finish-2566306807184176-05.jpg): The image is an exploded-view diagram showcasing the multi-layer construction of a camera button or control mechanism on a phone case. The layers are presented in a diagonal stack, including a matte glass top, a metal frame, a silicone layer, a printed circuit board, and a silicone coating, all in shades of dusty pink. The background is a clean, off-white, and the overall aesthetic is minimalist and technical. | Slide 6 (stack-leatherette-fit-and-finish-2566306807184176-06.jpg): A person is sitting down wearing a tan blazer, brown trousers, and black leather boots. They are holding a black smartphone with a specific camera lens cutout in their right hand. The background is a plain, light grey studio setting. | Slide 7 (stack-leatherette-fit-and-finish-2566306807184176-07.jpg): A studio product shot features several 'Stack' series phone cases in navy blue, red, tan, and black against a light grey background. The cases are shown with various modular accessories: a navy blue case with a blue kickstand, a red case with a textured back, a tan case suspended by a mint green patterned lanyard, a black case with an orange circular grip, and a black case with an open wallet attachment revealing a credit card. The DailyObjects 'DA' logo is visible in the upper right and on the products. | Slide 8 (stack-leatherette-fit-and-finish-2566306807184176-08.jpg): Three iPhone cases in navy blue, burgundy, and black are arranged on a circular red pedestal table against a plain off-white background. Each case, identified as the Stack Leatherette model, features a contrasting camera module area and four circular embossed patterns near the bottom edge with a small logo.",
+      "audio_transcript": null,
+      "on_screen_text": [
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Matte Glass",
+        "Metal Frame",
+        "Silicone",
+        "Printed Circuit Board",
+        "Silicone Coating",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!",
+        "DA"
+      ],
+      "offers_and_claims": [
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "The Stack Leatherette case is available in multiple colors.",
+        "Customers are advised to check their iPhone model before purchasing.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Promotes a modular 'Stack' system for phones",
+        "Encourages personalization: 'Mix. Match. Make It Yours!'",
+        "Claims versatility: 'Do More With Stack'",
+        "Features 'Stack Leatherette' material cases as per ad copy",
+        "Check your iPhone model before choosing a Stack Leatherette color.",
+        "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+      ],
+      "cta_details": "None",
+      "timestamped_events": [],
+      "model": "gemini-3.1-flash-lite"
+    }
+  ],
+  "verifier_history": [
+    {
+      "passed": false,
+      "issues": [
+        {
+          "code": "UNKNOWN_CITATION",
+          "severity": "error",
+          "message": "Cited source_id ad-limit_ad_153_scope_152 not in retrieved evidence for case_471"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "issues": []
+    },
+    {
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "retries": 1,
+  "thinking_level": "high",
+  "escalated_to_neon": true,
+  "escalation_reasons": [
+    "borderline_prism_p_0.43"
+  ],
+  "model_calls": [
+    {
+      "provider": "Sarvam AI (Decisions)",
+      "model": "sarvam-prism",
+      "purpose": "decision_gate:case_471",
+      "input_tokens": 1891,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "thinking_level": null,
+      "latency_ms": 171.83,
+      "cost_usd": 8.898823529411764e-05
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_471:free_high:gemini-3.1-flash-lite:t0",
+      "input_tokens": 2994,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "thinking_tokens": 556,
+      "thinking_level": "high",
+      "latency_ms": 3875.41,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_471:free_high:gemini-3.1-flash-lite:t1",
+      "input_tokens": 13677,
+      "cached_input_tokens": 0,
+      "output_tokens": 1451,
+      "thinking_tokens": 2054,
+      "thinking_level": "high",
+      "latency_ms": 9265.8,
+      "cost_usd": 0.0
+    },
+    {
+      "provider": "Google GenAI (Free Tier)",
+      "model": "gemini-3.1-flash-lite",
+      "purpose": "agent:case_471:free_high:gemini-3.1-flash-lite:t2",
+      "input_tokens": 17247,
+      "cached_input_tokens": 12224,
+      "output_tokens": 1376,
+      "thinking_tokens": 583,
+      "thinking_level": "high",
+      "latency_ms": 7134.55,
+      "cost_usd": 0.0
+    }
+  ],
+  "total_input_tokens": 35809,
+  "total_output_tokens": 6070,
+  "total_latency_ms": 25474.36,
+  "total_cost_usd": 8.898823529411764e-05,
+  "used_deterministic_fallback": false,
+  "final_plan": {
+    "case_id": "case_471",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 696
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 824
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Update ad copy to include 'Check your iPhone model before choosing a Stack Leatherette color' as the opening line, based on the success of ad_153 in the A/B test.",
+        "reference": "ab-test_471",
+        "reason": "The treatment ad (ad_153) significantly improved cost_per_outcome compared to the control (ad_33).",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "media_asset",
+          "offer"
+        ],
+        "finding": "Arm B (ad_153) reduced cost_per_outcome to 5.33 USD from 8.76 USD while maintaining a return rate of 9.2%, within the 10% limit.",
+        "decision_rule": "Primary metric: cost_per_outcome; Secondary: eligible_case_return_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_471",
+        "detail": "Campaign case identification."
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Mumbai eligible scope."
+      },
+      {
+        "source_id": "outcome-report_1178",
+        "detail": "Mumbai retained orders."
+      },
+      {
+        "source_id": "outcome-report_1180",
+        "detail": "Mumbai treatment retained orders."
+      },
+      {
+        "source_id": "outcome-report_1182",
+        "detail": "Delhi NCR retained orders."
+      },
+      {
+        "source_id": "secondary-report_651",
+        "detail": "Return rate control."
+      },
+      {
+        "source_id": "secondary-report_652",
+        "detail": "Return rate treatment."
+      },
+      {
+        "source_id": "delivery_561",
+        "detail": "Mumbai control delivery."
+      },
+      {
+        "source_id": "delivery_562",
+        "detail": "Mumbai treatment delivery."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_471) confirmed that the creative edit ('Check your iPhone model before choosing a Stack Leatherette color') improved performance, reducing cost_per_outcome to 5.33 USD from 8.76 USD while maintaining a return rate of 9.2%, which is within the 10% limit. The team should adopt this creative edit. Across the campaign, there were 520 total retained eligible Stack Leatherette orders (112, 184, and 224 across the three analyzed deliveries)."
+  }
+}
